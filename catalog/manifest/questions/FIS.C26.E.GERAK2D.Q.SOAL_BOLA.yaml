@@ -148,9 +148,9 @@ rubric:
           explanation: "Itu 20 cos 30°. Komponen tegak pakai sin."
     - step: 3
       conceptCode: FIS.C26.E.GERAK2D.GERAK_PELURU_IDEAL
-      prompt: "t total = 2 × (10 : 10) = … s"
+      prompt: "t naik = 10 : 10 = … s, t di udara = … + … s"
       key: "2 s"
-      correct: "Pas, naik 1 s dan turun 1 s, total 2 s."
+      correct: "Pas: vᵧ habis dalam 1 s, turun juga 1 s, jadi 2 s di udara."
       answer:
         value: 2
         tolerance: {relative: 0.02, floor: 1}
