@@ -332,10 +332,18 @@ export function importSeed(s: State, job: Job) {
  * apa pun yang sudah ada, termasuk suntingan di backoffice, tidak diubah. Hasilnya divalidasi oleh store.change: kalau
  * tidak valid, tidak ada yang disimpan.
  */
-export interface RepoSync { topics: string[]; cores: string[]; lessons: string[]; questions: string[]; sets: string[]; relations: number; prerequisites: number; skipped: string[] }
+export interface RepoSync { topics: string[]; cores: string[]; lessons: string[]; questions: string[]; sets: string[]; relations: number; prerequisites: number; misconceptions: number; skipped: string[] }
+/* apakah `from` sudah bisa mencapai `to` lewat sisi yang ada (dipakai untuk menolak sisi baru yang membuat lingkaran) */
+function reaches(edges: [string, string][], from: string, to: string) {
+  const next = new Map<string, string[]>();
+  for (const [a, b] of edges) next.set(a, [...(next.get(a) ?? []), b]);
+  const seen = new Set<string>(), stack = [from];
+  while (stack.length) { const n = stack.pop()!; if (n === to) return true; if (seen.has(n)) continue; seen.add(n); stack.push(...(next.get(n) ?? [])); }
+  return false;
+}
 const clone = <T>(v: T): T => JSON.parse(JSON.stringify(v));
 export function syncFromRepo(s: State, repo: Manifest): RepoSync {
-  const m = s.manifest, out: RepoSync = { topics: [], cores: [], lessons: [], questions: [], sets: [], relations: 0, prerequisites: 0, skipped: [] };
+  const m = s.manifest, out: RepoSync = { topics: [], cores: [], lessons: [], questions: [], sets: [], relations: 0, prerequisites: 0, misconceptions: 0, skipped: [] };
   for (const subject of repo.subjects.subjects) if (!m.subjects.subjects.some(x => x.code === subject.code)) m.subjects.subjects.push(clone(subject));
   const draftCores = () => new Set(m.topics.flatMap(t => t.concepts.map(c => c.code)));
   for (const rt of repo.topics) {
@@ -367,6 +375,8 @@ export function syncFromRepo(s: State, repo: Manifest): RepoSync {
       if (!cores.has(p.concept) || !cores.has(p.requires)) continue;
       if (!out.cores.includes(p.concept) && !out.cores.includes(p.requires)) continue; // hanya untuk inti yang baru diambil
       if (m.topics.some(t => t.prerequisites.some(x => x.concept === p.concept && x.requires === p.requires))) continue;
+      // draf bisa punya prasyarat lama yang sudah dibalik di repo: sisi yang membuat lingkaran tidak diambil
+      if (p.kind === 'HARD' && reaches(m.topics.flatMap(t => t.prerequisites.filter(x => x.kind === 'HARD').map(x => [x.concept, x.requires] as [string, string])), p.requires, p.concept)) { out.skipped.push(`prasyarat ${p.concept} → ${p.requires}`); continue; }
       dt.prerequisites.push(clone(p)); out.prerequisites++;
     }
   }
@@ -375,12 +385,22 @@ export function syncFromRepo(s: State, repo: Manifest): RepoSync {
     if (!topicCodes.has(r.from) || !topicCodes.has(r.to)) continue;
     if (m.topicRelations.relations.some(x => x.from === r.from && x.to === r.to && x.kind === r.kind)) continue;
     if (!out.topics.includes(r.from) && !out.topics.includes(r.to)) continue;
+    // relasi lama di draf (mis. arah kebalikan yang sudah dihapus di repo) + relasi repo bisa membentuk lingkaran: dilewati
+    if (r.kind === 'REQUIRES' && reaches(m.topicRelations.relations.filter(x => x.kind === 'REQUIRES').map(x => [x.from, x.to] as [string, string]), r.to, r.from)) { out.skipped.push(`relasi ${r.from} → ${r.to}`); continue; }
     m.topicRelations.relations.push(clone(r)); out.relations++;
   }
   const questionCodes = new Set(m.questions.map(q => q.code));
   for (const q of repo.questions) {
     if (questionCodes.has(q.code)) continue;
     if (!q.concepts.every(c => cores.has(c.concept))) { out.skipped.push(q.code); continue; }
+    // kesalahan umum yang dirujuk soal tetapi belum tercatat di inti draf (inti lama): disalin dari inti repo, ditambahkan saja
+    const missing = q.rubric.misconceptionMap.filter(x => !m.topics.some(t => t.concepts.some(c => c.code === x.conceptCode && c.misconceptions.some(mc => mc.code === x.misconceptionCode))));
+    const fromRepo = missing.map(x => ({ x, def: repo.topics.flatMap(t => t.concepts).find(c => c.code === x.conceptCode)?.misconceptions.find(mc => mc.code === x.misconceptionCode) }));
+    if (fromRepo.some(f => !f.def)) { out.skipped.push(q.code); continue; }
+    for (const { x, def } of fromRepo) {
+      const target = m.topics.flatMap(t => t.concepts).find(c => c.code === x.conceptCode)!;
+      if (!target.misconceptions.some(mc => mc.code === def!.code)) { target.misconceptions.push(clone(def!)); out.misconceptions++; }
+    }
     m.questions.push(clone(q)); questionCodes.add(q.code); out.questions.push(q.code);
   }
   const setCodes = new Set(m.sets.sets.map(x => x.code));

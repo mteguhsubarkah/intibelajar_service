@@ -102,7 +102,7 @@ async function repoSync() {
     if (!total) return notice('Draf sudah lengkap: tidak ada bab, inti, materi, atau soal baru di repo.');
     if (p.errors.length) return notice('Tidak bisa diambil, hasilnya tidak valid:\n' + p.errors.slice(0, 5).map(x => x.rule + ': ' + x.message).join('\n'), true);
     const lines = [`Akan ditambahkan ke draf dari repo:`, `· ${p.topics.length} bab baru`, `· ${p.cores.length} inti`, `· ${p.lessons.length} materi`, `· ${p.questions.length} soal`,
-      ...(p.skipped.length ? [`· ${p.skipped.length} dilewati (inti atau soal pendukungnya belum ada)`] : []), '', 'Yang sudah ada di draf tidak diubah. Lanjutkan?'];
+      ...(p.skipped.length ? [`· ${p.skipped.length} dilewati (bertentangan dengan draf atau pendukungnya belum ada): ${p.skipped.slice(0, 3).join('; ')}${p.skipped.length > 3 ? '; …' : ''}`] : []), ...(p.misconceptions ? [`· ${p.misconceptions} catatan kesalahan umum ditambahkan ke inti yang sudah ada`] : []), '', 'Yang sudah ada di draf tidak diubah. Lanjutkan?'];
     if (!confirm(lines.join('\n'))) return;
     const r = await api('sync', {});
     await load();
