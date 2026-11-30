@@ -76,6 +76,16 @@ export class Store {
       this.write(s); return result;
     });
   }
+  /** pratinjau "Ambil inti baru dari repo": dihitung pada salinan draf, tidak menyimpan apa pun */
+  previewSync() {
+    const s = this.read(), copy: State = JSON.parse(JSON.stringify(s));
+    const summary = syncFromRepo(copy, loadManifest(this.baseline));
+    const errors = lintManifest(copy.manifest).filter(f => f.severity === 'error');
+    return { revision: s.revision, ...summary, errors };
+  }
+  applySync(expected: number) {
+    return this.change(expected, 'sync:repo', s => syncFromRepo(s, loadManifest(this.baseline)));
+  }
   export() {
     const s = this.read(); validate(s.manifest);
     // Unique output, independent of the canonical manifest and any earlier export.
@@ -314,4 +324,77 @@ export function importSeed(s: State, job: Job) {
   }
   current.status = 'DONE'; current.message = `${topics} topik, ${cores} inti ditambahkan sebagai PROPOSED; isi lama tidak ditimpa`;
   delete current.leaseUntil; delete current.leaseToken;
+}
+
+/*
+ * "Ambil inti baru dari repo": draf studio dibuat sekali dari manifest repo, jadi bab/inti/materi/soal yang ditambahkan di
+ * repo sesudahnya tidak pernah masuk draf. Fungsi ini HANYA menambahkan yang belum ada di draf (dicocokkan lewat kode);
+ * apa pun yang sudah ada, termasuk suntingan di backoffice, tidak diubah. Hasilnya divalidasi oleh store.change: kalau
+ * tidak valid, tidak ada yang disimpan.
+ */
+export interface RepoSync { topics: string[]; cores: string[]; lessons: string[]; questions: string[]; sets: string[]; relations: number; prerequisites: number; skipped: string[] }
+const clone = <T>(v: T): T => JSON.parse(JSON.stringify(v));
+export function syncFromRepo(s: State, repo: Manifest): RepoSync {
+  const m = s.manifest, out: RepoSync = { topics: [], cores: [], lessons: [], questions: [], sets: [], relations: 0, prerequisites: 0, skipped: [] };
+  for (const subject of repo.subjects.subjects) if (!m.subjects.subjects.some(x => x.code === subject.code)) m.subjects.subjects.push(clone(subject));
+  const draftCores = () => new Set(m.topics.flatMap(t => t.concepts.map(c => c.code)));
+  for (const rt of repo.topics) {
+    const dt = m.topics.find(t => t.code === rt.code);
+    if (!dt) {
+      // bab baru: diambil utuh, kecuali inti yang (sudah dipindah ke bab lain) ada di draf
+      const known = draftCores(), copy = clone(rt);
+      copy.concepts = copy.concepts.filter(c => !known.has(c.code));
+      const kept = new Set(copy.concepts.map(c => c.code));
+      copy.prerequisites = copy.prerequisites.filter(p => kept.has(p.concept));
+      m.topics.push(copy); out.topics.push(rt.code); out.cores.push(...copy.concepts.map(c => c.code));
+      continue;
+    }
+    const known = draftCores();
+    for (const c of rt.concepts) {
+      if (known.has(c.code)) continue;
+      if (c.unit && !dt.units.some(u => u.code === c.unit)) {
+        const unit = rt.units.find(u => u.code === c.unit);
+        if (unit) dt.units.push(clone(unit));
+      }
+      dt.concepts.push(clone(c)); out.cores.push(c.code);
+    }
+  }
+  // prasyarat repo yang kedua ujungnya kini ada di draf, dan belum ada
+  const cores = draftCores();
+  for (const rt of repo.topics) {
+    const dt = m.topics.find(t => t.code === rt.code); if (!dt) continue;
+    for (const p of rt.prerequisites) {
+      if (!cores.has(p.concept) || !cores.has(p.requires)) continue;
+      if (!out.cores.includes(p.concept) && !out.cores.includes(p.requires)) continue; // hanya untuk inti yang baru diambil
+      if (m.topics.some(t => t.prerequisites.some(x => x.concept === p.concept && x.requires === p.requires))) continue;
+      dt.prerequisites.push(clone(p)); out.prerequisites++;
+    }
+  }
+  const topicCodes = new Set(m.topics.map(t => t.code));
+  for (const r of repo.topicRelations.relations) {
+    if (!topicCodes.has(r.from) || !topicCodes.has(r.to)) continue;
+    if (m.topicRelations.relations.some(x => x.from === r.from && x.to === r.to && x.kind === r.kind)) continue;
+    if (!out.topics.includes(r.from) && !out.topics.includes(r.to)) continue;
+    m.topicRelations.relations.push(clone(r)); out.relations++;
+  }
+  const questionCodes = new Set(m.questions.map(q => q.code));
+  for (const q of repo.questions) {
+    if (questionCodes.has(q.code)) continue;
+    if (!q.concepts.every(c => cores.has(c.concept))) { out.skipped.push(q.code); continue; }
+    m.questions.push(clone(q)); questionCodes.add(q.code); out.questions.push(q.code);
+  }
+  const setCodes = new Set(m.sets.sets.map(x => x.code));
+  for (const set of repo.sets.sets) {
+    if (setCodes.has(set.code) || !set.items.every(i => questionCodes.has(i))) continue;
+    m.sets.sets.push(clone(set)); setCodes.add(set.code); out.sets.push(set.code);
+  }
+  const lessonCodes = new Set(m.lessons.map(l => l.code)), lessonCores = new Set(m.lessons.flatMap(l => l.concepts));
+  for (const l of repo.lessons) {
+    if (lessonCodes.has(l.code)) continue;
+    // inti yang sudah punya materi di draf (mungkin hasil suntingan) tidak diberi materi kedua
+    if (l.concepts.some(c => lessonCores.has(c))) continue;
+    if (!l.concepts.every(c => cores.has(c)) || !l.checks.every(k => questionCodes.has(k.question)) || (l.practiceSet && !setCodes.has(l.practiceSet))) { out.skipped.push(l.code); continue; }
+    m.lessons.push(clone(l)); lessonCodes.add(l.code); out.lessons.push(l.code);
+  }
+  return out;
 }

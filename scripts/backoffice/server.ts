@@ -136,6 +136,8 @@ export function buildBackoffice(store: Store, token: string, port = 8010, public
     const result = await accounts.db.transaction().execute(tx => staffDeletion(tx, accounts.config, account.learnerId!, staffName(req)));
     return reply.code(202).send({ ...result, label });
   });
+  app.get('/api/sync', async () => store.previewSync());
+  app.post('/api/sync', async req => { const b = body(req.body); const summary = store.applySync(Number(b.revision)); return { saved: true, revision: store.read().revision, ...summary }; });
   app.post('/api/exports', async req => { const b = body(req.body); if (b.revision !== store.read().revision) throw new OfficeError(409, 'Muat ulang draf'); return store.export(); });
   return app;
 }

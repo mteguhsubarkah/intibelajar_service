@@ -94,6 +94,23 @@ $('#loginForm').onsubmit=async e=>{e.preventDefault();token=new FormData(e.targe
 $('#logout').onclick=()=>{token='';state=undefined;accountsView.clear();$('#workspace').hidden=true;$('#login').hidden=false;notice('Studio terkunci.');};
 $('#refresh').onclick=()=>{if(!token)return;load().catch(e=>notice(e.message,true));if(tab==='accounts')accountsView.load();};
 for(const [id,kind] of [['topicForm','topic'],['coreForm','core'],['relationForm','relation'],['prerequisiteForm','prerequisite']])$('#'+id).onsubmit=async e=>{e.preventDefault();const button=e.target.querySelector('button');button.disabled=true;try{await api('commands',{...Object.fromEntries(new FormData(e.target)),kind});await load();notice('Draf tersimpan. Belum dipublikasikan ke siswa.');}catch(e){notice(e.message,true);}finally{button.disabled=false;}};
+/* Ambil inti baru dari repo: pratinjau dulu (tidak menyimpan), konfirmasi, lalu simpan. Yang sudah ada di draf tidak diubah. */
+async function repoSync() {
+  try {
+    const p = await api('sync');
+    const total = p.topics.length + p.cores.length + p.lessons.length + p.questions.length;
+    if (!total) return notice('Draf sudah lengkap: tidak ada bab, inti, materi, atau soal baru di repo.');
+    if (p.errors.length) return notice('Tidak bisa diambil, hasilnya tidak valid:\n' + p.errors.slice(0, 5).map(x => x.rule + ': ' + x.message).join('\n'), true);
+    const lines = [`Akan ditambahkan ke draf dari repo:`, `· ${p.topics.length} bab baru`, `· ${p.cores.length} inti`, `· ${p.lessons.length} materi`, `· ${p.questions.length} soal`,
+      ...(p.skipped.length ? [`· ${p.skipped.length} dilewati (inti atau soal pendukungnya belum ada)`] : []), '', 'Yang sudah ada di draf tidak diubah. Lanjutkan?'];
+    if (!confirm(lines.join('\n'))) return;
+    const r = await api('sync', {});
+    await load();
+    notice(`Diambil dari repo: ${r.topics.length} bab, ${r.cores.length} inti, ${r.lessons.length} materi, ${r.questions.length} soal.`);
+  } catch (e) { notice(e.message, true); }
+}
+$('#repoSync').onclick = repoSync;
+$('#bookSync').onclick = repoSync;
 $('#importSeed').onclick=async()=>{try{await api('imports',{});await load();notice('Impor diantrekan. Jalankan worker lalu klik Muat ulang untuk melihat hasil.');}catch(e){notice(e.message,true);}};
 $('#export').onclick=async()=>{try{const r=await api('exports',{});$('#exportResult').textContent=`Folder server:\n${r.directory}\n\n${r.findings.length} temuan strict. Tinjau sebelum menggunakan catalog:publish.`;notice('Ekspor selesai; tidak ada publikasi.');}catch(e){notice(e.message,true);}};
 const lessonEditor=createLessonEditor({$,api,notice,getState:()=>state,reload:load});
@@ -171,6 +188,7 @@ function renderBook() {
   const list = $('#bookList'); list.replaceChildren();
   if (!state.bookChapters) { list.append(el('p', 'Susunan bab belum ada di server. Jalankan npm run catalog:book-chapters (lihat docs/deployment/backoffice-domain.md).', 'warn-box')); $('#bookSummary').textContent = ''; return; }
   const v = gradeChapters(state, bookGrade, bookSubject);
+  $('#bookSync').hidden = !v.totals.missing;
   $('#bookSummary').textContent = `Kelas ${bookGrade}: ${v.totals.chapters} bab · ${v.totals.cores} inti · ${v.totals.ready} siap · ${v.totals.noLesson} belum ada materi · ${v.totals.noPractice} belum ada latihan` + (v.totals.missing ? ` · ${v.totals.missing} inti belum ada di draf studio (draf lebih lama dari manifest repo)` : '') + ` · sumber: ${state.bookChapters.source}`;
   for (const b of v.books) {
     const card = el('section', undefined, 'book-card');
