@@ -2,7 +2,7 @@ import type {Config} from '../config.js';
 import type {Connection} from '../db.js';
 import {ownCatalog,ownLesson,type OwnCore} from '../catalog/own-catalog.js';
 import {trialDeepSeek} from './trial-ai.js';
-import {trialAssessment,type TrialItem} from './trial.js';
+import {solvedNumber,trialAssessment,type TrialItem} from './trial.js';
 import {fail} from '../platform/errors.js';
 import {outlineCache} from './own-outline-cache.js';
 import {uuid,hash,stable} from '../platform/crypto.js';
@@ -133,7 +133,12 @@ export function ownQuestionService(db:Connection,config:Config['guide'],http:typ
    const m=await map(text,scope);
    if(!m.cores.length)return {diagnosisRunId:uuid(),status:'insufficient_evidence',clarification:m.questionScope.message};
    const revisionId=uuid();
-   const item:TrialItem={revisionId,optionOrder:null,concepts:await Promise.all(m.cores.map(async c=>({code:c.code,title:c.title,legacyMapId:c.mapId,route:await ownLesson(db,m.release,c.id)}))),source:{revisionId,itemType:'FREE_RESPONSE',familyCode:'OWN',contextTag:'PRIVATE',body:{schemaVersion:1,prompt:text,hints:[],answerFormat:'TEXT'},rubric:{schemaVersion:1,evaluator:'ai-assisted-v1',answer:{},acceptedForms:[],solutionPaths:[],misconceptionMap:[],finalAnswerEvidence:[]},concepts:m.cores.map(c=>({id:c.id,code:c.code,role:'PRIMARY',assessable:true}))}};
+   // pembanding hasil akhir (hanya menaikkan ke benar, TC-TANYA-031); penyelesaian yang sama dengan petunjuk mini (cache)
+   let solvedValue:number|null=null;
+   try{const list=m.cores.map(c=>({id:c.mapId,title:c.title}));
+    const solved=await solutions.get(hash(stable({question:text,release:m.release.id,model:config?.model??null,prompt:'own-solve-v1'})).toString('hex'),()=>solveOwn(config,text,list,http));
+    solvedValue=solvedNumber(solved.final);}catch{solvedValue=null;}
+   const item:TrialItem={solvedValue,revisionId,optionOrder:null,concepts:await Promise.all(m.cores.map(async c=>({code:c.code,title:c.title,legacyMapId:c.mapId,route:await ownLesson(db,m.release,c.id)}))),source:{revisionId,itemType:'FREE_RESPONSE',familyCode:'OWN',contextTag:'PRIVATE',body:{schemaVersion:1,prompt:text,hints:[],answerFormat:'TEXT'},rubric:{schemaVersion:1,evaluator:'ai-assisted-v1',answer:{},acceptedForms:[],solutionPaths:[],misconceptionMap:[],finalAnswerEvidence:[]},concepts:m.cores.map(c=>({id:c.id,code:c.code,role:'PRIMARY',assessable:true}))}};
    const service=trialAssessment(async()=>item,ownAi);
    // koreksi: penilai diberi tahu ini koreksi ke berapa dan jawaban sebelumnya (sama dengan soal /coba)
    const retry=body.correction?{correction:body.correction,previous:(body.previousAnswer??'').slice(0,1000)}:undefined;

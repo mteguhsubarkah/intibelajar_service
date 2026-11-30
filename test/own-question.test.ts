@@ -110,3 +110,19 @@ test('QA TC-TANYA-027: soal foto dan ketik yang sama punya kunci pemetaan yang s
  assert.notEqual(sameQuestionKey(typed),sameQuestionKey(typed.replace('30°','60°')));
  assert.notEqual(sameQuestionKey('Tentukan nilai cos30'),sameQuestionKey('Tentukan nilai cos 30'),'beda isi tetap beda kunci (spasi di dalam suku tidak ditebak)');
 });
+
+test('QA TC-TANYA-031: hasil akhir soal milik siswa yang sama dengan penyelesaian AI tidak disalahkan; yang beda tetap ikut penilai',async()=>{
+ const {gradeTrial,ownFinalValues,solvedNumber}=await import('../src/assessment/trial.js');
+ assert.deepEqual(ownFinalValues('tan 30 = 12/x\nx = 12√3 ≈ 20,8 m').map(v=>Math.round(v*10)/10),[20.8,20.8]);
+ assert.equal(Math.round(solvedNumber('x = 12√3 m ≈ 20,78 m')!*100)/100,20.78);
+ const item:any={revisionId:'r',optionOrder:null,solvedValue:20.78,concepts:[{code:'TAN',title:'tan',legacyMapId:'tri-d',route:'/'}],
+  source:{revisionId:'r',itemType:'FREE_RESPONSE',familyCode:'OWN',contextTag:'PRIVATE',body:{schemaVersion:1,prompt:'tiang 12 m, elevasi 30°, jarak?',hints:[],answerFormat:'TEXT'},
+   rubric:{schemaVersion:1,evaluator:'ai-assisted-v1',answer:{},acceptedForms:[],solutionPaths:[],misconceptionMap:[],finalAnswerEvidence:[]},concepts:[{id:'c',code:'TAN',role:'PRIMARY',assessable:true}]}};
+ const wrong:any={evaluate:async()=>({verdict:'INCORRECT',reason:null,misconceptionCode:null,evidence:[{conceptCode:'TAN',classification:'MISCONCEPTION_EVIDENCED',rationale:'salah',refs:[],uncertaintyReasons:[]}]})};
+ const ok:any=await gradeTrial(wrong,item,{responseType:'TEXT',text:'tan 30 = 12/x\nx = 12√3 ≈ 20,8 m'} as any);
+ assert.equal(ok.verdict,'CORRECT');assert.equal(ok.evidence[0].classification,'UNDERSTANDING_DEMONSTRATED');
+ const bad:any=await gradeTrial(wrong,item,{responseType:'TEXT',text:'sin 30 = 12/x\nx = 24'} as any);
+ assert.equal(bad.verdict,'INCORRECT','angka beda: keputusan penilai AI tetap');
+ const noKey:any=await gradeTrial(wrong,{...item,solvedValue:null},{responseType:'TEXT',text:'x = 12√3'} as any);
+ assert.equal(noKey.verdict,'INCORRECT','tanpa angka penyelesaian: tidak ada yang dinaikkan');
+});

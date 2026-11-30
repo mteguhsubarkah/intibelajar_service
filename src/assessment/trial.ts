@@ -17,7 +17,30 @@ export interface TrialItem {
   revisionId: string; source: GradingSource; optionOrder: string[] | null;
   /** grade: kelas inti di katalog (7–12), untuk menyesuaikan pertanyaan mini dengan tingkat siswa */
   concepts: { code: string; title: string; legacyMapId: string | null; route: string; grade?: number | null }[];
+  /**
+   * Soal milik siswa (OWN) tidak punya kunci. Angka hasil akhir dari penyelesaian AI (solveOwn) dipakai sebagai pembanding
+   * yang hanya bisa MENAIKKAN ke benar: hasil akhir siswa yang sama dengan angka itu tidak disalahkan oleh penilai AI
+   * (QA TC-TANYA-031). Tidak pernah dipakai untuk menyalahkan, karena penyelesai AI sendiri bisa keliru.
+   */
+  solvedValue?: number | null;
 }
+/**
+ * Angka hasil akhir untuk soal milik siswa, tanpa tahu satuannya: bagian sesudah "=" terakhir di baris terakhir, tiap
+ * potongan "≈" dicoba, satuan/kata di ujung dibuang ("12√3 m ≈ 20,78 m" → 20,78…). Kosong bila tidak terbaca.
+ */
+export function ownFinalValues(text: string): number[] {
+  const last = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean).at(-1) ?? '';
+  const tail = last.includes('=') ? last.split('=').at(-1)! : last;
+  const out: number[] = [];
+  for (const piece of tail.split('≈')) {
+    const cleaned = piece.replace(/^[^0-9√(\-−]*/, '').replace(/[\s.,;]*[a-zA-Z°%][a-zA-Z°%²³/ ]*$/, '').trim();
+    if (!cleaned) continue;
+    const v = parseAnswerValue(cleaned, unitKindOf(undefined));
+    if (v.kind === 'value') out.push(v.value);
+  }
+  return out;
+}
+export function solvedNumber(final: string): number | null { return ownFinalValues(final)[0] ?? null; }
 /*
  * Urutan pilihan yang dilihat siswa, untuk jawaban "pilihan ke-i". Soal /coba lama punya urutan tetap (alias ITEM);
  * soal katalog lain (latihan inti tamu) tampil dengan urutan pilihan katalog, sama dengan GET /v1/questions/{id}.
@@ -198,6 +221,14 @@ export async function gradeTrial(ai: TrialAi, i: TrialItem, response: StudentRes
     return confusedWithoutAi(i);
   }
   if (response.responseType === 'TEXT') judged = withMatchedSteps(withSpecialAngles(judged, i, response.text ?? ''), i, fixed);
+  if (response.responseType === 'TEXT' && i.source.familyCode === 'OWN' && typeof i.solvedValue === 'number' && judged.verdict !== 'CORRECT') {
+    if (ownFinalValues(response.text ?? '').some(v => withinTolerance(v, i.solvedValue!, 0.02, 0))) {
+      console.log(JSON.stringify({ event: 'own_final_matches_solution', ai: judged.verdict }));
+      return { ...judged, verdict: 'CORRECT', reason: null, misconceptionCode: null, clarification: undefined,
+        evidence: judged.evidence.map(e => e.classification === 'MISCONCEPTION_EVIDENCED' ? { ...e, classification: 'UNDERSTANDING_DEMONSTRATED', misconceptionCode: undefined, refs: [], uncertaintyReasons: [],
+          rationale: 'Hasil akhirmu sama dengan penyelesaian yang benar.' } : e) } as Evaluation;
+    }
+  }
   const key = i.source.rubric.answer;
   if (response.responseType !== 'TEXT' || typeof key?.value !== 'number') return judged;
   const text = response.text ?? '';
