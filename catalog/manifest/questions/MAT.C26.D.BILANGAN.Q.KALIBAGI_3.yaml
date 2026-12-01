@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.BILANGAN.Q.KALIBAGI_3
+familyCode: MAT.C26.D.BILANGAN.F.KALIBAGI_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.BILANGAN.PERKALIAN_DAN_PEMBAGIAN_BILANGAN_BULAT
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Suhu di sebuah gudang pendingin turun 3 °C setiap jam selama 5 jam. Perubahan suhu seluruhnya adalah …
+  options:
+    - id: a
+      label: 2 °C
+    - id: b
+      label: −15 °C
+    - id: c
+      label: 15 °C
+    - id: d
+      label: −8 °C
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - −15 °C
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.BILANGAN.PERKALIAN_DAN_PEMBAGIAN_BILANGAN_BULAT
+  feedback:
+    correct: "Turun ditulis negatif: 5 × (−3) = −15 °C."
+    incorrect: "Jawabannya −15 °C. Turun ditulis negatif: 5 × (−3) = −15 °C."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,65 @@
+schemaVersion: 1
+code: MAT.C26.D.BILANGAN.L.KALIBAGI
+title: Perkalian dan pembagian bilangan bulat
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - MAT.C26.D.BILANGAN.PERKALIAN_DAN_PEMBAGIAN_BILANGAN_BULAT
+blocks:
+  - type: heading
+    slide: 0
+    text: Aturan tanda perkalian
+  - type: text
+    slide: 0
+    text: Kalikan angkanya seperti biasa, lalu tentukan tandanya.
+  - type: text
+    slide: 0
+    text: Tanda **sama** menghasilkan positif; tanda **berbeda** menghasilkan negatif.
+  - type: math
+    slide: 0
+    name: (+) × (+)
+    expression: (+)
+    highlight: true
+  - type: math
+    slide: 0
+    name: (−) × (−)
+    expression: (+)
+  - type: math
+    slide: 0
+    name: (+) × (−)
+    expression: (−)
+  - type: heading
+    slide: 1
+    text: Pembagian memakai aturan yang sama
+  - type: text
+    slide: 1
+    text: "Pembagian bilangan bulat memakai aturan tanda yang sama dengan perkalian: (−48) : (−6) = 8 dan (−20) : 4 = −5."
+  - type: text
+    slide: 1
+    text: "Contoh konteks: suhu turun 3 °C setiap jam selama 5 jam, perubahannya 5 × (−3) = −15 °C."
+  - type: math
+    slide: 1
+    name: "(−a) : (−b)"
+    expression: "a : b"
+    highlight: true
+  - type: math
+    slide: 1
+    name: "(−a) : b"
+    expression: "−(a : b)"
+  - type: tip
+    slide: 1
+    text: "Hitung banyaknya tanda negatif: genap berarti hasilnya positif, ganjil berarti negatif."
+checks:
+  - question: MAT.C26.D.BILANGAN.Q.KALIBAGI_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: MAT.C26.D.BILANGAN.S.KALIBAGI
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

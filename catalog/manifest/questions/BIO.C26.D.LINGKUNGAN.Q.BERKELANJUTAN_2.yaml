@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.LINGKUNGAN.Q.BERKELANJUTAN_2
+familyCode: BIO.C26.D.LINGKUNGAN.F.BERKELANJUTAN_2
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.LINGKUNGAN.GAYA_HIDUP_BERKELANJUTAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Cara paling tepat mengolah sampah sisa makanan di rumah adalah …
+  options:
+    - id: a
+      label: dijadikan kompos
+    - id: b
+      label: dibakar bersama plastik
+    - id: c
+      label: dibuang ke sungai
+    - id: d
+      label: dicampur dengan sampah plastik
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - dijadikan kompos
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.LINGKUNGAN.GAYA_HIDUP_BERKELANJUTAN
+  feedback:
+    correct: Sampah organik terurai menjadi kompos yang menyuburkan tanah.
+    incorrect: Jawabannya dijadikan kompos. Sampah organik terurai menjadi kompos yang menyuburkan tanah.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

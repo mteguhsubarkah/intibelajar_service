@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.DATA.Q.SEBARAN_3
+familyCode: MAT.C26.D.DATA.F.SEBARAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.DATA.UKURAN_PENYEBARAN_DATA
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Dalam seminggu, suhu tertinggi di sebuah kota 32 °C dan jangkauan suhunya 9 °C. Suhu terendahnya adalah …
+  options:
+    - id: a
+      label: 41 °C
+    - id: b
+      label: 9 °C
+    - id: c
+      label: 27 °C
+    - id: d
+      label: 23 °C
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 23 °C
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.DATA.UKURAN_PENYEBARAN_DATA
+  feedback:
+    correct: Jangkauan = tertinggi − terendah, jadi terendah = 32 − 9 = 23 °C.
+    incorrect: Jawabannya 23 °C. Jangkauan = tertinggi − terendah, jadi terendah = 32 − 9 = 23 °C.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

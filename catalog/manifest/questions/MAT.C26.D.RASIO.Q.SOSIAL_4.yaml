@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.RASIO.Q.SOSIAL_4
+familyCode: MAT.C26.D.RASIO.F.SOSIAL_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Sebuah tas dibeli seharga Rp50.000 lalu dijual dengan rugi 10%. Harga jualnya adalah …
+  options:
+    - id: a
+      label: Rp55.000
+    - id: b
+      label: Rp40.000
+    - id: c
+      label: Rp49.000
+    - id: d
+      label: Rp45.000
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - Rp45.000
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
+  feedback:
+    correct: Rugi 10% × 50.000 = Rp5.000, jadi harga jual 50.000 − 5.000 = Rp45.000.
+    incorrect: Jawabannya Rp45.000. Rugi 10% × 50.000 = Rp5.000, jadi harga jual 50.000 − 5.000 = Rp45.000.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

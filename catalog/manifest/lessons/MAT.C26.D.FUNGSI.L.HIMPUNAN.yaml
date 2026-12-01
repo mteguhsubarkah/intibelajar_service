@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.L.HIMPUNAN
+title: Himpunan dan diagram Venn
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - MAT.C26.D.FUNGSI.HIMPUNAN_DAN_DIAGRAM_VENN
+blocks:
+  - type: heading
+    slide: 0
+    text: Himpunan dan anggotanya
+  - type: text
+    slide: 0
+    text: "**Himpunan** adalah kumpulan benda yang jelas siapa anggotanya, ditulis dengan kurung kurawal: A = {2, 3, 5, 7}."
+  - type: text
+    slide: 0
+    text: n(A) adalah banyak anggota A. Untuk A di atas, n(A) = 4.
+  - type: math
+    slide: 0
+    name: banyak anggota
+    expression: n(A)
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Irisan, gabungan, dan diagram Venn
+  - type: text
+    slide: 1
+    text: "**Irisan** A ∩ B: anggota yang ada di A **dan** B. **Gabungan** A ∪ B: anggota yang ada di A **atau** B."
+  - type: text
+    slide: 1
+    text: Di diagram Venn, irisan adalah daerah yang bertumpuk. Anggota irisan jangan dihitung dua kali.
+  - type: math
+    slide: 1
+    name: banyak anggota gabungan
+    expression: n(A ∪ B) = n(A) + n(B) − n(A ∩ B)
+    highlight: true
+  - type: tip
+    slide: 1
+    text: Isi daerah irisan di diagram Venn lebih dulu, baru daerah lainnya.
+checks:
+  - question: MAT.C26.D.FUNGSI.Q.HIMPUNAN_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: MAT.C26.D.FUNGSI.S.HIMPUNAN
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

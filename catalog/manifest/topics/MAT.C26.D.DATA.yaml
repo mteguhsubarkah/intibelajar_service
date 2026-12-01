@@ -9,11 +9,25 @@ bekal: []
 aliases: []
 units: []
 concepts:
+  - code: MAT.C26.D.DATA.PENYAJIAN_DATA_DENGAN_DIAGRAM
+    title: Penyajian data dengan diagram
+    subtitle: Diagram batang, garis, dan lingkaran
+    objectives: []
+    misconceptions: []
+    ordinal: 1
+    estimatedMinutes: 4
+    grade: 7
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: mat-d-data-penyajian
   - code: MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
     title: Sampel & ukuran pemusatan
     objectives: []
     misconceptions: []
-    ordinal: 1
+    ordinal: 2
     estimatedMinutes: 4
     grade: 8
     hidden: false
@@ -22,11 +36,25 @@ concepts:
     aliases:
       - ns: MAP
         value: mat-d-data-c1
+  - code: MAT.C26.D.DATA.UKURAN_PENYEBARAN_DATA
+    title: Ukuran penyebaran data
+    subtitle: Jangkauan dan membandingkan sebaran
+    objectives: []
+    misconceptions: []
+    ordinal: 3
+    estimatedMinutes: 4
+    grade: 8
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: mat-d-data-sebaran
   - code: MAT.C26.D.DATA.PELUANG_DAN_FREKUENSI_RELATIF
     title: Peluang & frekuensi relatif
     objectives: []
     misconceptions: []
-    ordinal: 2
+    ordinal: 4
     estimatedMinutes: 5
     grade: 9
     hidden: false
@@ -39,7 +67,7 @@ concepts:
     title: Sampel representatif
     objectives: []
     misconceptions: []
-    ordinal: 3
+    ordinal: 5
     estimatedMinutes: 5
     grade: 9
     hidden: false
@@ -50,6 +78,12 @@ concepts:
         value: mat-d-data-sampel
 prerequisites:
   - concept: MAT.C26.D.DATA.SAMPEL_REPRESENTATIF
+    requires: MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
+    kind: SOFT
+  - concept: MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
+    requires: MAT.C26.D.DATA.PENYAJIAN_DATA_DENGAN_DIAGRAM
+    kind: SOFT
+  - concept: MAT.C26.D.DATA.UKURAN_PENYEBARAN_DATA
     requires: MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
     kind: SOFT
 review:

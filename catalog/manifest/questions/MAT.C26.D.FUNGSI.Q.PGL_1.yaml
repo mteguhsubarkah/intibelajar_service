@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.Q.PGL_1
+familyCode: MAT.C26.D.FUNGSI.F.PGL_1
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Persamaan garis yang bergradien 2 dan melalui titik (1, 5) adalah …
+  options:
+    - id: a
+      label: y = 2x − 3
+    - id: b
+      label: y = x + 4
+    - id: c
+      label: y = 2x + 3
+    - id: d
+      label: y = 2x + 5
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - y = 2x + 3
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
+  feedback:
+    correct: y − 5 = 2(x − 1), jadi y = 2x − 2 + 5 = 2x + 3.
+    incorrect: Jawabannya y = 2x + 3. y − 5 = 2(x − 1), jadi y = 2x − 2 + 5 = 2x + 3.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: BIO.C26.D.LINGKUNGAN.L.BERKELANJUTAN
+title: Gaya hidup berkelanjutan
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - BIO.C26.D.LINGKUNGAN.GAYA_HIDUP_BERKELANJUTAN
+blocks:
+  - type: heading
+    slide: 0
+    text: Mengurangi sampah
+  - type: text
+    slide: 0
+    text: "Urutan terbaik: **reduce** (kurangi sejak awal), **reuse** (pakai ulang), lalu **recycle** (daur ulang)."
+  - type: text
+    slide: 0
+    text: Sampah organik seperti sisa makanan diolah menjadi **kompos**, bukan dibuang atau dibakar.
+  - type: math
+    slide: 0
+    name: urutan 3R
+    expression: reduce → reuse → recycle
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Jejak karbon
+  - type: text
+    slide: 1
+    text: "**Jejak karbon** adalah banyaknya CO₂ yang dihasilkan dari kegiatan kita."
+  - type: text
+    slide: 1
+    text: "Menguranginya: naik transportasi umum atau bersepeda, mematikan lampu yang tidak dipakai, dan tidak membuang-buang makanan."
+  - type: math
+    slide: 1
+    name: hidup berkelanjutan
+    expression: memenuhi kebutuhan kini tanpa merusak masa depan
+    highlight: true
+  - type: tip
+    slide: 1
+    text: Pilih tindakan yang mencegah sampah atau emisi muncul, bukan hanya membereskannya.
+checks:
+  - question: BIO.C26.D.LINGKUNGAN.Q.BERKELANJUTAN_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: BIO.C26.D.LINGKUNGAN.S.BERKELANJUTAN
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

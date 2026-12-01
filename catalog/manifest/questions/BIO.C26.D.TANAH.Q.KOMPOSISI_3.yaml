@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.TANAH.Q.KOMPOSISI_3
+familyCode: BIO.C26.D.TANAH.F.KOMPOSISI_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.TANAH.KOMPOSISI_DAN_ORGANISME_TANAH
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Makhluk hidup yang menguraikan sisa tumbuhan dan hewan menjadi unsur hara di dalam tanah adalah …
+  options:
+    - id: a
+      label: cacing dan semut
+    - id: b
+      label: akar tanaman
+    - id: c
+      label: lumut dan paku
+    - id: d
+      label: bakteri dan jamur
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - bakteri dan jamur
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.TANAH.KOMPOSISI_DAN_ORGANISME_TANAH
+  feedback:
+    correct: "Bakteri dan jamur adalah dekomposer: mereka mengubah sisa makhluk hidup menjadi unsur hara."
+    incorrect: "Jawabannya bakteri dan jamur. Bakteri dan jamur adalah dekomposer: mereka mengubah sisa makhluk hidup menjadi unsur hara."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

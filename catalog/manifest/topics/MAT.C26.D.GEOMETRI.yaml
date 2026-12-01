@@ -9,11 +9,25 @@ bekal: []
 aliases: []
 units: []
 concepts:
+  - code: MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT
+    title: Hubungan antarsudut
+    subtitle: Berpelurus, berpenyiku, bertolak belakang, dan garis sejajar
+    objectives: []
+    misconceptions: []
+    ordinal: 1
+    estimatedMinutes: 4
+    grade: 7
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: mat-d-geometri-antarsudut
   - code: MAT.C26.D.GEOMETRI.SUDUT_DAN_KESEBANGUNAN
     title: Sudut dan kesebangunan
     objectives: []
     misconceptions: []
-    ordinal: 1
+    ordinal: 2
     estimatedMinutes: 4
     grade: 7
     hidden: false
@@ -26,7 +40,7 @@ concepts:
     title: Teorema Pythagoras
     objectives: []
     misconceptions: []
-    ordinal: 2
+    ordinal: 3
     estimatedMinutes: 5
     grade: 8
     hidden: false
@@ -39,7 +53,7 @@ concepts:
     title: Kongruen dan sebangun
     objectives: []
     misconceptions: []
-    ordinal: 3
+    ordinal: 4
     estimatedMinutes: 5
     grade: 9
     hidden: false
@@ -51,6 +65,9 @@ concepts:
 prerequisites:
   - concept: MAT.C26.D.GEOMETRI.KONGRUEN_DAN_SEBANGUN
     requires: MAT.C26.D.GEOMETRI.SUDUT_DAN_KESEBANGUNAN
+    kind: SOFT
+  - concept: MAT.C26.D.GEOMETRI.SUDUT_DAN_KESEBANGUNAN
+    requires: MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT
     kind: SOFT
 review:
   status: PROPOSED

@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.L.KARTESIUS
+title: Koordinat Kartesius
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - MAT.C26.D.FUNGSI.KOORDINAT_KARTESIUS
+blocks:
+  - type: heading
+    slide: 0
+    text: Titik di bidang koordinat
+  - type: text
+    slide: 0
+    text: "Titik ditulis (x, y): x adalah jarak mendatar dari sumbu y, y adalah jarak tegak dari sumbu x."
+  - type: text
+    slide: 0
+    text: Kanan dan atas bernilai positif; kiri dan bawah bernilai negatif.
+  - type: math
+    slide: 0
+    name: titik
+    expression: (x, y)
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Empat kuadran
+  - type: text
+    slide: 1
+    text: Kuadran I (+, +), kuadran II (−, +), kuadran III (−, −), kuadran IV (+, −).
+  - type: text
+    slide: 1
+    text: Jarak titik ke sumbu x adalah nilai mutlak y-nya; jarak ke sumbu y adalah nilai mutlak x-nya. Titik (2, −4) berjarak 4 satuan dari sumbu x.
+  - type: math
+    slide: 1
+    name: kuadran II
+    expression: x < 0, y > 0
+    highlight: true
+  - type: tip
+    slide: 1
+    text: "Mulai dari titik (0, 0): geser mendatar dulu sejauh x, baru naik atau turun sejauh y."
+checks:
+  - question: MAT.C26.D.FUNGSI.Q.KARTESIUS_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: MAT.C26.D.FUNGSI.S.KARTESIUS
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

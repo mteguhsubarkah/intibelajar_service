@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.L.PGL
+title: Persamaan garis lurus
+estimatedMinutes: 5
+aliases: []
+concepts:
+  - MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
+blocks:
+  - type: heading
+    slide: 0
+    text: Menyusun persamaan garis
+  - type: text
+    slide: 0
+    text: "Jika gradien m dan satu titik (x₁, y₁) diketahui: y − y₁ = m(x − x₁), lalu rapikan menjadi y = mx + c."
+  - type: text
+    slide: 0
+    text: "Jika dua titik diketahui: cari gradiennya dulu, lalu pakai salah satu titik."
+  - type: math
+    slide: 0
+    name: garis melalui satu titik
+    expression: y − y₁ = m(x − x₁)
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Garis lurus dalam kehidupan
+  - type: text
+    slide: 1
+    text: "Biaya yang terdiri dari biaya tetap dan biaya per satuan membentuk garis lurus: y = (biaya per satuan) × x + (biaya tetap)."
+  - type: text
+    slide: 1
+    text: "Contoh: taksi Rp7.000 untuk buka pintu ditambah Rp5.000 per km: y = 5.000x + 7.000."
+  - type: math
+    slide: 1
+    name: bentuk umum
+    expression: y = mx + c
+    highlight: true
+  - type: tip
+    slide: 1
+    text: c adalah nilai y saat x = 0, yaitu titik potong garis dengan sumbu y.
+checks:
+  - question: MAT.C26.D.FUNGSI.Q.PGL_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: MAT.C26.D.FUNGSI.S.PGL
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.PENGUKURAN.Q.LINGKARAN_1
+familyCode: MAT.C26.D.PENGUKURAN.F.LINGKARAN_1
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Keliling lingkaran yang berjari-jari 7 cm (π = 22/7) adalah …
+  options:
+    - id: a
+      label: 154 cm
+    - id: b
+      label: 88 cm
+    - id: c
+      label: 44 cm
+    - id: d
+      label: 22 cm
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 44 cm
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN
+  feedback:
+    correct: K = 2 × 22/7 × 7 = 44 cm. 154 cm² adalah luasnya.
+    incorrect: Jawabannya 44 cm. K = 2 × 22/7 × 7 = 44 cm. 154 cm² adalah luasnya.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

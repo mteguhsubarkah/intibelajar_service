@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.TANAH.Q.PEMBENTUKAN_3
+familyCode: BIO.C26.D.TANAH.F.PEMBENTUKAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.TANAH.PEMBENTUKAN_DAN_LAPISAN_TANAH
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Urutan lapisan tanah dari permukaan ke dalam adalah …
+  options:
+    - id: a
+      label: O – B – A – C – R
+    - id: b
+      label: O – A – B – C – R
+    - id: c
+      label: R – C – B – A – O
+    - id: d
+      label: A – O – B – R – C
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - O – A – B – C – R
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.TANAH.PEMBENTUKAN_DAN_LAPISAN_TANAH
+  feedback:
+    correct: Serasah (O) paling atas, lalu tanah atas (A), tanah bawah (B), batuan lapuk (C), dan batuan induk (R).
+    incorrect: Jawabannya O – A – B – C – R. Serasah (O) paling atas, lalu tanah atas (A), tanah bawah (B), batuan lapuk (C), dan batuan induk (R).
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

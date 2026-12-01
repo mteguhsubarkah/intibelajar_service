@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: MAT.C26.D.PENGUKURAN.L.LINGKARAN
+title: Keliling dan luas lingkaran
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN
+blocks:
+  - type: heading
+    slide: 0
+    text: Keliling lingkaran
+  - type: text
+    slide: 0
+    text: Keliling lingkaran selalu sekitar 3,14 kali diameternya. Bilangan itu disebut **π** (pi), biasanya dipakai 22/7 atau 3,14.
+  - type: text
+    slide: 0
+    text: Diameter d = 2 × jari-jari r.
+  - type: math
+    slide: 0
+    name: keliling
+    expression: K = 2πr = πd
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Luas lingkaran
+  - type: text
+    slide: 1
+    text: Luas lingkaran adalah π dikali kuadrat jari-jarinya.
+  - type: text
+    slide: 1
+    text: Pakai π = 22/7 jika jari-jarinya kelipatan 7, dan π = 3,14 untuk bilangan lain.
+  - type: math
+    slide: 1
+    name: luas
+    expression: L = πr²
+    highlight: true
+  - type: tip
+    slide: 1
+    text: "Hati-hati: kalau yang diketahui diameter, bagi dua dulu untuk mendapat jari-jari."
+checks:
+  - question: MAT.C26.D.PENGUKURAN.Q.LINGKARAN_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: MAT.C26.D.PENGUKURAN.S.LINGKARAN
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: BIO.C26.D.LINGKUNGAN.L.IKLIM
+title: Pemanasan global dan perubahan iklim
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM
+blocks:
+  - type: heading
+    slide: 0
+    text: Efek rumah kaca
+  - type: text
+    slide: 0
+    text: Sinar Matahari menghangatkan permukaan Bumi. Sebagian panasnya dipantulkan kembali ke angkasa.
+  - type: text
+    slide: 0
+    text: "Gas rumah kaca (**CO₂**, **metana**) menahan sebagian panas itu. Makin banyak gasnya, makin panas Bumi: **pemanasan global**."
+  - type: math
+    slide: 0
+    name: sumber CO₂ terbesar
+    expression: pembakaran bahan bakar fosil
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Dampaknya
+  - type: text
+    slide: 1
+    text: Suhu rata-rata naik, es di kutub mencair, dan **permukaan laut naik**.
+  - type: text
+    slide: 1
+    text: Cuaca ekstrem (banjir, kemarau panjang) makin sering. **Cuaca** adalah keadaan udara harian; **iklim** adalah pola cuaca selama puluhan tahun.
+  - type: math
+    slide: 1
+    name: pemanasan global
+    expression: gas rumah kaca ↑ → suhu ↑
+    highlight: true
+  - type: tip
+    slide: 1
+    text: Hutan menyerap CO₂, jadi penebangan hutan ikut memperparah pemanasan global.
+checks:
+  - question: BIO.C26.D.LINGKUNGAN.Q.IKLIM_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: BIO.C26.D.LINGKUNGAN.S.IKLIM
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

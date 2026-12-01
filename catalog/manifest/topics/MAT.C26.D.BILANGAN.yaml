@@ -15,11 +15,11 @@ concepts:
     objectives: []
     misconceptions: []
     ordinal: 1
-    estimatedMinutes: 5
+    estimatedMinutes: 4
     grade: 7
     hidden: false
     capstone: false
-    availability: PLANNED
+    availability: READY
     aliases:
       - ns: MAP
         value: mat-d-bilangan-garis
@@ -43,11 +43,11 @@ concepts:
     objectives: []
     misconceptions: []
     ordinal: 3
-    estimatedMinutes: 5
+    estimatedMinutes: 4
     grade: 7
     hidden: false
     capstone: false
-    availability: PLANNED
+    availability: READY
     aliases:
       - ns: MAP
         value: mat-d-bilangan-kalibagi

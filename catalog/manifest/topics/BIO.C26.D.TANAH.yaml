@@ -1,0 +1,70 @@
+schemaVersion: 1
+code: BIO.C26.D.TANAH
+subject: BIO
+title: Tanah dan keberlangsungan kehidupan
+subtitle: Pembentukan dan lapisan tanah, isi tanah dan organismenya, serta kerusakan dan konservasi tanah
+phase: D
+availability: MAPPED
+bekal:
+  - ekosistem
+aliases: []
+units: []
+concepts:
+  - code: BIO.C26.D.TANAH.PEMBENTUKAN_DAN_LAPISAN_TANAH
+    title: Pembentukan dan lapisan tanah
+    subtitle: Pelapukan batuan dan horizon O, A, B, C, R
+    objectives: []
+    misconceptions: []
+    ordinal: 1
+    estimatedMinutes: 4
+    grade: 8
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: bio-d-tanah-pembentukan
+  - code: BIO.C26.D.TANAH.KOMPOSISI_DAN_ORGANISME_TANAH
+    title: Komposisi dan organisme tanah
+    subtitle: Mineral, humus, air, udara, serta peran cacing, bakteri, dan jamur
+    objectives: []
+    misconceptions: []
+    ordinal: 2
+    estimatedMinutes: 4
+    grade: 8
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: bio-d-tanah-komposisi
+  - code: BIO.C26.D.TANAH.KERUSAKAN_DAN_KONSERVASI_TANAH
+    title: Kerusakan dan konservasi tanah
+    subtitle: Erosi, pencemaran tanah, terasering, reboisasi, dan rotasi tanaman
+    objectives: []
+    misconceptions: []
+    ordinal: 3
+    estimatedMinutes: 4
+    grade: 8
+    hidden: false
+    capstone: true
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: bio-d-tanah-konservasi
+prerequisites:
+  - concept: BIO.C26.D.TANAH.KOMPOSISI_DAN_ORGANISME_TANAH
+    requires: BIO.C26.D.TANAH.PEMBENTUKAN_DAN_LAPISAN_TANAH
+    kind: SOFT
+  - concept: BIO.C26.D.TANAH.KERUSAKAN_DAN_KONSERVASI_TANAH
+    requires: BIO.C26.D.TANAH.KOMPOSISI_DAN_ORGANISME_TANAH
+    kind: SOFT
+review:
+  status: PROPOSED
+  decision: D9
+  fields:
+    - concepts
+    - prerequisites
+  evidence:
+    - "bab baru 1 Desember 2026: bab buku teks utama yang belum punya inti (IPA VIII edisi revisi 2024 Bab VII; IPA IX edisi revisi 2025 Bab 6), lihat src/data/bookChapters.ts FE"
+    - subbab disusun dari judul bab dan CP Kepka BSKAP 046/H/KR/2025 Fase D; isi PDF buku tidak dibuka langsung, guru IPA memeriksa saat sign-off

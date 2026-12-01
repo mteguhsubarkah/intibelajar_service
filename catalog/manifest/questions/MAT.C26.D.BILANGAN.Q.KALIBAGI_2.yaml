@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.BILANGAN.Q.KALIBAGI_2
+familyCode: MAT.C26.D.BILANGAN.F.KALIBAGI_2
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.BILANGAN.PERKALIAN_DAN_PEMBAGIAN_BILANGAN_BULAT
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: "Hasil dari (−48) : (−6) adalah …"
+  options:
+    - id: a
+      label: "8"
+    - id: b
+      label: −8
+    - id: c
+      label: −42
+    - id: d
+      label: "54"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - "8"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.BILANGAN.PERKALIAN_DAN_PEMBAGIAN_BILANGAN_BULAT
+  feedback:
+    correct: "Tandanya sama, jadi hasilnya positif: 48 : 6 = 8."
+    incorrect: "Jawabannya 8. Tandanya sama, jadi hasilnya positif: 48 : 6 = 8."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

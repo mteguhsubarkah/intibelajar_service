@@ -1,0 +1,57 @@
+schemaVersion: 1
+code: MAT.C26.D.RASIO.L.SOSIAL
+title: Aritmetika sosial
+estimatedMinutes: 5
+aliases: []
+concepts:
+  - MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
+blocks:
+  - type: heading
+    slide: 0
+    text: Untung, rugi, dan diskon
+  - type: text
+    slide: 0
+    text: "**Untung** = harga jual − harga beli. **Rugi** = harga beli − harga jual."
+  - type: text
+    slide: 0
+    text: Persentase untung atau rugi selalu dibandingkan dengan **harga beli**. Diskon 20% artinya kamu membayar 80% dari harga awal.
+  - type: math
+    slide: 0
+    name: "% untung"
+    expression: "untung : harga beli × 100%"
+    highlight: true
+  - type: math
+    slide: 0
+    name: harga setelah diskon d%
+    expression: harga × (100% − d%)
+  - type: heading
+    slide: 1
+    text: Bunga tunggal
+  - type: text
+    slide: 1
+    text: Bunga tunggal dihitung dari tabungan awal (modal) saja, setiap tahun sama besar.
+  - type: text
+    slide: 1
+    text: "Untuk waktu dalam bulan, kalikan dengan bulan : 12. Contoh: Rp1.000.000 berbunga 6% per tahun selama 6 bulan → 1.000.000 × 6% × 6/12 = Rp30.000."
+  - type: math
+    slide: 1
+    name: bunga tunggal
+    expression: modal × p% × t (tahun)
+    highlight: true
+  - type: tip
+    slide: 1
+    text: "Ubah bulan menjadi tahun dulu: 8 bulan = 8/12 tahun."
+checks:
+  - question: MAT.C26.D.RASIO.Q.SOSIAL_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: MAT.C26.D.RASIO.S.SOSIAL
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

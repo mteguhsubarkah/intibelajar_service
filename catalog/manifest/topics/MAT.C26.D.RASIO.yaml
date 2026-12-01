@@ -78,11 +78,25 @@ concepts:
     aliases:
       - ns: MAP
         value: mat-d-rasio-laju
+  - code: MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
+    title: Aritmetika sosial
+    subtitle: Untung, rugi, diskon, dan bunga tunggal
+    objectives: []
+    misconceptions: []
+    ordinal: 6
+    estimatedMinutes: 5
+    grade: 7
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: mat-d-rasio-sosial
   - code: MAT.C26.D.RASIO.PERBANDINGAN_BERBALIK_NILAI
     title: Perbandingan berbalik nilai
     objectives: []
     misconceptions: []
-    ordinal: 6
+    ordinal: 7
     estimatedMinutes: 5
     grade: 7
     hidden: false
@@ -103,6 +117,9 @@ prerequisites:
     kind: SOFT
   - concept: MAT.C26.D.RASIO.SKALA_DAN_LAJU
     requires: MAT.C26.D.RASIO.KONVERSI_SATUAN_PANJANG
+    kind: SOFT
+  - concept: MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
+    requires: MAT.C26.D.RASIO.PERBANDINGAN_SENILAI
     kind: SOFT
 review:
   status: PROPOSED

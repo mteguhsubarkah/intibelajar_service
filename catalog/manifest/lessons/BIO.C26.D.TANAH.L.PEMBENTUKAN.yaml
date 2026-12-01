@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: BIO.C26.D.TANAH.L.PEMBENTUKAN
+title: Pembentukan dan lapisan tanah
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - BIO.C26.D.TANAH.PEMBENTUKAN_DAN_LAPISAN_TANAH
+blocks:
+  - type: heading
+    slide: 0
+    text: Tanah terbentuk dari pelapukan
+  - type: text
+    slide: 0
+    text: Tanah berasal dari batuan yang lapuk selama ratusan sampai ribuan tahun.
+  - type: text
+    slide: 0
+    text: Pelapukan **fisika** (panas–dingin, air membeku), **kimia** (air hujan melarutkan batuan), dan **biologi** (akar dan lumut memecah batuan).
+  - type: math
+    slide: 0
+    name: pembentuk tanah
+    expression: batuan induk + iklim + organisme + waktu
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Lapisan tanah
+  - type: text
+    slide: 1
+    text: "Dari atas ke bawah: **O** (serasah dan sisa makhluk hidup), **A** (tanah atas, kaya humus, paling subur), **B** (tanah bawah), **C** (batuan yang mulai lapuk), dan **R** (batuan induk)."
+  - type: text
+    slide: 1
+    text: Lapisan A tipis dan mudah hilang terbawa air, padahal di sanalah akar tanaman mengambil hara.
+  - type: math
+    slide: 1
+    name: urutan lapisan
+    expression: O – A – B – C – R
+    highlight: true
+  - type: tip
+    slide: 1
+    text: Warna tanah atas lebih gelap karena banyak humus.
+checks:
+  - question: BIO.C26.D.TANAH.Q.PEMBENTUKAN_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: BIO.C26.D.TANAH.S.PEMBENTUKAN
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

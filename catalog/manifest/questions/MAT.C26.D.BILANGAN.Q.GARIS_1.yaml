@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.BILANGAN.Q.GARIS_1
+familyCode: MAT.C26.D.BILANGAN.F.GARIS_1
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.BILANGAN.BILANGAN_BULAT_DAN_GARIS_BILANGAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Bilangan bulat yang terletak di antara −3 dan 2 adalah …
+  options:
+    - id: a
+      label: −3, −2, −1, 0, 1, 2
+    - id: b
+      label: −2, −1, 1
+    - id: c
+      label: −1, 0, 1
+    - id: d
+      label: −2, −1, 0, 1
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - −2, −1, 0, 1
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.BILANGAN.BILANGAN_BULAT_DAN_GARIS_BILANGAN
+  feedback:
+    correct: Di antara −3 dan 2 (tanpa −3 dan 2) ada −2, −1, 0, dan 1. Nol juga bilangan bulat.
+    incorrect: Jawabannya −2, −1, 0, 1. Di antara −3 dan 2 (tanpa −3 dan 2) ada −2, −1, 0, dan 1. Nol juga bilangan bulat.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

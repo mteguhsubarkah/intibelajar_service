@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: MAT.C26.D.DATA.L.SEBARAN
+title: Ukuran penyebaran data
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - MAT.C26.D.DATA.UKURAN_PENYEBARAN_DATA
+blocks:
+  - type: heading
+    slide: 0
+    text: Jangkauan
+  - type: text
+    slide: 0
+    text: Rata-rata belum menceritakan seluruh data. Data juga perlu dilihat **seberapa menyebar**.
+  - type: text
+    slide: 0
+    text: "**Jangkauan** adalah selisih data terbesar dan data terkecil."
+  - type: math
+    slide: 0
+    name: jangkauan
+    expression: data terbesar − data terkecil
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Membandingkan sebaran
+  - type: text
+    slide: 1
+    text: Dua kelompok bisa punya rata-rata sama tetapi sebarannya berbeda. Kelompok dengan jangkauan lebih kecil nilainya lebih seragam.
+  - type: text
+    slide: 1
+    text: "Contoh: 70, 72, 75, 78, 80 dan 50, 60, 75, 90, 100 sama-sama berata-rata 75, tetapi jangkauannya 10 dan 50."
+  - type: math
+    slide: 1
+    name: data seragam
+    expression: jangkauan kecil
+    highlight: true
+  - type: tip
+    slide: 1
+    text: Urutkan data dulu supaya data terbesar dan terkecil tidak terlewat.
+checks:
+  - question: MAT.C26.D.DATA.Q.SEBARAN_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: MAT.C26.D.DATA.S.SEBARAN
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

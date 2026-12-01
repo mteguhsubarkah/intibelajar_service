@@ -1,0 +1,71 @@
+schemaVersion: 1
+code: BIO.C26.D.LINGKUNGAN
+subject: BIO
+title: Isu-isu lingkungan
+subtitle: Pencemaran, pemanasan global, dan gaya hidup berkelanjutan
+phase: D
+availability: MAPPED
+bekal:
+  - ekosistem
+  - perubahan lingkungan
+aliases: []
+units: []
+concepts:
+  - code: BIO.C26.D.LINGKUNGAN.PENCEMARAN_AIR_UDARA_DAN_TANAH
+    title: Pencemaran air, udara, dan tanah
+    subtitle: Eutrofikasi, hujan asam, dan gas CO
+    objectives: []
+    misconceptions: []
+    ordinal: 1
+    estimatedMinutes: 4
+    grade: 9
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: bio-d-lingkungan-pencemaran
+  - code: BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM
+    title: Pemanasan global dan perubahan iklim
+    subtitle: Efek rumah kaca dan dampaknya
+    objectives: []
+    misconceptions: []
+    ordinal: 2
+    estimatedMinutes: 4
+    grade: 9
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: bio-d-lingkungan-iklim
+  - code: BIO.C26.D.LINGKUNGAN.GAYA_HIDUP_BERKELANJUTAN
+    title: Gaya hidup berkelanjutan
+    subtitle: Reduce, reuse, recycle, kompos, dan jejak karbon
+    objectives: []
+    misconceptions: []
+    ordinal: 3
+    estimatedMinutes: 4
+    grade: 9
+    hidden: false
+    capstone: true
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: bio-d-lingkungan-berkelanjutan
+prerequisites:
+  - concept: BIO.C26.D.LINGKUNGAN.GAYA_HIDUP_BERKELANJUTAN
+    requires: BIO.C26.D.LINGKUNGAN.PENCEMARAN_AIR_UDARA_DAN_TANAH
+    kind: SOFT
+  - concept: BIO.C26.D.LINGKUNGAN.GAYA_HIDUP_BERKELANJUTAN
+    requires: BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM
+    kind: SOFT
+review:
+  status: PROPOSED
+  decision: D9
+  fields:
+    - concepts
+    - prerequisites
+  evidence:
+    - "bab baru 1 Desember 2026: bab buku teks utama yang belum punya inti (IPA VIII edisi revisi 2024 Bab VII; IPA IX edisi revisi 2025 Bab 6), lihat src/data/bookChapters.ts FE"
+    - subbab disusun dari judul bab dan CP Kepka BSKAP 046/H/KR/2025 Fase D; isi PDF buku tidak dibuka langsung, guru IPA memeriksa saat sign-off

@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: MAT.C26.D.BILANGAN.L.GARIS
+title: Bilangan bulat dan garis bilangan
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - MAT.C26.D.BILANGAN.BILANGAN_BULAT_DAN_GARIS_BILANGAN
+blocks:
+  - type: heading
+    slide: 0
+    text: Bilangan bulat
+  - type: text
+    slide: 0
+    text: "Bilangan bulat terdiri dari bilangan **negatif**, **nol**, dan bilangan **positif**: …, −3, −2, −1, 0, 1, 2, 3, …"
+  - type: text
+    slide: 0
+    text: "Bilangan negatif dipakai untuk hal di bawah titik nol: suhu −5 °C, kedalaman −20 m dari permukaan laut, atau saldo utang."
+  - type: math
+    slide: 0
+    name: bilangan bulat
+    expression: …, −2, −1, 0, 1, 2, …
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Membandingkan di garis bilangan
+  - type: text
+    slide: 1
+    text: Di garis bilangan, bilangan di **kanan selalu lebih besar** dari bilangan di kirinya.
+  - type: text
+    slide: 1
+    text: Jadi −2 > −5, karena −2 lebih dekat ke nol dan letaknya di kanan −5.
+  - type: math
+    slide: 1
+    name: urutan
+    expression: −5 < −2 < 0 < 3
+    highlight: true
+  - type: tip
+    slide: 1
+    text: "Untuk bilangan negatif: makin besar angkanya, makin kecil nilainya."
+checks:
+  - question: MAT.C26.D.BILANGAN.Q.GARIS_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: MAT.C26.D.BILANGAN.S.GARIS
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

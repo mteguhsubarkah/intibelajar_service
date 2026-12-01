@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.PENGUKURAN.Q.LINGKARAN_3
+familyCode: MAT.C26.D.PENGUKURAN.F.LINGKARAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Sebuah roda berjari-jari 35 cm berputar 100 kali. Jarak yang ditempuh roda adalah …
+  options:
+    - id: a
+      label: 220 m
+    - id: b
+      label: 110 m
+    - id: c
+      label: 22 m
+    - id: d
+      label: 2.200 m
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 220 m
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN
+  feedback:
+    correct: Satu putaran = keliling = 2 × 22/7 × 35 = 220 cm. 100 putaran = 22.000 cm = 220 m.
+    incorrect: Jawabannya 220 m. Satu putaran = keliling = 2 × 22/7 × 35 = 220 cm. 100 putaran = 22.000 cm = 220 m.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

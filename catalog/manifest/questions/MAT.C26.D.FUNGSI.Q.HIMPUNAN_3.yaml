@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.Q.HIMPUNAN_3
+familyCode: MAT.C26.D.FUNGSI.F.HIMPUNAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.FUNGSI.HIMPUNAN_DAN_DIAGRAM_VENN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Dari 40 siswa, 25 siswa suka matematika, 20 siswa suka IPA, dan 10 siswa suka keduanya. Banyak siswa yang tidak suka keduanya adalah …
+  options:
+    - id: a
+      label: "0"
+    - id: b
+      label: "5"
+    - id: c
+      label: "15"
+    - id: d
+      label: "10"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - "5"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.FUNGSI.HIMPUNAN_DAN_DIAGRAM_VENN
+  feedback:
+    correct: "Yang suka minimal satu: 25 + 20 − 10 = 35. Yang tidak suka keduanya: 40 − 35 = 5."
+    incorrect: "Jawabannya 5. Yang suka minimal satu: 25 + 20 − 10 = 35. Yang tidak suka keduanya: 40 − 35 = 5."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

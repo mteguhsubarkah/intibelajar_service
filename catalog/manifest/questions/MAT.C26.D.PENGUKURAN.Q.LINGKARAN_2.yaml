@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.PENGUKURAN.Q.LINGKARAN_2
+familyCode: MAT.C26.D.PENGUKURAN.F.LINGKARAN_2
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Luas lingkaran yang berdiameter 20 cm (π = 3,14) adalah …
+  options:
+    - id: a
+      label: 628 cm²
+    - id: b
+      label: 314 cm²
+    - id: c
+      label: 1.256 cm²
+    - id: d
+      label: 62,8 cm²
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 314 cm²
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN
+  feedback:
+    correct: Jari-jari = 10 cm, jadi L = 3,14 × 10 × 10 = 314 cm². 1.256 cm² muncul kalau diameter dipakai sebagai jari-jari.
+    incorrect: Jawabannya 314 cm². Jari-jari = 10 cm, jadi L = 3,14 × 10 × 10 = 314 cm². 1.256 cm² muncul kalau diameter dipakai sebagai jari-jari.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

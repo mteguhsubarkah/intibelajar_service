@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: BIO.C26.D.LINGKUNGAN.L.PENCEMARAN
+title: Pencemaran air, udara, dan tanah
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - BIO.C26.D.LINGKUNGAN.PENCEMARAN_AIR_UDARA_DAN_TANAH
+blocks:
+  - type: heading
+    slide: 0
+    text: Pencemaran air
+  - type: text
+    slide: 0
+    text: Limbah pupuk atau deterjen yang masuk ke danau membuat alga tumbuh sangat cepat (**eutrofikasi**).
+  - type: text
+    slide: 0
+    text: Saat alga mati dan membusuk, oksigen di air habis dan ikan ikut mati.
+  - type: math
+    slide: 0
+    name: eutrofikasi
+    expression: pupuk → alga meledak → oksigen turun
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Pencemaran udara
+  - type: text
+    slide: 1
+    text: Gas **SO₂** dan **NO₂** dari pabrik dan kendaraan bereaksi dengan uap air menjadi **hujan asam** yang merusak tumbuhan dan bangunan.
+  - type: text
+    slide: 1
+    text: Gas **CO** dari knalpot berbahaya karena mengikat hemoglobin, sehingga darah sulit membawa oksigen.
+  - type: math
+    slide: 1
+    name: hujan asam
+    expression: SO₂ dan NO₂ + air
+    highlight: true
+  - type: tip
+    slide: 1
+    text: "Cari sumbernya dulu: limbah apa, dari mana, dan ke mana perginya."
+checks:
+  - question: BIO.C26.D.LINGKUNGAN.Q.PENCEMARAN_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: BIO.C26.D.LINGKUNGAN.S.PENCEMARAN
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

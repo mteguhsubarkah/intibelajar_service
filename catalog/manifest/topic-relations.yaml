@@ -679,6 +679,32 @@ relations:
         - label
       evidence:
         - hubungan antartopik dari peta referensi IntiVerse
+  - from: BIO.C26.D.EKOLOGI
+    to: BIO.C26.D.TANAH
+    kind: REQUIRES
+    label: Ekosistem dan dekomposer menjadi bekal memahami tanah
+    source: CURRICULUM
+    review:
+      status: PROPOSED
+      decision: D9
+      fields:
+        - kind
+        - label
+      evidence:
+        - relasi baru 1 Desember 2026 untuk bab IPA VIII Bab VII; usulan editorial, bukan klaim prasyarat resmi
+  - from: BIO.C26.D.EKOLOGI
+    to: BIO.C26.D.LINGKUNGAN
+    kind: REQUIRES
+    label: Perubahan lingkungan kelas 7 menjadi bekal isu-isu lingkungan kelas 9
+    source: CURRICULUM
+    review:
+      status: PROPOSED
+      decision: D9
+      fields:
+        - kind
+        - label
+      evidence:
+        - relasi baru 1 Desember 2026 untuk bab IPA IX Bab 6; usulan editorial, bukan klaim prasyarat resmi
   - from: BIO.C26.D.KLASIFIKASI
     to: BIO.C26.D.EKOLOGI
     kind: REQUIRES

@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.LINGKUNGAN.Q.BERKELANJUTAN_3
+familyCode: BIO.C26.D.LINGKUNGAN.F.BERKELANJUTAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.LINGKUNGAN.GAYA_HIDUP_BERKELANJUTAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Kebiasaan yang paling mengurangi jejak karbon harian seorang siswa adalah …
+  options:
+    - id: a
+      label: membeli makanan baru setiap kali bosan
+    - id: b
+      label: naik sepeda atau angkutan umum ke sekolah
+    - id: c
+      label: diantar mobil pribadi setiap hari
+    - id: d
+      label: membiarkan lampu kamar menyala saat pergi
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - naik sepeda atau angkutan umum ke sekolah
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.LINGKUNGAN.GAYA_HIDUP_BERKELANJUTAN
+  feedback:
+    correct: Bersepeda dan angkutan umum menghasilkan CO₂ jauh lebih sedikit per orang.
+    incorrect: Jawabannya naik sepeda atau angkutan umum ke sekolah. Bersepeda dan angkutan umum menghasilkan CO₂ jauh lebih sedikit per orang.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran
