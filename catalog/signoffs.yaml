@@ -65,3 +65,8 @@ signoffs:
     role: Guru Matematika dan IPA
     date: 2026-12-01
     contentSha256: 8805a4f4273a80f3c548e326cd553ad98097e7869c7b9d4f0eac4d509a9a1d56
+  - scope: MAT:D
+    name: M. Teguh S.
+    role: Guru Matematika dan IPA
+    date: 2026-12-01
+    contentSha256: 2df15ae7c06f4f5db5dc45a7b39d0b1373673a9083aad5d1747aa1bc4ad8a53d
