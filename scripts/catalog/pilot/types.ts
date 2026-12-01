@@ -32,7 +32,12 @@ export interface PilotSlide {
   /** [nama, ekspresi]; ekspresi pertama disorot */
   m?: [string, string][];
   tip?: string;
+  /** animasi (blok "Animasi kode"), tampil sesudah paragraf slide; lihat scripts/catalog/pilot/anim/ */
+  anim?: PilotAnim;
 }
+
+/** Blok "Animasi kode": label = judul iframe untuk pembaca layar; height dalam px (120–720). */
+export interface PilotAnim { label: string; height: number; html?: string; css?: string; js: string }
 
 export interface PilotCore {
   /** id inti di peta referensi IntiVerse (mis. C1, VEKTOR); menjadi bagian alias MAP */

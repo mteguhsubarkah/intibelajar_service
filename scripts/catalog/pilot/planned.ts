@@ -16,6 +16,7 @@ import { IPA_FIS_E } from './ipa-fis-e.js';
 import { KIMIA_LENGKAP } from './kimia-lengkap.js';
 import { BIOLOGI_LENGKAP } from './biologi-lengkap.js';
 import { SMP_LENGKAP } from './smp-lengkap.js';
+import { ANIM_KEYS, withAnim } from './anim/index.js';
 
 /** Materi dan soal yang sudah ditulis, per "KODE_TOPIK:ID_INTI". Inti yang punya isi di sini menjadi READY. */
 const CONTENT: Record<string, Pick<PilotCore, 'slides' | 'q' | 'min'>> = {
@@ -639,8 +640,10 @@ for (const key of Object.keys(CONTENT)) {
 export const PLANNED_TOPICS: PilotTopic[] = STRUCTURE.map(t => ({ ...t, cores: t.cores.map(c => {
   // Inti tersembunyi (Tahap 3 audit Fisika) tidak membawa isi lagi; isinya dipakai ulang oleh inti barunya.
   const key = `${t.code}:${c.id}`, add = c.hidden ? undefined : CONTENT[key];
-  return { ...c, ...add, ...(add?.q ? { q: spread(key, add.q) } : {}) };
+  const slides = withAnim(key, add?.slides);
+  return { ...c, ...add, ...(slides ? { slides } : {}), ...(add?.q ? { q: spread(key, add.q) } : {}) };
 }) }));
+for (const key of ANIM_KEYS) if (!CONTENT[key]?.slides) throw new Error(`animasi untuk inti tanpa materi: ${key}`);
 
 export const PLANNED_RELATIONS: PilotRelation[] = [
   { from: "MAT.C26.D.BILANGAN", to: "MAT.C26.D.RASIO", kind: "REQUIRES", label: "Konsep dasar operasi bilangan mendukung rasio", decision: 'D9' },
