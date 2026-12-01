@@ -1725,6 +1725,21 @@ sets:
         - items
       evidence:
         - semua soal inti ini
+  - code: MAT.C26.D.BILANGAN.S.GARIS
+    title: Latihan Bilangan bulat dan garis bilangan
+    origin: CONCEPT_LESSON
+    items:
+      - MAT.C26.D.BILANGAN.Q.GARIS_1
+      - MAT.C26.D.BILANGAN.Q.GARIS_2
+      - MAT.C26.D.BILANGAN.Q.GARIS_3
+      - MAT.C26.D.BILANGAN.Q.GARIS_4
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
   - code: MAT.C26.D.BILANGAN.S.BULAT
     title: Latihan Penjumlahan dan pengurangan bilangan bulat
     origin: CONCEPT_LESSON
@@ -1732,6 +1747,21 @@ sets:
       - MAT.C26.D.BILANGAN.Q.BULAT_1
       - MAT.C26.D.BILANGAN.Q.BULAT_2
       - MAT.C26.D.BILANGAN.Q.BULAT_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: MAT.C26.D.BILANGAN.S.KALIBAGI
+    title: Latihan Perkalian dan pembagian bilangan bulat
+    origin: CONCEPT_LESSON
+    items:
+      - MAT.C26.D.BILANGAN.Q.KALIBAGI_1
+      - MAT.C26.D.BILANGAN.Q.KALIBAGI_2
+      - MAT.C26.D.BILANGAN.Q.KALIBAGI_3
+      - MAT.C26.D.BILANGAN.Q.KALIBAGI_4
     review:
       status: PROPOSED
       decision: D7
@@ -1865,6 +1895,21 @@ sets:
         - items
       evidence:
         - semua soal inti ini
+  - code: MAT.C26.D.RASIO.S.SOSIAL
+    title: Latihan Aritmetika sosial
+    origin: CONCEPT_LESSON
+    items:
+      - MAT.C26.D.RASIO.Q.SOSIAL_1
+      - MAT.C26.D.RASIO.Q.SOSIAL_2
+      - MAT.C26.D.RASIO.Q.SOSIAL_3
+      - MAT.C26.D.RASIO.Q.SOSIAL_4
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
   - code: MAT.C26.D.RASIO.S.BERBALIK
     title: Latihan Perbandingan berbalik nilai
     origin: CONCEPT_LESSON
@@ -1921,6 +1966,20 @@ sets:
         - items
       evidence:
         - semua soal inti ini
+  - code: MAT.C26.D.FUNGSI.S.HIMPUNAN
+    title: Latihan Himpunan dan diagram Venn
+    origin: CONCEPT_LESSON
+    items:
+      - MAT.C26.D.FUNGSI.Q.HIMPUNAN_1
+      - MAT.C26.D.FUNGSI.Q.HIMPUNAN_2
+      - MAT.C26.D.FUNGSI.Q.HIMPUNAN_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
   - code: MAT.C26.D.FUNGSI.S.FUNGSI_DAN_GRAFIK
     title: Latihan Fungsi dan grafik
     origin: CONCEPT_LESSON
@@ -1928,6 +1987,49 @@ sets:
       - MAT.C26.D.FUNGSI.Q.FUNGSI_DAN_GRAFIK_1
       - MAT.C26.D.FUNGSI.Q.FUNGSI_DAN_GRAFIK_2
       - MAT.C26.D.FUNGSI.Q.FUNGSI_DAN_GRAFIK_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: MAT.C26.D.FUNGSI.S.KARTESIUS
+    title: Latihan Koordinat Kartesius
+    origin: CONCEPT_LESSON
+    items:
+      - MAT.C26.D.FUNGSI.Q.KARTESIUS_1
+      - MAT.C26.D.FUNGSI.Q.KARTESIUS_2
+      - MAT.C26.D.FUNGSI.Q.KARTESIUS_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: MAT.C26.D.FUNGSI.S.GRADIEN
+    title: Latihan Gradien garis lurus
+    origin: CONCEPT_LESSON
+    items:
+      - MAT.C26.D.FUNGSI.Q.GRADIEN_1
+      - MAT.C26.D.FUNGSI.Q.GRADIEN_2
+      - MAT.C26.D.FUNGSI.Q.GRADIEN_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: MAT.C26.D.FUNGSI.S.PGL
+    title: Latihan Persamaan garis lurus
+    origin: CONCEPT_LESSON
+    items:
+      - MAT.C26.D.FUNGSI.Q.PGL_1
+      - MAT.C26.D.FUNGSI.Q.PGL_2
+      - MAT.C26.D.FUNGSI.Q.PGL_3
+      - MAT.C26.D.FUNGSI.Q.PGL_4
     review:
       status: PROPOSED
       decision: D7
@@ -1956,6 +2058,21 @@ sets:
       - MAT.C26.D.FUNGSI.Q.ELIMINASI_1
       - MAT.C26.D.FUNGSI.Q.ELIMINASI_2
       - MAT.C26.D.FUNGSI.Q.ELIMINASI_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: MAT.C26.D.GEOMETRI.S.ANTARSUDUT
+    title: Latihan Hubungan antarsudut
+    origin: CONCEPT_LESSON
+    items:
+      - MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_1
+      - MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_2
+      - MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_3
+      - MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_4
     review:
       status: PROPOSED
       decision: D7
@@ -1998,6 +2115,20 @@ sets:
       - MAT.C26.D.GEOMETRI.Q.KONGRUEN_1
       - MAT.C26.D.GEOMETRI.Q.KONGRUEN_2
       - MAT.C26.D.GEOMETRI.Q.KONGRUEN_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: MAT.C26.D.PENGUKURAN.S.LINGKARAN
+    title: Latihan Keliling dan luas lingkaran
+    origin: CONCEPT_LESSON
+    items:
+      - MAT.C26.D.PENGUKURAN.Q.LINGKARAN_1
+      - MAT.C26.D.PENGUKURAN.Q.LINGKARAN_2
+      - MAT.C26.D.PENGUKURAN.Q.LINGKARAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -2061,6 +2192,20 @@ sets:
         - items
       evidence:
         - semua soal inti ini
+  - code: MAT.C26.D.DATA.S.PENYAJIAN
+    title: Latihan Penyajian data dengan diagram
+    origin: CONCEPT_LESSON
+    items:
+      - MAT.C26.D.DATA.Q.PENYAJIAN_1
+      - MAT.C26.D.DATA.Q.PENYAJIAN_2
+      - MAT.C26.D.DATA.Q.PENYAJIAN_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
   - code: MAT.C26.D.DATA.S.SAMPEL_DAN_UKURAN_PEMUSATAN
     title: Latihan Sampel & ukuran pemusatan
     origin: CONCEPT_LESSON
@@ -2068,6 +2213,20 @@ sets:
       - MAT.C26.D.DATA.Q.SAMPEL_DAN_UKURAN_PEMUSATAN_1
       - MAT.C26.D.DATA.Q.SAMPEL_DAN_UKURAN_PEMUSATAN_2
       - MAT.C26.D.DATA.Q.SAMPEL_DAN_UKURAN_PEMUSATAN_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: MAT.C26.D.DATA.S.SEBARAN
+    title: Latihan Ukuran penyebaran data
+    origin: CONCEPT_LESSON
+    items:
+      - MAT.C26.D.DATA.Q.SEBARAN_1
+      - MAT.C26.D.DATA.Q.SEBARAN_2
+      - MAT.C26.D.DATA.Q.SEBARAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -2992,6 +3151,90 @@ sets:
       - BIO.C26.D.TUMBUH.Q.DAURHIDUP_1
       - BIO.C26.D.TUMBUH.Q.DAURHIDUP_2
       - BIO.C26.D.TUMBUH.Q.DAURHIDUP_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: BIO.C26.D.TANAH.S.PEMBENTUKAN
+    title: Latihan Pembentukan dan lapisan tanah
+    origin: CONCEPT_LESSON
+    items:
+      - BIO.C26.D.TANAH.Q.PEMBENTUKAN_1
+      - BIO.C26.D.TANAH.Q.PEMBENTUKAN_2
+      - BIO.C26.D.TANAH.Q.PEMBENTUKAN_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: BIO.C26.D.TANAH.S.KOMPOSISI
+    title: Latihan Komposisi dan organisme tanah
+    origin: CONCEPT_LESSON
+    items:
+      - BIO.C26.D.TANAH.Q.KOMPOSISI_1
+      - BIO.C26.D.TANAH.Q.KOMPOSISI_2
+      - BIO.C26.D.TANAH.Q.KOMPOSISI_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: BIO.C26.D.TANAH.S.KONSERVASI
+    title: Latihan Kerusakan dan konservasi tanah
+    origin: CONCEPT_LESSON
+    items:
+      - BIO.C26.D.TANAH.Q.KONSERVASI_1
+      - BIO.C26.D.TANAH.Q.KONSERVASI_2
+      - BIO.C26.D.TANAH.Q.KONSERVASI_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: BIO.C26.D.LINGKUNGAN.S.PENCEMARAN
+    title: Latihan Pencemaran air, udara, dan tanah
+    origin: CONCEPT_LESSON
+    items:
+      - BIO.C26.D.LINGKUNGAN.Q.PENCEMARAN_1
+      - BIO.C26.D.LINGKUNGAN.Q.PENCEMARAN_2
+      - BIO.C26.D.LINGKUNGAN.Q.PENCEMARAN_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: BIO.C26.D.LINGKUNGAN.S.IKLIM
+    title: Latihan Pemanasan global dan perubahan iklim
+    origin: CONCEPT_LESSON
+    items:
+      - BIO.C26.D.LINGKUNGAN.Q.IKLIM_1
+      - BIO.C26.D.LINGKUNGAN.Q.IKLIM_2
+      - BIO.C26.D.LINGKUNGAN.Q.IKLIM_3
+    review:
+      status: PROPOSED
+      decision: D7
+      fields:
+        - items
+      evidence:
+        - semua soal inti ini
+  - code: BIO.C26.D.LINGKUNGAN.S.BERKELANJUTAN
+    title: Latihan Gaya hidup berkelanjutan
+    origin: CONCEPT_LESSON
+    items:
+      - BIO.C26.D.LINGKUNGAN.Q.BERKELANJUTAN_1
+      - BIO.C26.D.LINGKUNGAN.Q.BERKELANJUTAN_2
+      - BIO.C26.D.LINGKUNGAN.Q.BERKELANJUTAN_3
     review:
       status: PROPOSED
       decision: D7

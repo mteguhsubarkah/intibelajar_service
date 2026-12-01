@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.TANAH.Q.KONSERVASI_3
+familyCode: BIO.C26.D.TANAH.F.KONSERVASI_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.TANAH.KERUSAKAN_DAN_KONSERVASI_TANAH
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Tindakan yang paling menjaga kesuburan tanah dalam jangka panjang adalah …
+  options:
+    - id: a
+      label: menggilir jenis tanaman dan memberi kompos
+    - id: b
+      label: memberi pupuk kimia sebanyak-banyaknya setiap musim
+    - id: c
+      label: membakar sisa panen di lahan
+    - id: d
+      label: menanam satu jenis tanaman terus-menerus
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - menggilir jenis tanaman dan memberi kompos
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.TANAH.KERUSAKAN_DAN_KONSERVASI_TANAH
+  feedback:
+    correct: Rotasi tanaman dan kompos mengembalikan hara dan memperbaiki struktur tanah; pupuk kimia berlebihan dan pembakaran merusaknya.
+    incorrect: Jawabannya menggilir jenis tanaman dan memberi kompos. Rotasi tanaman dan kompos mengembalikan hara dan memperbaiki struktur tanah; pupuk kimia berlebihan dan pembakaran merusaknya.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.DATA.Q.SEBARAN_2
+familyCode: MAT.C26.D.DATA.F.SEBARAN_2
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.DATA.UKURAN_PENYEBARAN_DATA
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: "Nilai kelompok A: 70, 72, 75, 78, 80. Nilai kelompok B: 50, 60, 75, 90, 100. Pernyataan yang benar adalah …"
+  options:
+    - id: a
+      label: Nilai kelompok A lebih menyebar karena datanya rapat.
+    - id: b
+      label: Kedua kelompok punya jangkauan yang sama.
+    - id: c
+      label: Rata-rata keduanya sama, tetapi nilai kelompok B lebih menyebar.
+    - id: d
+      label: Rata-rata kelompok B lebih besar karena ada nilai 100.
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - Rata-rata keduanya sama, tetapi nilai kelompok B lebih menyebar.
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.DATA.UKURAN_PENYEBARAN_DATA
+  feedback:
+    correct: "Kedua rata-rata = 375 : 5 = 75. Jangkauan A = 10, jangkauan B = 50, jadi B lebih menyebar."
+    incorrect: "Jawabannya Rata-rata keduanya sama, tetapi nilai kelompok B lebih menyebar.. Kedua rata-rata = 375 : 5 = 75. Jangkauan A = 10, jangkauan B = 50, jadi B lebih menyebar."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: BIO.C26.D.TANAH.L.KOMPOSISI
+title: Komposisi dan organisme tanah
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - BIO.C26.D.TANAH.KOMPOSISI_DAN_ORGANISME_TANAH
+blocks:
+  - type: heading
+    slide: 0
+    text: Isi tanah
+  - type: text
+    slide: 0
+    text: Tanah berisi **mineral** (pasir, debu, liat), **bahan organik** (humus), **air**, dan **udara**.
+  - type: text
+    slide: 0
+    text: Tanah **berpasir** cepat meloloskan air; tanah **liat** menahan air dan mudah becek. Tanah lempung (campuran) paling cocok untuk banyak tanaman.
+  - type: math
+    slide: 0
+    name: komponen tanah
+    expression: mineral + humus + air + udara
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Makhluk hidup di tanah
+  - type: text
+    slide: 1
+    text: "**Cacing tanah** membuat lubang sehingga tanah gembur dan udara masuk."
+  - type: text
+    slide: 1
+    text: "**Bakteri dan jamur** menguraikan sisa makhluk hidup menjadi unsur hara. Bakteri Rhizobium di bintil akar kacang-kacangan mengikat nitrogen dari udara."
+  - type: math
+    slide: 1
+    name: dekomposer
+    expression: sisa makhluk hidup → unsur hara
+    highlight: true
+  - type: tip
+    slide: 1
+    text: Tanah yang banyak cacingnya biasanya tanah yang sehat.
+checks:
+  - question: BIO.C26.D.TANAH.Q.KOMPOSISI_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: BIO.C26.D.TANAH.S.KOMPOSISI
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.TANAH.Q.PEMBENTUKAN_2
+familyCode: BIO.C26.D.TANAH.F.PEMBENTUKAN_2
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.TANAH.PEMBENTUKAN_DAN_LAPISAN_TANAH
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Akar pohon yang tumbuh di celah batu lama-kelamaan memecah batu itu. Peristiwa ini adalah contoh pelapukan …
+  options:
+    - id: a
+      label: biologi
+    - id: b
+      label: kimia
+    - id: c
+      label: fisika karena perubahan suhu
+    - id: d
+      label: buatan manusia
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - biologi
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.TANAH.PEMBENTUKAN_DAN_LAPISAN_TANAH
+  feedback:
+    correct: Pelapukan oleh makhluk hidup (akar, lumut, hewan) disebut pelapukan biologi.
+    incorrect: Jawabannya biologi. Pelapukan oleh makhluk hidup (akar, lumut, hewan) disebut pelapukan biologi.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

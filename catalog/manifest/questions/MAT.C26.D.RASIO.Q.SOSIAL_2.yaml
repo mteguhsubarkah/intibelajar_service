@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.RASIO.Q.SOSIAL_2
+familyCode: MAT.C26.D.RASIO.F.SOSIAL_2
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Harga sepasang sepatu Rp350.000 dan mendapat diskon 20%. Harga yang dibayar adalah …
+  options:
+    - id: a
+      label: Rp300.000
+    - id: b
+      label: Rp280.000
+    - id: c
+      label: Rp70.000
+    - id: d
+      label: Rp330.000
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - Rp280.000
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
+  feedback:
+    correct: Diskon 20% × 350.000 = Rp70.000, jadi yang dibayar 350.000 − 70.000 = Rp280.000.
+    incorrect: Jawabannya Rp280.000. Diskon 20% × 350.000 = Rp70.000, jadi yang dibayar 350.000 − 70.000 = Rp280.000.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

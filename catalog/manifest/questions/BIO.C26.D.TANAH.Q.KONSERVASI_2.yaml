@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.TANAH.Q.KONSERVASI_2
+familyCode: BIO.C26.D.TANAH.F.KONSERVASI_2
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.TANAH.KERUSAKAN_DAN_KONSERVASI_TANAH
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Penyebab utama erosi di lereng yang gundul adalah …
+  options:
+    - id: a
+      label: air hujan di lereng lebih asam
+    - id: b
+      label: tidak ada akar tanaman yang mengikat tanah, sehingga air hujan mudah mengikis tanah
+    - id: c
+      label: tanah di lereng terlalu banyak mengandung humus
+    - id: d
+      label: cacing tanah membuat terlalu banyak lubang
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - tidak ada akar tanaman yang mengikat tanah, sehingga air hujan mudah mengikis tanah
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.TANAH.KERUSAKAN_DAN_KONSERVASI_TANAH
+  feedback:
+    correct: Akar tanaman mengikat tanah dan daun menahan air hujan; tanpa keduanya, tanah mudah terbawa air.
+    incorrect: Jawabannya tidak ada akar tanaman yang mengikat tanah, sehingga air hujan mudah mengikis tanah. Akar tanaman mengikat tanah dan daun menahan air hujan; tanpa keduanya, tanah mudah terbawa air.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

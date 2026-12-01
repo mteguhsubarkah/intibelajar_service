@@ -26,9 +26,10 @@ test('Bab per kelas view: kelas 7 Matematika, Bab 1 Bilangan Bulat berurutan, st
   const bab1 = v.books[0].chapters[0];
   assert.equal(`${bab1.no}: ${bab1.title}`, 'Bab 1: Bilangan Bulat');
   assert.deepEqual(bab1.cores.map((c: any) => [c.title, c.status.key]), [
-    ['Bilangan bulat dan garis bilangan', 'planned'],
+    // 1 Des 2026: kedua inti yang tadinya "Segera" kini punya materi dan soal
+    ['Bilangan bulat dan garis bilangan', 'ready'],
     ['Penjumlahan dan pengurangan bilangan bulat', 'ready'],
-    ['Perkalian dan pembagian bilangan bulat', 'planned'],
+    ['Perkalian dan pembagian bilangan bulat', 'ready'],
   ]);
   assert.ok(bab1.cores[1].lesson && bab1.cores[1].practice > 0, 'inti siap punya materi dan latihan');
   assert.equal(v.totals.missing, 0);

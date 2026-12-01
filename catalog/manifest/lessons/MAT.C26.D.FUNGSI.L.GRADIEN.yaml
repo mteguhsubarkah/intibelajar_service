@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.L.GRADIEN
+title: Gradien garis lurus
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS
+blocks:
+  - type: heading
+    slide: 0
+    text: Kemiringan garis
+  - type: text
+    slide: 0
+    text: "**Gradien** (m) menyatakan kemiringan garis: perubahan y dibagi perubahan x."
+  - type: text
+    slide: 0
+    text: Garis naik ke kanan bergradien positif, turun ke kanan negatif, dan garis mendatar bergradien nol.
+  - type: math
+    slide: 0
+    name: gradien
+    expression: "m = (y₂ − y₁) : (x₂ − x₁)"
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Gradien dari persamaan
+  - type: text
+    slide: 1
+    text: "Pada garis y = mx + c, gradiennya langsung terbaca: m. Bentuk ax + by = c diubah dulu menjadi y = … ."
+  - type: text
+    slide: 1
+    text: "Garis **sejajar** bergradien sama. Garis **tegak lurus**: m₁ × m₂ = −1."
+  - type: math
+    slide: 1
+    name: tegak lurus
+    expression: m₁ × m₂ = −1
+    highlight: true
+  - type: tip
+    slide: 1
+    text: Untuk ax + by = c, gradiennya −a/b.
+checks:
+  - question: MAT.C26.D.FUNGSI.Q.GRADIEN_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: MAT.C26.D.FUNGSI.S.GRADIEN
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

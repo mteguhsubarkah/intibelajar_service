@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.LINGKUNGAN.Q.IKLIM_3
+familyCode: BIO.C26.D.LINGKUNGAN.F.IKLIM_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Pernyataan yang benar tentang efek rumah kaca adalah …
+  options:
+    - id: a
+      label: gas rumah kaca memantulkan semua sinar Matahari kembali ke angkasa
+    - id: b
+      label: efek rumah kaca hanya terjadi di dalam rumah kaca tanaman
+    - id: c
+      label: efek rumah kaca membuat lapisan ozon makin tebal
+    - id: d
+      label: gas tertentu di atmosfer menahan panas dari permukaan Bumi sehingga suhu Bumi naik
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - gas tertentu di atmosfer menahan panas dari permukaan Bumi sehingga suhu Bumi naik
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM
+  feedback:
+    correct: Gas rumah kaca menyerap dan menahan panas yang dipancarkan permukaan Bumi.
+    incorrect: Jawabannya gas tertentu di atmosfer menahan panas dari permukaan Bumi sehingga suhu Bumi naik. Gas rumah kaca menyerap dan menahan panas yang dipancarkan permukaan Bumi.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -9,8 +9,9 @@ bekal: []
 aliases: []
 units: []
 concepts:
-  - code: MAT.C26.D.FUNGSI.FUNGSI_DAN_GRAFIK
-    title: Fungsi dan grafik
+  - code: MAT.C26.D.FUNGSI.HIMPUNAN_DAN_DIAGRAM_VENN
+    title: Himpunan dan diagram Venn
+    subtitle: Anggota, irisan, gabungan, dan diagram Venn
     objectives: []
     misconceptions: []
     ordinal: 1
@@ -21,12 +22,67 @@ concepts:
     availability: READY
     aliases:
       - ns: MAP
+        value: mat-d-fungsi-himpunan
+  - code: MAT.C26.D.FUNGSI.FUNGSI_DAN_GRAFIK
+    title: Fungsi dan grafik
+    objectives: []
+    misconceptions: []
+    ordinal: 2
+    estimatedMinutes: 4
+    grade: 8
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
         value: mat-d-fungsi-c1
+  - code: MAT.C26.D.FUNGSI.KOORDINAT_KARTESIUS
+    title: Koordinat Kartesius
+    subtitle: Titik (x, y), kuadran, dan jarak ke sumbu
+    objectives: []
+    misconceptions: []
+    ordinal: 3
+    estimatedMinutes: 4
+    grade: 8
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: mat-d-fungsi-kartesius
+  - code: MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS
+    title: Gradien garis lurus
+    subtitle: Kemiringan garis, garis sejajar dan tegak lurus
+    objectives: []
+    misconceptions: []
+    ordinal: 4
+    estimatedMinutes: 4
+    grade: 8
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: mat-d-fungsi-gradien
+  - code: MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
+    title: Persamaan garis lurus
+    subtitle: Menyusun y = mx + c dari titik dan gradien
+    objectives: []
+    misconceptions: []
+    ordinal: 5
+    estimatedMinutes: 5
+    grade: 8
+    hidden: false
+    capstone: false
+    availability: READY
+    aliases:
+      - ns: MAP
+        value: mat-d-fungsi-pgl
   - code: MAT.C26.D.FUNGSI.SISTEM_PERSAMAAN_LINEAR
     title: Sistem persamaan linear
     objectives: []
     misconceptions: []
-    ordinal: 2
+    ordinal: 6
     estimatedMinutes: 5
     grade: 9
     hidden: false
@@ -39,7 +95,7 @@ concepts:
     title: Eliminasi & substitusi SPLDV
     objectives: []
     misconceptions: []
-    ordinal: 3
+    ordinal: 7
     estimatedMinutes: 5
     grade: 9
     hidden: false
@@ -51,6 +107,18 @@ concepts:
 prerequisites:
   - concept: MAT.C26.D.FUNGSI.ELIMINASI_DAN_SUBSTITUSI_SPLDV
     requires: MAT.C26.D.FUNGSI.FUNGSI_DAN_GRAFIK
+    kind: SOFT
+  - concept: MAT.C26.D.FUNGSI.FUNGSI_DAN_GRAFIK
+    requires: MAT.C26.D.FUNGSI.HIMPUNAN_DAN_DIAGRAM_VENN
+    kind: SOFT
+  - concept: MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS
+    requires: MAT.C26.D.FUNGSI.KOORDINAT_KARTESIUS
+    kind: HARD
+  - concept: MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
+    requires: MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS
+    kind: HARD
+  - concept: MAT.C26.D.FUNGSI.SISTEM_PERSAMAAN_LINEAR
+    requires: MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
     kind: SOFT
 review:
   status: PROPOSED

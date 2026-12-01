@@ -23,8 +23,8 @@ export const GRADES: Record<string, Placement> = {
   'MAT.C26.D.ALJABAR': { all: 7, PERSAMAAN_DAN_PERTIDAKSAMAAN: 8, PERSAMAAN_LINEAR_SATU_VARIABEL: 8 },
   'MAT.C26.D.FUNGSI': { all: 8, SISTEM_PERSAMAAN_LINEAR: 9, ELIMINASI_DAN_SUBSTITUSI_SPLDV: 9 }, // VIII relasi-fungsi-garis; IX SPLDV
   'MAT.C26.D.GEOMETRI': { all: 7, TEOREMA_PYTHAGORAS: 8, KONGRUEN_DAN_SEBANGUN: 9 },
-  'MAT.C26.D.PENGUKURAN': { all: 9, BUSUR_DAN_JURING_LINGKARAN: 8 }, // IX Bab 2 bangun ruang, Bab 3 transformasi geometri
-  'MAT.C26.D.DATA': { all: 8, PELUANG_DAN_FREKUENSI_RELATIF: 9, SAMPEL_REPRESENTATIF: 9 },
+  'MAT.C26.D.PENGUKURAN': { all: 9, BUSUR_DAN_JURING_LINGKARAN: 8, KELILING_DAN_LUAS_LINGKARAN: 8 }, // IX Bab 2 bangun ruang, Bab 3 transformasi geometri; lingkaran di kelas 8 menurut dokumen sekolah
+  'MAT.C26.D.DATA': { all: 8, PENYAJIAN_DATA_DENGAN_DIAGRAM: 7, PELUANG_DAN_FREKUENSI_RELATIF: 9, SAMPEL_REPRESENTATIF: 9 }, // VII Bab 6 data dan diagram
   // ---------------- Matematika SMA ----------------
   'MAT.EKS': 10, 'MAT.BAR': 10, 'MAT.SPL': 10, 'MAT.KUA': 10, 'MAT.STP': 10, 'MAT.C26.E.SPLTV': 10,
   // Matematika X edisi revisi 2023: Vektor pindah ke Matematika Tingkat Lanjut XI (Bab IV); trigonometri lanjut ke
@@ -67,6 +67,7 @@ export const GRADES: Record<string, Placement> = {
   'BIO.C26.D.KLASIFIKASI': 7, 'BIO.C26.D.EKOLOGI': 7,
   'BIO.C26.D.ORGAN': 8,
   'BIO.C26.D.KOORDINASI': 9, 'BIO.C26.D.GENETIKA': 9, 'BIO.C26.D.TUMBUH': 9,
+  'BIO.C26.D.TANAH': 8, 'BIO.C26.D.LINGKUNGAN': 9, // IPA VIII rev 2024 Bab VII; IPA IX rev 2025 Bab 6
   'BIO.C26.E.BIODIVERSITAS': 10, 'BIO.C26.E.EKOSISTEM': 10, 'BIO.C26.E.MIKROBA': 10, 'BIO.C26.E.KLASIFIKASI': 10, 'BIO.C26.E.LIMBAH': 10,
   'BIO.C26.F.SEL': { all: 11, ENZIM_DAN_METABOLISME: 12, RESPIRASI_SEL_DAN_ATP: 12, FOTOSINTESIS_DAN_ANABOLISME: 12 },
   'BIO.C26.F.ORGAN': 11, 'BIO.C26.F.TUMBUHAN': 11, 'BIO.C26.F.GERAK': 11, 'BIO.C26.F.IMUN': 11,

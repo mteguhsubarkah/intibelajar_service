@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.RASIO.Q.SOSIAL_3
+familyCode: MAT.C26.D.RASIO.F.SOSIAL_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Rina menabung Rp2.000.000 dengan bunga tunggal 6% per tahun. Besar bunga setelah 8 bulan adalah …
+  options:
+    - id: a
+      label: Rp80.000
+    - id: b
+      label: Rp120.000
+    - id: c
+      label: Rp960.000
+    - id: d
+      label: Rp96.000
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - Rp80.000
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
+  feedback:
+    correct: 2.000.000 × 6% × 8/12 = 120.000 × 8/12 = Rp80.000.
+    incorrect: Jawabannya Rp80.000. 2.000.000 × 6% × 8/12 = 120.000 × 8/12 = Rp80.000.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

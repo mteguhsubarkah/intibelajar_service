@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.LINGKUNGAN.Q.IKLIM_1
+familyCode: BIO.C26.D.LINGKUNGAN.F.IKLIM_1
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Gas rumah kaca utama yang dihasilkan dari pembakaran bensin, solar, dan batu bara adalah …
+  options:
+    - id: a
+      label: helium (He)
+    - id: b
+      label: karbon dioksida (CO₂)
+    - id: c
+      label: oksigen (O₂)
+    - id: d
+      label: nitrogen (N₂)
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - karbon dioksida (CO₂)
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM
+  feedback:
+    correct: Bahan bakar fosil mengandung karbon; saat dibakar menghasilkan CO₂.
+    incorrect: Jawabannya karbon dioksida (CO₂). Bahan bakar fosil mengandung karbon; saat dibakar menghasilkan CO₂.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

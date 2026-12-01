@@ -1,0 +1,61 @@
+schemaVersion: 1
+code: MAT.C26.D.GEOMETRI.L.ANTARSUDUT
+title: Hubungan antarsudut
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT
+blocks:
+  - type: heading
+    slide: 0
+    text: Pasangan sudut
+  - type: text
+    slide: 0
+    text: "**Berpelurus**: jumlahnya 180°. **Berpenyiku**: jumlahnya 90°."
+  - type: text
+    slide: 0
+    text: "**Bertolak belakang**: dua sudut yang berhadapan di titik potong dua garis, besarnya **sama**."
+  - type: math
+    slide: 0
+    name: berpelurus
+    expression: a + b = 180°
+    highlight: true
+  - type: math
+    slide: 0
+    name: berpenyiku
+    expression: a + b = 90°
+  - type: heading
+    slide: 1
+    text: Dua garis sejajar dipotong garis lain
+  - type: text
+    slide: 1
+    text: Sudut **sehadap** sama besar. Sudut **dalam berseberangan** dan **luar berseberangan** juga sama besar.
+  - type: text
+    slide: 1
+    text: Sudut **dalam sepihak** (di sisi yang sama, di antara dua garis sejajar) jumlahnya 180°.
+  - type: math
+    slide: 1
+    name: sehadap
+    expression: sama besar
+    highlight: true
+  - type: math
+    slide: 1
+    name: dalam sepihak
+    expression: jumlah 180°
+  - type: tip
+    slide: 1
+    text: Gambar huruf F (sehadap), Z (berseberangan), dan C/U (sepihak) untuk mengingatnya.
+checks:
+  - question: MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: MAT.C26.D.GEOMETRI.S.ANTARSUDUT
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

@@ -1078,8 +1078,20 @@ Materi: 3 · Soal: 7
 
 ## Bilangan dan operasi (MAT.C26.D.BILANGAN)
 
-Materi: 5 · Soal: 15
+Materi: 7 · Soal: 23
 
+- [ ] **MAT.C26.D.BILANGAN.Q.GARIS_1** — Bilangan bulat yang terletak di antara −3 dan 2 adalah …
+  A. −3, −2, −1, 0, 1, 2 · B. −2, −1, 1 · C. −1, 0, 1 · D. −2, −1, 0, 1
+  Kunci: **D** · Di antara −3 dan 2 (tanpa −3 dan 2) ada −2, −1, 0, dan 1. Nol juga bilangan bulat.
+- [ ] **MAT.C26.D.BILANGAN.Q.GARIS_2** — Suhu kota A −6 °C, kota B −2 °C, kota C 3 °C, dan kota D −9 °C. Kota yang paling dingin adalah …
+  A. kota D · B. kota A · C. kota B · D. kota C
+  Kunci: **A** · −9 letaknya paling kiri di garis bilangan, jadi suhunya paling rendah.
+- [ ] **MAT.C26.D.BILANGAN.Q.GARIS_3** — Pernyataan yang benar adalah …
+  A. 0 < −3 · B. −5 < −2 · C. −5 > −2 · D. −1 < −4
+  Kunci: **B** · −5 ada di kiri −2, jadi −5 lebih kecil dari −2.
+- [ ] **MAT.C26.D.BILANGAN.Q.GARIS_4** — Di garis bilangan, bilangan yang letaknya 4 langkah di kiri angka 1 adalah …
+  A. −4 · B. 3 · C. −3 · D. 5
+  Kunci: **C** · Ke kiri berarti berkurang: 1 − 4 = −3.
 - [ ] **MAT.C26.D.BILANGAN.Q.BULAT_1** — Hasil dari 8 − (−3) adalah …
   A. 5 · B. −24 · C. 24 · D. 11
   Kunci: **D** · 8 − (−3) = 8 + 3 = 11.
@@ -1089,6 +1101,18 @@ Materi: 5 · Soal: 15
 - [ ] **MAT.C26.D.BILANGAN.Q.BULAT_3** — Urutan bilangan −7, 2, 0, −1 dari yang terkecil adalah …
   A. 2, 0, −1, −7 · B. −7, −1, 0, 2 · C. −1, −7, 0, 2 · D. 0, −1, 2, −7
   Kunci: **B** · Di garis bilangan, −7 paling kiri, lalu −1, 0, dan 2.
+- [ ] **MAT.C26.D.BILANGAN.Q.KALIBAGI_1** — Hasil dari (−6) × 4 adalah …
+  A. 24 · B. −10 · C. −2 · D. −24
+  Kunci: **D** · Tandanya berbeda, jadi hasilnya negatif: 6 × 4 = 24, menjadi −24.
+- [ ] **MAT.C26.D.BILANGAN.Q.KALIBAGI_2** — Hasil dari (−48) : (−6) adalah …
+  A. 8 · B. −8 · C. −42 · D. 54
+  Kunci: **A** · Tandanya sama, jadi hasilnya positif: 48 : 6 = 8.
+- [ ] **MAT.C26.D.BILANGAN.Q.KALIBAGI_3** — Suhu di sebuah gudang pendingin turun 3 °C setiap jam selama 5 jam. Perubahan suhu seluruhnya adalah …
+  A. 2 °C · B. −15 °C · C. 15 °C · D. −8 °C
+  Kunci: **B** · Turun ditulis negatif: 5 × (−3) = −15 °C.
+- [ ] **MAT.C26.D.BILANGAN.Q.KALIBAGI_4** — Hasil dari (−2) × (−3) × (−4) adalah …
+  A. −9 · B. 9 · C. −24 · D. 24
+  Kunci: **C** · Ada tiga tanda negatif (ganjil), jadi hasilnya negatif: 2 × 3 × 4 = 24, menjadi −24.
 - [ ] **MAT.C26.D.BILANGAN.Q.BILANGAN_RASIONAL_DAN_ESTIMASI_1** — Bilangan berikut yang **bukan** bilangan rasional adalah …
   A. −7 · B. √2 · C. 2/3 · D. 0,25
   Kunci: **B** · √2 tidak dapat ditulis sebagai pecahan a/b; desimalnya tidak berakhir dan tidak berulang. Bilangan lain dapat ditulis a/b.
@@ -1128,7 +1152,7 @@ Materi: 5 · Soal: 15
 
 ## Rasio, skala, dan laju (MAT.C26.D.RASIO)
 
-Materi: 6 · Soal: 18
+Materi: 7 · Soal: 22
 
 - [ ] **MAT.C26.D.RASIO.Q.PERBANDINGAN_SENILAI_1** — Harga 4 pensil Rp10.000. Harga 10 pensil yang sama adalah …
   A. Rp20.000 · B. Rp25.000 · C. Rp40.000 · D. Rp4.000
@@ -1175,6 +1199,18 @@ Materi: 6 · Soal: 18
 - [ ] **MAT.C26.D.RASIO.Q.LAJU_3** — Sebuah keran mengisi 120 liter air dalam 8 menit. Debit air keran adalah …
   A. 16 liter/menit · B. 15 liter/menit · C. 12 liter/menit · D. 960 liter/menit
   Kunci: **B** · Debit = volume : waktu = 120 : 8 = 15 liter per menit.
+- [ ] **MAT.C26.D.RASIO.Q.SOSIAL_1** — Pedagang membeli 20 kg jeruk seharga Rp200.000 dan menjual semuanya seharga Rp240.000. Persentase untungnya adalah …
+  A. 40% · B. 25% · C. 20% · D. 16,7%
+  Kunci: **C** · Untung Rp40.000, lalu 40.000 : 200.000 × 100% = 20%. Persentase dibandingkan dengan harga beli, bukan harga jual.
+- [ ] **MAT.C26.D.RASIO.Q.SOSIAL_2** — Harga sepasang sepatu Rp350.000 dan mendapat diskon 20%. Harga yang dibayar adalah …
+  A. Rp300.000 · B. Rp280.000 · C. Rp70.000 · D. Rp330.000
+  Kunci: **B** · Diskon 20% × 350.000 = Rp70.000, jadi yang dibayar 350.000 − 70.000 = Rp280.000.
+- [ ] **MAT.C26.D.RASIO.Q.SOSIAL_3** — Rina menabung Rp2.000.000 dengan bunga tunggal 6% per tahun. Besar bunga setelah 8 bulan adalah …
+  A. Rp80.000 · B. Rp120.000 · C. Rp960.000 · D. Rp96.000
+  Kunci: **A** · 2.000.000 × 6% × 8/12 = 120.000 × 8/12 = Rp80.000.
+- [ ] **MAT.C26.D.RASIO.Q.SOSIAL_4** — Sebuah tas dibeli seharga Rp50.000 lalu dijual dengan rugi 10%. Harga jualnya adalah …
+  A. Rp55.000 · B. Rp40.000 · C. Rp49.000 · D. Rp45.000
+  Kunci: **D** · Rugi 10% × 50.000 = Rp5.000, jadi harga jual 50.000 − 5.000 = Rp45.000.
 - [ ] **MAT.C26.D.RASIO.Q.BERBALIK_1** — Suatu pekerjaan selesai oleh 8 orang dalam 15 hari. Jika dikerjakan 12 orang, pekerjaan selesai dalam … hari.
   A. 22,5 · B. 10 · C. 12 · D. 18
   Kunci: **B** · 8 × 15 = 120 hari-kerja; 120 : 12 = 10 hari.
@@ -1219,8 +1255,17 @@ Materi: 3 · Soal: 9
 
 ## Relasi, fungsi linear, dan SPLDV (MAT.C26.D.FUNGSI)
 
-Materi: 3 · Soal: 9
+Materi: 7 · Soal: 22
 
+- [ ] **MAT.C26.D.FUNGSI.Q.HIMPUNAN_1** — A adalah himpunan bilangan prima yang kurang dari 10. Nilai n(A) adalah …
+  A. 5 · B. 3 · C. 9 · D. 4
+  Kunci: **D** · Bilangan prima kurang dari 10 adalah 2, 3, 5, dan 7. Angka 1 bukan bilangan prima.
+- [ ] **MAT.C26.D.FUNGSI.Q.HIMPUNAN_2** — A = {1, 2, 3, 4, 5} dan B = {2, 4, 6, 8}. A ∩ B adalah …
+  A. {2, 4} · B. {1, 2, 3, 4, 5, 6, 8} · C. {1, 3, 5} · D. {6, 8}
+  Kunci: **A** · Irisan berisi anggota yang ada di kedua himpunan: 2 dan 4. {1, 2, 3, 4, 5, 6, 8} adalah gabungannya.
+- [ ] **MAT.C26.D.FUNGSI.Q.HIMPUNAN_3** — Dari 40 siswa, 25 siswa suka matematika, 20 siswa suka IPA, dan 10 siswa suka keduanya. Banyak siswa yang tidak suka keduanya adalah …
+  A. 0 · B. 5 · C. 15 · D. 10
+  Kunci: **B** · Yang suka minimal satu: 25 + 20 − 10 = 35. Yang tidak suka keduanya: 40 − 35 = 5.
 - [ ] **MAT.C26.D.FUNGSI.Q.FUNGSI_DAN_GRAFIK_1** — Jika f(x) = 3x − 4, nilai f(5) adalah …
   A. −11 · B. 11 · C. 19 · D. 1
   Kunci: **B** · f(5) = 3 × 5 − 4 = 11.
@@ -1230,6 +1275,36 @@ Materi: 3 · Soal: 9
 - [ ] **MAT.C26.D.FUNGSI.Q.FUNGSI_DAN_GRAFIK_3** — Relasi berikut yang merupakan fungsi adalah …
   A. {(2, a), (2, b), (3, c)} · B. {(3, a), (3, b), (4, a)} · C. {(1, a), (1, b), (2, c)} · D. {(1, a), (2, a), (3, b)}
   Kunci: **D** · Setiap anggota domain (1, 2, 3) punya tepat satu pasangan. Pada pilihan lain ada anggota domain yang punya dua pasangan.
+- [ ] **MAT.C26.D.FUNGSI.Q.KARTESIUS_1** — Titik P(−3, 5) terletak di kuadran …
+  A. II · B. I · C. III · D. IV
+  Kunci: **A** · x negatif (kiri) dan y positif (atas): kuadran II.
+- [ ] **MAT.C26.D.FUNGSI.Q.KARTESIUS_2** — Jarak titik A(2, −4) ke sumbu x adalah …
+  A. 2 satuan · B. 6 satuan · C. −4 satuan · D. 4 satuan
+  Kunci: **D** · Jarak ke sumbu x dilihat dari y: |−4| = 4 satuan. Jarak tidak pernah negatif.
+- [ ] **MAT.C26.D.FUNGSI.Q.KARTESIUS_3** — Sebuah titik bergerak dari (1, 2) sejauh 3 satuan ke kiri lalu 4 satuan ke atas. Posisi akhirnya adalah …
+  A. (−2, −2) · B. (4, −2) · C. (−2, 6) · D. (4, 6)
+  Kunci: **C** · Ke kiri mengurangi x: 1 − 3 = −2. Ke atas menambah y: 2 + 4 = 6.
+- [ ] **MAT.C26.D.FUNGSI.Q.GRADIEN_1** — Gradien garis yang melalui titik (1, 2) dan (4, 11) adalah …
+  A. 9 · B. 3 · C. 1/3 · D. −3
+  Kunci: **B** · m = (11 − 2) : (4 − 1) = 9 : 3 = 3.
+- [ ] **MAT.C26.D.FUNGSI.Q.GRADIEN_2** — Gradien garis 2x + 4y = 8 adalah …
+  A. −2 · B. 1/2 · C. −1/2 · D. 2
+  Kunci: **C** · 4y = −2x + 8, jadi y = −½x + 2. Gradiennya −1/2.
+- [ ] **MAT.C26.D.FUNGSI.Q.GRADIEN_3** — Garis yang tegak lurus garis bergradien 2/3 memiliki gradien …
+  A. 3/2 · B. 2/3 · C. −2/3 · D. −3/2
+  Kunci: **D** · m₁ × m₂ = −1, jadi m₂ = −1 : (2/3) = −3/2.
+- [ ] **MAT.C26.D.FUNGSI.Q.PGL_1** — Persamaan garis yang bergradien 2 dan melalui titik (1, 5) adalah …
+  A. y = 2x − 3 · B. y = x + 4 · C. y = 2x + 3 · D. y = 2x + 5
+  Kunci: **C** · y − 5 = 2(x − 1), jadi y = 2x − 2 + 5 = 2x + 3.
+- [ ] **MAT.C26.D.FUNGSI.Q.PGL_2** — Persamaan garis yang melalui titik (0, 4) dan (2, 0) adalah …
+  A. y = 2x − 4 · B. y = −2x + 4 · C. y = 2x + 4 · D. y = −½x + 4
+  Kunci: **B** · m = (0 − 4) : (2 − 0) = −2, dan garis memotong sumbu y di 4: y = −2x + 4.
+- [ ] **MAT.C26.D.FUNGSI.Q.PGL_3** — Persamaan garis yang sejajar y = 3x − 1 dan melalui titik (2, 1) adalah …
+  A. y = 3x − 5 · B. y = 3x + 1 · C. y = −⅓x + 5/3 · D. y = 3x − 1
+  Kunci: **A** · Sejajar berarti m = 3: y − 1 = 3(x − 2), jadi y = 3x − 5.
+- [ ] **MAT.C26.D.FUNGSI.Q.PGL_4** — Tarif taksi Rp7.000 untuk buka pintu ditambah Rp5.000 per km. Ongkos perjalanan 8 km adalah …
+  A. Rp40.000 · B. Rp56.000 · C. Rp35.000 · D. Rp47.000
+  Kunci: **D** · y = 5.000 × 8 + 7.000 = 40.000 + 7.000 = Rp47.000.
 - [ ] **MAT.C26.D.FUNGSI.Q.SISTEM_PERSAMAAN_LINEAR_1** — Pasangan (x, y) yang memenuhi x + y = 7 dan x − y = 1 adalah …
   A. (4, 3) · B. (3, 4) · C. (5, 2) · D. (6, 1)
   Kunci: **A** · 4 + 3 = 7 dan 4 − 3 = 1. Pasangan (3, 4) hanya memenuhi persamaan pertama.
@@ -1251,8 +1326,20 @@ Materi: 3 · Soal: 9
 
 ## Sudut, kesebangunan & Pythagoras (MAT.C26.D.GEOMETRI)
 
-Materi: 3 · Soal: 9
+Materi: 4 · Soal: 13
 
+- [ ] **MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_1** — Sudut A dan sudut B saling berpelurus. Jika besar sudut A = 115°, besar sudut B adalah …
+  A. 65° · B. 25° · C. 115° · D. 245°
+  Kunci: **A** · Berpelurus berarti jumlahnya 180°: 180° − 115° = 65°.
+- [ ] **MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_2** — Dua sudut yang bertolak belakang besarnya (3x + 10)° dan (5x − 30)°. Nilai x adalah …
+  A. 10 · B. 25 · C. 40 · D. 20
+  Kunci: **D** · Sudut bertolak belakang sama besar: 3x + 10 = 5x − 30, sehingga 40 = 2x dan x = 20.
+- [ ] **MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_3** — Dua garis sejajar dipotong sebuah garis. Salah satu sudut dalam sepihak besarnya 72°. Besar pasangannya adalah …
+  A. 18° · B. 288° · C. 108° · D. 72°
+  Kunci: **C** · Sudut dalam sepihak jumlahnya 180°: 180° − 72° = 108°.
+- [ ] **MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_4** — Penyiku sudut 34° adalah …
+  A. 66° · B. 56° · C. 146° · D. 34°
+  Kunci: **B** · Berpenyiku berarti jumlahnya 90°: 90° − 34° = 56°. 146° adalah pelurusnya.
 - [ ] **MAT.C26.D.GEOMETRI.Q.SUDUT_DAN_KESEBANGUNAN_1** — Pelurus sudut 65° adalah …
   A. 125° · B. 295° · C. 25° · D. 115°
   Kunci: **D** · Sudut berpelurus berjumlah 180°: 180° − 65° = 115°. Jawaban 25° adalah penyikunya.
@@ -1283,8 +1370,17 @@ Materi: 3 · Soal: 9
 
 ## Lingkaran, bangun ruang & transformasi (MAT.C26.D.PENGUKURAN)
 
-Materi: 4 · Soal: 12
+Materi: 5 · Soal: 15
 
+- [ ] **MAT.C26.D.PENGUKURAN.Q.LINGKARAN_1** — Keliling lingkaran yang berjari-jari 7 cm (π = 22/7) adalah …
+  A. 154 cm · B. 88 cm · C. 44 cm · D. 22 cm
+  Kunci: **C** · K = 2 × 22/7 × 7 = 44 cm. 154 cm² adalah luasnya.
+- [ ] **MAT.C26.D.PENGUKURAN.Q.LINGKARAN_2** — Luas lingkaran yang berdiameter 20 cm (π = 3,14) adalah …
+  A. 628 cm² · B. 314 cm² · C. 1.256 cm² · D. 62,8 cm²
+  Kunci: **B** · Jari-jari = 10 cm, jadi L = 3,14 × 10 × 10 = 314 cm². 1.256 cm² muncul kalau diameter dipakai sebagai jari-jari.
+- [ ] **MAT.C26.D.PENGUKURAN.Q.LINGKARAN_3** — Sebuah roda berjari-jari 35 cm berputar 100 kali. Jarak yang ditempuh roda adalah …
+  A. 220 m · B. 110 m · C. 22 m · D. 2.200 m
+  Kunci: **A** · Satu putaran = keliling = 2 × 22/7 × 35 = 220 cm. 100 putaran = 22.000 cm = 220 m.
 - [ ] **MAT.C26.D.PENGUKURAN.Q.LUAS_VOLUME_DAN_SKALA_1** — Volume balok berukuran 10 cm × 6 cm × 5 cm adalah …
   A. 210 cm³ · B. 30 cm³ · C. 600 cm³ · D. 300 cm³
   Kunci: **D** · 10 × 6 × 5 = 300 cm³.
@@ -1324,8 +1420,17 @@ Materi: 4 · Soal: 12
 
 ## Data dan peluang sederhana (MAT.C26.D.DATA)
 
-Materi: 3 · Soal: 9
+Materi: 5 · Soal: 15
 
+- [ ] **MAT.C26.D.DATA.Q.PENYAJIAN_1** — Diagram yang paling tepat untuk menunjukkan perubahan suhu badan pasien dari jam ke jam adalah …
+  A. diagram garis · B. diagram lingkaran · C. piktogram · D. tabel turus
+  Kunci: **A** · Perubahan dari waktu ke waktu paling jelas terlihat pada diagram garis.
+- [ ] **MAT.C26.D.DATA.Q.PENYAJIAN_2** — Dari 36 siswa, 9 siswa memilih futsal sebagai ekstrakurikuler. Pada diagram lingkaran, besar sudut juring futsal adalah …
+  A. 9° · B. 36° · C. 25° · D. 90°
+  Kunci: **D** · 9 : 36 × 360° = ¼ × 360° = 90°.
+- [ ] **MAT.C26.D.DATA.Q.PENYAJIAN_3** — Pada diagram lingkaran kegiatan 40 siswa, kegiatan pramuka sebesar 30%. Banyak siswa yang memilih pramuka adalah …
+  A. 10 · B. 28 · C. 12 · D. 30
+  Kunci: **C** · 30% × 40 = 12 siswa.
 - [ ] **MAT.C26.D.DATA.Q.SAMPEL_DAN_UKURAN_PEMUSATAN_1** — Mean dari data 6, 8, 7, 9, 10 adalah …
   A. 9 · B. 40 · C. 7 · D. 8
   Kunci: **D** · Jumlahnya 40 dan banyak datanya 5, jadi mean = 40 : 5 = 8.
@@ -1335,6 +1440,15 @@ Materi: 3 · Soal: 9
 - [ ] **MAT.C26.D.DATA.Q.SAMPEL_DAN_UKURAN_PEMUSATAN_3** — Nilai rata-rata 9 siswa adalah 70. Seorang siswa yang ikut ujian susulan mendapat nilai 80. Nilai rata-rata 10 siswa itu menjadi …
   A. 70,5 · B. 71 · C. 75 · D. 72
   Kunci: **B** · Jumlah nilai 9 siswa = 630; ditambah 80 menjadi 710; 710 : 10 = 71.
+- [ ] **MAT.C26.D.DATA.Q.SEBARAN_1** — Jangkauan dari data 7, 4, 9, 6, 10, 5 adalah …
+  A. 7 · B. 6 · C. 10 · D. 4
+  Kunci: **B** · Data terbesar 10 dan terkecil 4, jadi jangkauannya 10 − 4 = 6.
+- [ ] **MAT.C26.D.DATA.Q.SEBARAN_2** — Nilai kelompok A: 70, 72, 75, 78, 80. Nilai kelompok B: 50, 60, 75, 90, 100. Pernyataan yang benar adalah …
+  A. Nilai kelompok A lebih menyebar karena datanya rapat. · B. Kedua kelompok punya jangkauan yang sama. · C. Rata-rata keduanya sama, tetapi nilai kelompok B lebih menyebar. · D. Rata-rata kelompok B lebih besar karena ada nilai 100.
+  Kunci: **C** · Kedua rata-rata = 375 : 5 = 75. Jangkauan A = 10, jangkauan B = 50, jadi B lebih menyebar.
+- [ ] **MAT.C26.D.DATA.Q.SEBARAN_3** — Dalam seminggu, suhu tertinggi di sebuah kota 32 °C dan jangkauan suhunya 9 °C. Suhu terendahnya adalah …
+  A. 41 °C · B. 9 °C · C. 27 °C · D. 23 °C
+  Kunci: **D** · Jangkauan = tertinggi − terendah, jadi terendah = 32 − 9 = 23 °C.
 - [ ] **MAT.C26.D.DATA.Q.PELUANG_DAN_FREKUENSI_RELATIF_1** — Peluang muncul mata dadu lebih dari 4 pada pelemparan sebuah dadu adalah …
   A. 2/3 · B. 1/6 · C. 1/3 · D. 1/2
   Kunci: **C** · Mata dadu lebih dari 4 adalah 5 dan 6, jadi peluangnya 2/6 = 1/3.
@@ -2024,6 +2138,70 @@ Materi: 3 · Soal: 9
 - [ ] **BIO.C26.D.TUMBUH.Q.DAURHIDUP_3** — Menguras bak mandi secara rutin dapat mencegah demam berdarah karena …
   A. memutus daur hidup nyamuk pada tahap jentik · B. mengusir nyamuk dengan bau · C. menambah oksigen dalam air · D. membunuh nyamuk dewasa
   Kunci: **A** · Jentik (larva) nyamuk hidup di air; menguras bak membuat jentik tidak dapat berkembang menjadi nyamuk dewasa.
+
+## Tanah dan keberlangsungan kehidupan (BIO.C26.D.TANAH)
+
+Materi: 3 · Soal: 9
+
+- [ ] **BIO.C26.D.TANAH.Q.PEMBENTUKAN_1** — Lapisan tanah yang paling subur karena banyak mengandung humus adalah …
+  A. lapisan tanah bawah (horizon B) · B. lapisan batuan lapuk (horizon C) · C. lapisan batuan induk (horizon R) · D. lapisan tanah atas (horizon A)
+  Kunci: **D** · Humus dari sisa makhluk hidup menumpuk di lapisan atas, sehingga lapisan A paling subur.
+- [ ] **BIO.C26.D.TANAH.Q.PEMBENTUKAN_2** — Akar pohon yang tumbuh di celah batu lama-kelamaan memecah batu itu. Peristiwa ini adalah contoh pelapukan …
+  A. biologi · B. kimia · C. fisika karena perubahan suhu · D. buatan manusia
+  Kunci: **A** · Pelapukan oleh makhluk hidup (akar, lumut, hewan) disebut pelapukan biologi.
+- [ ] **BIO.C26.D.TANAH.Q.PEMBENTUKAN_3** — Urutan lapisan tanah dari permukaan ke dalam adalah …
+  A. O – B – A – C – R · B. O – A – B – C – R · C. R – C – B – A – O · D. A – O – B – R – C
+  Kunci: **B** · Serasah (O) paling atas, lalu tanah atas (A), tanah bawah (B), batuan lapuk (C), dan batuan induk (R).
+- [ ] **BIO.C26.D.TANAH.Q.KOMPOSISI_1** — Peran cacing tanah bagi kesuburan tanah adalah …
+  A. memakan akar tanaman yang sudah tua · B. membuat lubang sehingga tanah gembur dan udara dapat masuk · C. menghasilkan oksigen untuk akar tanaman · D. mengikat nitrogen dari udara
+  Kunci: **B** · Lubang cacing menggemburkan tanah dan membantu udara serta air masuk. Pengikat nitrogen adalah bakteri Rhizobium.
+- [ ] **BIO.C26.D.TANAH.Q.KOMPOSISI_2** — Jenis tanah yang paling cepat meloloskan air hujan adalah …
+  A. tanah lempung · B. tanah humus yang padat · C. tanah berpasir · D. tanah liat
+  Kunci: **C** · Butiran pasir besar dan berongga, sehingga air cepat meresap ke bawah.
+- [ ] **BIO.C26.D.TANAH.Q.KOMPOSISI_3** — Makhluk hidup yang menguraikan sisa tumbuhan dan hewan menjadi unsur hara di dalam tanah adalah …
+  A. cacing dan semut · B. akar tanaman · C. lumut dan paku · D. bakteri dan jamur
+  Kunci: **D** · Bakteri dan jamur adalah dekomposer: mereka mengubah sisa makhluk hidup menjadi unsur hara.
+- [ ] **BIO.C26.D.TANAH.Q.KONSERVASI_1** — Petani di lereng gunung membuat undakan-undakan tanah yang datar untuk menanam padi. Teknik ini disebut …
+  A. rotasi tanaman · B. irigasi · C. terasering · D. reboisasi
+  Kunci: **C** · Undakan (sengkedan) memperlambat aliran air sehingga tanah tidak terkikis: terasering.
+- [ ] **BIO.C26.D.TANAH.Q.KONSERVASI_2** — Penyebab utama erosi di lereng yang gundul adalah …
+  A. air hujan di lereng lebih asam · B. tidak ada akar tanaman yang mengikat tanah, sehingga air hujan mudah mengikis tanah · C. tanah di lereng terlalu banyak mengandung humus · D. cacing tanah membuat terlalu banyak lubang
+  Kunci: **B** · Akar tanaman mengikat tanah dan daun menahan air hujan; tanpa keduanya, tanah mudah terbawa air.
+- [ ] **BIO.C26.D.TANAH.Q.KONSERVASI_3** — Tindakan yang paling menjaga kesuburan tanah dalam jangka panjang adalah …
+  A. menggilir jenis tanaman dan memberi kompos · B. memberi pupuk kimia sebanyak-banyaknya setiap musim · C. membakar sisa panen di lahan · D. menanam satu jenis tanaman terus-menerus
+  Kunci: **A** · Rotasi tanaman dan kompos mengembalikan hara dan memperbaiki struktur tanah; pupuk kimia berlebihan dan pembakaran merusaknya.
+
+## Isu-isu lingkungan (BIO.C26.D.LINGKUNGAN)
+
+Materi: 3 · Soal: 9
+
+- [ ] **BIO.C26.D.LINGKUNGAN.Q.PENCEMARAN_1** — Limbah pupuk dari sawah masuk ke danau. Beberapa minggu kemudian permukaan danau tertutup alga dan banyak ikan mati. Peristiwa ini disebut …
+  A. biomagnifikasi · B. eutrofikasi · C. hujan asam · D. efek rumah kaca
+  Kunci: **B** · Pupuk memicu alga tumbuh berlebihan; saat membusuk, oksigen habis dan ikan mati.
+- [ ] **BIO.C26.D.LINGKUNGAN.Q.PENCEMARAN_2** — Gas pencemar yang dapat menyebabkan hujan asam adalah …
+  A. CO₂ dan uap air · B. CH₄ dan O₃ · C. SO₂ dan NO₂ · D. O₂ dan N₂
+  Kunci: **C** · SO₂ dan NO₂ bereaksi dengan air di udara membentuk asam.
+- [ ] **BIO.C26.D.LINGKUNGAN.Q.PENCEMARAN_3** — Gas dari knalpot kendaraan yang berbahaya karena mengikat hemoglobin darah adalah …
+  A. oksigen (O₂) · B. nitrogen (N₂) · C. uap air (H₂O) · D. karbon monoksida (CO)
+  Kunci: **D** · CO terikat pada hemoglobin lebih kuat daripada oksigen, sehingga tubuh kekurangan oksigen.
+- [ ] **BIO.C26.D.LINGKUNGAN.Q.IKLIM_1** — Gas rumah kaca utama yang dihasilkan dari pembakaran bensin, solar, dan batu bara adalah …
+  A. helium (He) · B. karbon dioksida (CO₂) · C. oksigen (O₂) · D. nitrogen (N₂)
+  Kunci: **B** · Bahan bakar fosil mengandung karbon; saat dibakar menghasilkan CO₂.
+- [ ] **BIO.C26.D.LINGKUNGAN.Q.IKLIM_2** — Salah satu dampak pemanasan global adalah …
+  A. turunnya suhu rata-rata Bumi · B. hilangnya musim hujan di seluruh dunia · C. naiknya permukaan air laut · D. bertambahnya lapisan es di kutub
+  Kunci: **C** · Suhu naik membuat es mencair dan air laut memuai, sehingga permukaan laut naik.
+- [ ] **BIO.C26.D.LINGKUNGAN.Q.IKLIM_3** — Pernyataan yang benar tentang efek rumah kaca adalah …
+  A. gas rumah kaca memantulkan semua sinar Matahari kembali ke angkasa · B. efek rumah kaca hanya terjadi di dalam rumah kaca tanaman · C. efek rumah kaca membuat lapisan ozon makin tebal · D. gas tertentu di atmosfer menahan panas dari permukaan Bumi sehingga suhu Bumi naik
+  Kunci: **D** · Gas rumah kaca menyerap dan menahan panas yang dipancarkan permukaan Bumi.
+- [ ] **BIO.C26.D.LINGKUNGAN.Q.BERKELANJUTAN_1** — Contoh tindakan **reduce** adalah …
+  A. mengubah botol bekas menjadi pot tanaman · B. menjual kardus bekas ke pengepul untuk didaur ulang · C. membakar sampah plastik di halaman · D. membawa botol minum sendiri agar tidak membeli air kemasan
+  Kunci: **D** · Reduce berarti mencegah sampah muncul. Pot dari botol adalah reuse, kardus ke pengepul adalah recycle.
+- [ ] **BIO.C26.D.LINGKUNGAN.Q.BERKELANJUTAN_2** — Cara paling tepat mengolah sampah sisa makanan di rumah adalah …
+  A. dijadikan kompos · B. dibakar bersama plastik · C. dibuang ke sungai · D. dicampur dengan sampah plastik
+  Kunci: **A** · Sampah organik terurai menjadi kompos yang menyuburkan tanah.
+- [ ] **BIO.C26.D.LINGKUNGAN.Q.BERKELANJUTAN_3** — Kebiasaan yang paling mengurangi jejak karbon harian seorang siswa adalah …
+  A. membeli makanan baru setiap kali bosan · B. naik sepeda atau angkutan umum ke sekolah · C. diantar mobil pribadi setiap hari · D. membiarkan lampu kamar menyala saat pergi
+  Kunci: **B** · Bersepeda dan angkutan umum menghasilkan CO₂ jauh lebih sedikit per orang.
 
 ## Sistem persamaan linear tiga variabel (MAT.C26.E.SPLTV)
 

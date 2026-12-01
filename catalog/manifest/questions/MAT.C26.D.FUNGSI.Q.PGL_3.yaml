@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.Q.PGL_3
+familyCode: MAT.C26.D.FUNGSI.F.PGL_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Persamaan garis yang sejajar y = 3x − 1 dan melalui titik (2, 1) adalah …
+  options:
+    - id: a
+      label: y = 3x − 5
+    - id: b
+      label: y = 3x + 1
+    - id: c
+      label: y = −⅓x + 5/3
+    - id: d
+      label: y = 3x − 1
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - y = 3x − 5
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
+  feedback:
+    correct: "Sejajar berarti m = 3: y − 1 = 3(x − 2), jadi y = 3x − 5."
+    incorrect: "Jawabannya y = 3x − 5. Sejajar berarti m = 3: y − 1 = 3(x − 2), jadi y = 3x − 5."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

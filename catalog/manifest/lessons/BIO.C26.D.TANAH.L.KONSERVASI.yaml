@@ -1,0 +1,53 @@
+schemaVersion: 1
+code: BIO.C26.D.TANAH.L.KONSERVASI
+title: Kerusakan dan konservasi tanah
+estimatedMinutes: 4
+aliases: []
+concepts:
+  - BIO.C26.D.TANAH.KERUSAKAN_DAN_KONSERVASI_TANAH
+blocks:
+  - type: heading
+    slide: 0
+    text: Kerusakan tanah
+  - type: text
+    slide: 0
+    text: "**Erosi**: tanah atas terkikis air hujan atau angin, paling cepat di lereng yang gundul karena tidak ada akar yang mengikat tanah."
+  - type: text
+    slide: 0
+    text: "Tanah juga rusak oleh **pencemaran**: pupuk kimia dan pestisida berlebihan, serta sampah plastik yang tidak terurai."
+  - type: math
+    slide: 0
+    name: penyebab erosi
+    expression: lahan gundul + air hujan deras
+    highlight: true
+  - type: heading
+    slide: 1
+    text: Menjaga tanah
+  - type: text
+    slide: 1
+    text: "**Terasering** (sengkedan) di lahan miring, **reboisasi**, menanam searah garis kontur, dan **mulsa** menutup permukaan tanah."
+  - type: text
+    slide: 1
+    text: "**Rotasi tanaman** dan **pupuk organik** (kompos) menjaga kesuburan jangka panjang."
+  - type: math
+    slide: 1
+    name: terasering
+    expression: lereng → undakan datar
+    highlight: true
+  - type: tip
+    slide: 1
+    text: Pilih cara yang membuat air hujan meresap pelan, bukan mengalir deras membawa tanah.
+checks:
+  - question: BIO.C26.D.TANAH.Q.KONSERVASI_1
+    ordinal: 0
+    slideIndex: 1
+    required: true
+practiceSet: BIO.C26.D.TANAH.S.KONSERVASI
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - blocks
+    - concepts
+  evidence:
+    - materi dua slide pilot; isi perlu dicek guru mata pelajaran

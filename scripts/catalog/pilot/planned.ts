@@ -15,17 +15,21 @@ import { SMA_MAT_LANJUT } from './sma-mat-lanjut.js';
 import { IPA_FIS_E } from './ipa-fis-e.js';
 import { KIMIA_LENGKAP } from './kimia-lengkap.js';
 import { BIOLOGI_LENGKAP } from './biologi-lengkap.js';
+import { SMP_LENGKAP } from './smp-lengkap.js';
 
 /** Materi dan soal yang sudah ditulis, per "KODE_TOPIK:ID_INTI". Inti yang punya isi di sini menjadi READY. */
 const CONTENT: Record<string, Pick<PilotCore, 'slides' | 'q' | 'min'>> = {
   ...SMP_MAT, ...SMP_FIS, ...SMP_KIM, ...SMP_BIO, // prioritas 1: inti SMP
   ...SMA_MAT, ...SMA_FIS, ...SMA_KIM, ...SMA_BIO, // prioritas 2: celah SMA Fase E/F
   ...SMA_MAT_LANJUT, ...IPA_FIS_E, ...KIMIA_LENGKAP, ...BIOLOGI_LENGKAP, // pemeriksaan per kelas 12 November 2026
+  ...SMP_LENGKAP, // pelengkap SMP 1 Desember 2026 (analisis kurikulum Matematika SMP + bab IPA yang belum punya inti)
 };
 
 const EV_FE = ["nama inti dan prasyarat mengikuti peta referensi IntiVerse (src/data/intiverse-reference.json)", "dicatat sebagai \"peta saja\" oleh audit kesenjangan materi 10 November 2026; materi dan soal menyusul"];
 /** Bab baru dari Tahap 3 audit Fisika (struktur bab mengikuti buku resmi). */
 const EV_T3 = ["bab baru dari Tahap 3 audit Fisika 14 November 2026 (docs/backlog.md FE): struktur bab mengikuti Buku Siswa IPA Kurikulum Merdeka", "inti yang pindah ke bab ini ditulis ulang sebagai inti baru; inti lamanya disembunyikan di bab asal (kode inti tidak bisa pindah bab)"];
+/** Pelengkap SMP 1 Desember 2026: usulan P1 analisis kurikulum Matematika SMP dan bab buku IPA yang belum punya inti. */
+const EV_SMP = ["bab baru 1 Desember 2026: bab buku teks utama yang belum punya inti (IPA VIII edisi revisi 2024 Bab VII; IPA IX edisi revisi 2025 Bab 6), lihat src/data/bookChapters.ts FE", "subbab disusun dari judul bab dan CP Kepka BSKAP 046/H/KR/2025 Fase D; isi PDF buku tidak dibuka langsung, guru IPA memeriksa saat sign-off"];
 const EV_NEW = ["inti baru usulan audit kesenjangan materi 10 November 2026 (belum ada di peta FE maupun katalog)", "acuan: Kepka BSKAP 046/H/KR/2025; Panduan Mata Pelajaran BSKAP 2025 (Matematika, IPA, Fisika, Kimia, Biologi)"];
 
 /** Bab dari pemeriksaan per kelas (12 November 2026): ada di daftar isi buku siswa per kelas, belum ada di katalog. */
@@ -218,9 +222,11 @@ const STRUCTURE: PilotTopic[] = [
     // "Skala dan laju" dipecah dua (permintaan pemilik produk, /coba SMP): kode inti lama tetap milik Skala.
     { id: "C2", title: "Skala", codeFrom: "Skala dan laju", sub: "Perbandingan jarak pada peta dengan jarak sebenarnya" },
     { id: "LAJU", title: "Laju (kecepatan)", sub: "Kecepatan = jarak tempuh : waktu tempuh" },
+    // 1 Des 2026, analisis kurikulum SMP P1 #8: literasi finansial CP 2025 (untung, rugi, diskon, bunga tunggal)
+    { id: "SOSIAL", title: "Aritmetika sosial", sub: "Untung, rugi, diskon, dan bunga tunggal" },
     { id: "BERBALIK", title: "Perbandingan berbalik nilai", capstone: true },
     ],
-    edges: [["C1", "BERBALIK", "S"], ["WAKTU", "LAJU", "S"], ["C2", "LAJU", "S"], ["PANJANG", "C2", "S"]],
+    edges: [["C1", "BERBALIK", "S"], ["WAKTU", "LAJU", "S"], ["C2", "LAJU", "S"], ["PANJANG", "C2", "S"], ["C1", "SOSIAL", "S"]],
   },
   {
     code: "MAT.C26.D.ALJABAR", subject: "MAT", phase: "D", decision: 'D9', evidence: EV_FE,
@@ -236,42 +242,55 @@ const STRUCTURE: PilotTopic[] = [
     code: "MAT.C26.D.FUNGSI", subject: "MAT", phase: "D", decision: 'D9', evidence: EV_FE,
     title: "Relasi, fungsi linear, dan SPLDV", subtitle: "Fungsi, grafik linear, serta eliminasi dan substitusi SPLDV", bekal: [],
     cores: [
+    // 1 Des 2026, analisis kurikulum SMP P1 #2, #4, #5: himpunan (baru di CP 2025), koordinat Kartesius, gradien dan
+    // persamaan garis lurus (Matematika VIII Bab 5). Gradien dan persamaan garis dipisah: satu inti satu kemampuan.
+    { id: "HIMPUNAN", title: "Himpunan dan diagram Venn", sub: "Anggota, irisan, gabungan, dan diagram Venn" },
     { id: "C1", title: "Fungsi dan grafik" },
+    { id: "KARTESIUS", title: "Koordinat Kartesius", sub: "Titik (x, y), kuadran, dan jarak ke sumbu" },
+    { id: "GRADIEN", title: "Gradien garis lurus", sub: "Kemiringan garis, garis sejajar dan tegak lurus" },
+    { id: "PGL", title: "Persamaan garis lurus", sub: "Menyusun y = mx + c dari titik dan gradien" },
     { id: "C2", title: "Sistem persamaan linear" },
     { id: "ELIMINASI", title: "Eliminasi & substitusi SPLDV", capstone: true },
     ],
-    edges: [["C1", "ELIMINASI", "S"]],
+    edges: [["C1", "ELIMINASI", "S"], ["HIMPUNAN", "C1", "S"], ["KARTESIUS", "GRADIEN", "H"], ["GRADIEN", "PGL", "H"], ["PGL", "C2", "S"]],
   },
   {
     code: "MAT.C26.D.GEOMETRI", subject: "MAT", phase: "D", decision: 'D9', evidence: EV_FE,
     title: "Sudut, kesebangunan & Pythagoras", subtitle: "Hubungan sudut, kekongruenan, kesebangunan, dan Teorema Pythagoras", bekal: [],
     cores: [
+    // 1 Des 2026, analisis kurikulum SMP P1 #6: hubungan antarsudut berdiri sendiri (kelas 7) sebelum kesebangunan
+    { id: "ANTARSUDUT", title: "Hubungan antarsudut", sub: "Berpelurus, berpenyiku, bertolak belakang, dan garis sejajar" },
     { id: "C1", title: "Sudut dan kesebangunan" },
     { id: "C2", title: "Teorema Pythagoras" },
     { id: "KONGRUEN", title: "Kongruen dan sebangun", capstone: true },
     ],
-    edges: [["C1", "KONGRUEN", "S"]],
+    edges: [["C1", "KONGRUEN", "S"], ["ANTARSUDUT", "C1", "S"]],
   },
   {
     code: "MAT.C26.D.PENGUKURAN", subject: "MAT", phase: "D", decision: 'D9', evidence: EV_FE,
     title: "Lingkaran, bangun ruang & transformasi", subtitle: "Luas, volume, jaring-jaring, busur juring, dan transformasi koordinat", bekal: [],
     cores: [
+    // 1 Des 2026, analisis kurikulum SMP P1 #7: keliling dan luas lingkaran, bekal busur–juring, tabung, dan kerucut
+    { id: "LINGKARAN", title: "Keliling dan luas lingkaran", sub: "K = 2πr dan L = πr²" },
     { id: "C1", title: "Luas, volume & skala" },
     { id: "C2", title: "Transformasi koordinat" },
     { id: "JARING", title: "Jaring-jaring & luas permukaan" },
     { id: "JURING", title: "Busur dan juring lingkaran", capstone: true },
     ],
-    edges: [["C1", "JARING", "S"], ["C1", "JURING", "S"]],
+    edges: [["C1", "JARING", "S"], ["C1", "JURING", "S"], ["LINGKARAN", "JURING", "H"], ["LINGKARAN", "JARING", "S"]],
   },
   {
     code: "MAT.C26.D.DATA", subject: "MAT", phase: "D", decision: 'D9', evidence: EV_FE,
     title: "Data dan peluang sederhana", subtitle: "Sampel representatif, ukuran pemusatan, dan frekuensi relatif", bekal: [],
     cores: [
+    // 1 Des 2026, analisis kurikulum SMP P1 #1 dan #3: penyajian data (Matematika VII Bab 6) dan ukuran penyebaran
+    { id: "PENYAJIAN", title: "Penyajian data dengan diagram", sub: "Diagram batang, garis, dan lingkaran" },
     { id: "C1", title: "Sampel & ukuran pemusatan" },
+    { id: "SEBARAN", title: "Ukuran penyebaran data", sub: "Jangkauan dan membandingkan sebaran" },
     { id: "C2", title: "Peluang & frekuensi relatif" },
     { id: "SAMPEL", title: "Sampel representatif", capstone: true },
     ],
-    edges: [["C1", "SAMPEL", "S"]],
+    edges: [["C1", "SAMPEL", "S"], ["PENYAJIAN", "C1", "S"], ["C1", "SEBARAN", "S"]],
   },
   {
     code: "MAT.C26.FPLUS.DISTRIBUSI", subject: "MAT", phase: "F+", decision: 'D9', evidence: EV_FE,
@@ -478,6 +497,26 @@ const STRUCTURE: PilotTopic[] = [
     edges: [["C1", "FAKTOR", "S"], ["C1", "DAURHIDUP", "S"]],
   },
   {
+    code: "BIO.C26.D.TANAH", subject: "BIO", phase: "D", decision: 'D9', evidence: EV_SMP,
+    title: "Tanah dan keberlangsungan kehidupan", subtitle: "Pembentukan dan lapisan tanah, isi tanah dan organismenya, serta kerusakan dan konservasi tanah", bekal: ["ekosistem"],
+    cores: [
+    { id: "PEMBENTUKAN", title: "Pembentukan dan lapisan tanah", sub: "Pelapukan batuan dan horizon O, A, B, C, R" },
+    { id: "KOMPOSISI", title: "Komposisi dan organisme tanah", sub: "Mineral, humus, air, udara, serta peran cacing, bakteri, dan jamur" },
+    { id: "KONSERVASI", title: "Kerusakan dan konservasi tanah", sub: "Erosi, pencemaran tanah, terasering, reboisasi, dan rotasi tanaman", capstone: true },
+    ],
+    edges: [["PEMBENTUKAN", "KOMPOSISI", "S"], ["KOMPOSISI", "KONSERVASI", "S"]],
+  },
+  {
+    code: "BIO.C26.D.LINGKUNGAN", subject: "BIO", phase: "D", decision: 'D9', evidence: EV_SMP,
+    title: "Isu-isu lingkungan", subtitle: "Pencemaran, pemanasan global, dan gaya hidup berkelanjutan", bekal: ["ekosistem", "perubahan lingkungan"],
+    cores: [
+    { id: "PENCEMARAN", title: "Pencemaran air, udara, dan tanah", sub: "Eutrofikasi, hujan asam, dan gas CO" },
+    { id: "IKLIM", title: "Pemanasan global dan perubahan iklim", sub: "Efek rumah kaca dan dampaknya" },
+    { id: "BERKELANJUTAN", title: "Gaya hidup berkelanjutan", sub: "Reduce, reuse, recycle, kompos, dan jejak karbon", capstone: true },
+    ],
+    edges: [["PENCEMARAN", "BERKELANJUTAN", "S"], ["IKLIM", "BERKELANJUTAN", "S"]],
+  },
+  {
     code: "MAT.C26.E.SPLTV", subject: "MAT", phase: "E", decision: 'D9', evidence: EV_NEW,
     title: "Sistem persamaan linear tiga variabel", subtitle: "Pemodelan tiga variabel, eliminasi–substitusi, dan himpunan solusi", bekal: ["SPLDV", "bentuk aljabar"],
     cores: [
@@ -635,6 +674,10 @@ export const PLANNED_RELATIONS: PilotRelation[] = [
   { from: "KIM.C26.D.MATERI", to: "KIM.C26.D.ZAT", kind: "REQUIRES", label: "Sifat materi mendukung kajian zat aditif", decision: 'D9' },
   { from: "KIM.C26.D.MATERI", to: "KIM.C26.E.ATOM", kind: "REQUIRES", label: "Lintas Fase D ➔ E: Klasifikasi materi SMP menuju Partikel Penyusun Materi SMA", decision: 'D9' },
   { from: "BIO.C26.D.KLASIFIKASI", to: "BIO.C26.D.ORGAN", kind: "REQUIRES", label: "Ciri makhluk hidup mendukung organisasi kehidupan", decision: 'D9' },
+  { from: "BIO.C26.D.EKOLOGI", to: "BIO.C26.D.TANAH", kind: "REQUIRES", label: "Ekosistem dan dekomposer menjadi bekal memahami tanah", decision: 'D9',
+    evidence: ["relasi baru 1 Desember 2026 untuk bab IPA VIII Bab VII; usulan editorial, bukan klaim prasyarat resmi"] },
+  { from: "BIO.C26.D.EKOLOGI", to: "BIO.C26.D.LINGKUNGAN", kind: "REQUIRES", label: "Perubahan lingkungan kelas 7 menjadi bekal isu-isu lingkungan kelas 9", decision: 'D9',
+    evidence: ["relasi baru 1 Desember 2026 untuk bab IPA IX Bab 6; usulan editorial, bukan klaim prasyarat resmi"] },
   { from: "BIO.C26.D.KLASIFIKASI", to: "BIO.C26.D.EKOLOGI", kind: "REQUIRES", label: "Klasifikasi mendukung interaksi ekosistem", decision: 'D9' },
   { from: "BIO.C26.D.ORGAN", to: "BIO.C26.D.GENETIKA", kind: "REQUIRES", label: "Sistem organ mendukung pewarisan sifat SMP", decision: 'D9' },
   { from: "BIO.C26.D.KLASIFIKASI", to: "BIO.C26.E.BIODIVERSITAS", kind: "REQUIRES", label: "Lintas Fase D ➔ E: Klasifikasi SMP menuju Keanekaragaman & Konservasi SMA", decision: 'D9' },

@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.Q.PGL_4
+familyCode: MAT.C26.D.FUNGSI.F.PGL_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Tarif taksi Rp7.000 untuk buka pintu ditambah Rp5.000 per km. Ongkos perjalanan 8 km adalah …
+  options:
+    - id: a
+      label: Rp40.000
+    - id: b
+      label: Rp56.000
+    - id: c
+      label: Rp35.000
+    - id: d
+      label: Rp47.000
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - Rp47.000
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
+  feedback:
+    correct: y = 5.000 × 8 + 7.000 = 40.000 + 7.000 = Rp47.000.
+    incorrect: Jawabannya Rp47.000. y = 5.000 × 8 + 7.000 = 40.000 + 7.000 = Rp47.000.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

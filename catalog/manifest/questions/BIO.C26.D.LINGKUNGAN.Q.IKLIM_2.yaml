@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.LINGKUNGAN.Q.IKLIM_2
+familyCode: BIO.C26.D.LINGKUNGAN.F.IKLIM_2
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Salah satu dampak pemanasan global adalah …
+  options:
+    - id: a
+      label: turunnya suhu rata-rata Bumi
+    - id: b
+      label: hilangnya musim hujan di seluruh dunia
+    - id: c
+      label: naiknya permukaan air laut
+    - id: d
+      label: bertambahnya lapisan es di kutub
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - naiknya permukaan air laut
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM
+  feedback:
+    correct: Suhu naik membuat es mencair dan air laut memuai, sehingga permukaan laut naik.
+    incorrect: Jawabannya naiknya permukaan air laut. Suhu naik membuat es mencair dan air laut memuai, sehingga permukaan laut naik.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran
