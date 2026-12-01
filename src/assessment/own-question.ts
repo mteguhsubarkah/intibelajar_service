@@ -23,7 +23,9 @@ Balas JSON saja: {"langkah":[{"teks":"...","inti":"id atau null"}],"jawabanAkhir
 export async function solveOwn(config:Config['guide'],question:string,cores:{id:string;title:string}[],http:typeof fetch=fetch):Promise<OwnSolution>{
  if(!config)return fail(503,'DEPENDENCY_UNAVAILABLE',{blockers:['INTIGUIDE_NOT_CONFIGURED']});
  const ids=new Set(cores.map(c=>c.id));
- const attempt=await ask(http,config,[{role:'system',content:SOLVE},{role:'user',content:JSON.stringify({soal:question.slice(0,2000),daftarInti:cores})}],true,20000);
+ // penyelesaian dipakai sebagai pembanding hasil akhir (TC-TANYA-031): waktu lebih longgar dan dicoba ulang sekali
+ let attempt=await ask(http,config,[{role:'system',content:SOLVE},{role:'user',content:JSON.stringify({soal:question.slice(0,2000),daftarInti:cores})}],true,35000);
+ if(!attempt.ok&&attempt.retry)attempt=await ask(http,config,[{role:'system',content:SOLVE},{role:'user',content:JSON.stringify({soal:question.slice(0,2000),daftarInti:cores})}],true,35000);
  if(!attempt.ok)return unavailable();
  let v:any;try{v=JSON.parse(attempt.content);}catch{return unavailable();}
  const steps=Array.isArray(v?.langkah)?v.langkah.filter((s:any)=>typeof s?.teks==='string'&&s.teks.trim()).slice(0,8)
@@ -137,7 +139,9 @@ export function ownQuestionService(db:Connection,config:Config['guide'],http:typ
    let solvedValue:number|null=null;
    try{const list=m.cores.map(c=>({id:c.mapId,title:c.title}));
     const solved=await solutions.get(hash(stable({question:text,release:m.release.id,model:config?.model??null,prompt:'own-solve-v1'})).toString('hex'),()=>solveOwn(config,text,list,http));
-    solvedValue=solvedNumber(solved.final);}catch{solvedValue=null;}
+    solvedValue=solvedNumber(solved.final);
+    console.log(JSON.stringify({event:'own_solution_value',terbaca:solvedValue!==null,...(solvedValue!==null?{nilai:Math.round(solvedValue*1000)/1000}:{akhir:solved.final.length})}));}
+   catch{solvedValue=null;console.warn(JSON.stringify({event:'own_solution_value',terbaca:false,gagal:true}));}
    const item:TrialItem={solvedValue,revisionId,optionOrder:null,concepts:await Promise.all(m.cores.map(async c=>({code:c.code,title:c.title,legacyMapId:c.mapId,route:await ownLesson(db,m.release,c.id)}))),source:{revisionId,itemType:'FREE_RESPONSE',familyCode:'OWN',contextTag:'PRIVATE',body:{schemaVersion:1,prompt:text,hints:[],answerFormat:'TEXT'},rubric:{schemaVersion:1,evaluator:'ai-assisted-v1',answer:{},acceptedForms:[],solutionPaths:[],misconceptionMap:[],finalAnswerEvidence:[]},concepts:m.cores.map(c=>({id:c.id,code:c.code,role:'PRIMARY',assessable:true}))}};
    const service=trialAssessment(async()=>item,ownAi);
    // koreksi: penilai diberi tahu ini koreksi ke berapa dan jawaban sebelumnya (sama dengan soal /coba)

@@ -221,8 +221,13 @@ export async function gradeTrial(ai: TrialAi, i: TrialItem, response: StudentRes
     return confusedWithoutAi(i);
   }
   if (response.responseType === 'TEXT') judged = withMatchedSteps(withSpecialAngles(judged, i, response.text ?? ''), i, fixed);
-  if (response.responseType === 'TEXT' && i.source.familyCode === 'OWN' && typeof i.solvedValue === 'number' && judged.verdict !== 'CORRECT') {
-    if (ownFinalValues(response.text ?? '').some(v => withinTolerance(v, i.solvedValue!, 0.02, 0))) {
+  if (response.responseType === 'TEXT' && i.source.familyCode === 'OWN' && judged.verdict !== 'CORRECT') {
+    const values = ownFinalValues(response.text ?? '');
+    const match = typeof i.solvedValue === 'number' && values.some(v => withinTolerance(v, i.solvedValue!, 0.02, 0));
+    // angka saja (tanpa teks siswa): untuk melihat di server kenapa jawaban soal milik siswa tidak dinaikkan
+    console.log(JSON.stringify({ event: 'own_final_check', ai: judged.verdict, acuan: typeof i.solvedValue === 'number' ? Math.round(i.solvedValue * 1000) / 1000 : null,
+      siswa: values.slice(0, 3).map(v => Math.round(v * 1000) / 1000), cocok: match }));
+    if (match) {
       console.log(JSON.stringify({ event: 'own_final_matches_solution', ai: judged.verdict }));
       return { ...judged, verdict: 'CORRECT', reason: null, misconceptionCode: null, clarification: undefined,
         evidence: judged.evidence.map(e => e.classification === 'MISCONCEPTION_EVIDENCED' ? { ...e, classification: 'UNDERSTANDING_DEMONSTRATED', misconceptionCode: undefined, refs: [], uncertaintyReasons: [],
