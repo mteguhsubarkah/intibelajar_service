@@ -81,6 +81,7 @@ function blocks(slides: PilotSlide[]): LessonBlock[] {
   return slides.flatMap((s, slide) => [
     { type: 'heading' as const, slide, text: s.h },
     ...s.t.map(text => ({ type: 'text' as const, slide, text })),
+    ...(s.anim ? [{ type: 'code' as const, slide, label: s.anim.label, height: s.anim.height, ...(s.anim.html ? { html: s.anim.html } : {}), ...(s.anim.css ? { css: s.anim.css } : {}), js: s.anim.js }] : []),
     ...(s.m ?? []).map(([name, expression], i) => ({ type: 'math' as const, slide, name, expression, ...(i === 0 ? { highlight: true } : {}) })),
     ...(s.tip ? [{ type: 'tip' as const, slide, text: s.tip }] : []),
   ]);
