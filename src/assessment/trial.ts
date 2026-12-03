@@ -26,19 +26,31 @@ export interface TrialItem {
 }
 /**
  * Angka hasil akhir untuk soal milik siswa, tanpa tahu satuannya: bagian sesudah "=" terakhir di baris terakhir, tiap
- * potongan "≈" dicoba, satuan/kata di ujung dibuang ("12√3 m ≈ 20,78 m" → 20,78…). Kosong bila tidak terbaca.
+ * potongan "≈"/"sekitar"/"kira-kira" dicoba, kata di depan serta satuan, tanda baca, dan keterangan dalam kurung di ujung
+ * dibuang ("12√3 m ≈ 20,78 m" → 20,78…; "Jadi, jaraknya sekitar 20,8 meter." → 20,8). Kosong bila tidak terbaca.
  */
 export function ownFinalValues(text: string): number[] {
   const last = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean).at(-1) ?? '';
   const tail = last.includes('=') ? last.split('=').at(-1)! : last;
   const out: number[] = [];
-  for (const piece of tail.split('≈')) {
-    const cleaned = piece.replace(/^[^0-9√(\-−]*/, '').replace(/[\s.,;]*[a-zA-Z°%][a-zA-Z°%²³/ ]*$/, '').trim();
+  for (const piece of tail.split(/≈|\bsekitar\b|\bkira-kira\b/i)) {
+    const cleaned = trimTail(piece.replace(/^[^0-9√(\-−]*/, ''));
     if (!cleaned) continue;
     const v = parseAnswerValue(cleaned, unitKindOf(undefined));
     if (v.kind === 'value') out.push(v.value);
   }
   return out;
+}
+/** ujung potongan jawaban: tanda baca/markdown, ")" yang tidak berpasangan, "(dibulatkan)", satuan atau kata */
+function trimTail(s: string): string {
+  for (let prev = ''; prev !== s;) {
+    prev = s;
+    s = s.replace(/[\s.,;:!?*_]+$/, '');
+    if (s.endsWith(')') && (s.match(/\(/g)?.length ?? 0) < (s.match(/\)/g)?.length ?? 0)) s = s.slice(0, -1);
+    s = s.replace(/\s*\([^()\d]*\)?$/, '');
+    s = s.replace(/[\s.,;]*[a-zA-Z°%][a-zA-Z°%²³/ ]*$/, '');
+  }
+  return s.trim();
 }
 export function solvedNumber(final: string): number | null { return ownFinalValues(final)[0] ?? null; }
 /*
@@ -346,7 +358,17 @@ export async function gradeConsistently(ai: TrialAi, i: TrialItem, response: Stu
   cache.delete(key);
   cache.set(key, { at: now(), text, value });
   while (cache.size > GRADE_MAX) cache.delete(cache.keys().next().value!);
-  try { return await value; }
+  try {
+    const result = await value;
+    // Soal milik siswa yang dinilai belum benar TANPA angka pembanding (penyelesai AI gagal atau hasilnya tidak terbaca):
+    // hasil itu belum diperiksa, jadi tidak disimpan. Kalau disimpan, satu kegagalan sesaat mengunci "salah" untuk jawaban
+    // yang benar selama 12 jam (QA TC-TANYA-031 uji ulang). Permintaan berikutnya dinilai lagi dengan pembanding baru.
+    if (i.source.familyCode === 'OWN' && typeof i.solvedValue !== 'number' && result.verdict !== 'CORRECT' && cache.get(key)?.value === value) {
+      cache.delete(key);
+      console.log(JSON.stringify({ event: 'trial_grade_not_kept', reason: 'own_without_solution' }));
+    }
+    return result;
+  }
   catch (e) { if (cache.get(key)?.value === value) cache.delete(key); throw e; }
 }
 export function trialAssessment(load: (alias: string, revision?: string) => Promise<TrialItem>,

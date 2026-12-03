@@ -324,7 +324,8 @@ test('jawaban yang sama dinilai sama di sesi/tab lain walau AI berubah-ubah; gag
   await gradeConsistently(flaky, menara, text('sin 30 = 20/x'));
   assert.equal(calls, after + 1);
   // soal milik siswa: revisi acak tiap permintaan, tapi teks soal dan intinya sama → hasil sama
-  const own = (rev: string) => ({ ...menara, revisionId: rev, source: { ...menara.source, revisionId: rev, familyCode: 'OWN' } }) as TrialItem;
+  // (dengan angka pembanding dari penyelesai AI: hasilnya sudah diperiksa, jadi disimpan)
+  const own = (rev: string, solvedValue: number | null = 99) => ({ ...menara, solvedValue, revisionId: rev, source: { ...menara.source, revisionId: rev, familyCode: 'OWN' } }) as TrialItem;
   const before = calls;
   const o1 = await gradeConsistently(flaky, own('r1'), text('tan 30 = 20/x, x = 40'));
   const o2 = await gradeConsistently(flaky, own('r2'), text('tan 30 = 20/x, x = 40'));
@@ -333,6 +334,16 @@ test('jawaban yang sama dinilai sama di sesi/tab lain walau AI berubah-ubah; gag
   // koreksi berbeda = penilaian baru
   await gradeConsistently(flaky, menara, text('cos 30 = 20/x\nx = 40'), { correction: 1, previous: 'sin 30 = 20/x' });
   assert.equal(calls, before + 2);
+  // QA TC-TANYA-031 uji ulang: soal milik siswa dinilai salah tanpa angka pembanding (penyelesai gagal) → tidak disimpan,
+  // permintaan berikutnya dinilai lagi; yang sudah dinilai benar tetap disimpan
+  await gradeConsistently(flaky, own('r3', null), text('tan 30 = 20/x, x = 41'));
+  await gradeConsistently(flaky, own('r4', null), text('tan 30 = 20/x, x = 41'));
+  assert.equal(calls, before + 4, 'salah tanpa pembanding tidak dipakai ulang');
+  const right = { ...fixtureAi, evaluate: async (i: TrialItem) => { calls++; return { verdict: 'CORRECT', reason: null, value: null, misconceptionCode: null, revealedAnswer: null,
+    evidence: i.concepts.map(c => ({ conceptCode: c.code, classification: 'UNDERSTANDING_DEMONSTRATED', rationale: 'x', refs: [], uncertaintyReasons: [] })) } as any; } };
+  await gradeConsistently(right, own('r5', null), text('tan 30 = 20/x, x = 20√3'));
+  await gradeConsistently(right, own('r6', null), text('tan 30 = 20/x, x = 20√3'));
+  assert.equal(calls, before + 5, 'benar tetap dipakai ulang');
 });
 
 test('jawaban akhir saja untuk soal menara: semua penulisan benar dinilai benar walau AI bilang salah (TC-AIQ-003)', async () => {
