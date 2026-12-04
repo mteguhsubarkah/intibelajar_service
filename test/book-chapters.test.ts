@@ -18,13 +18,13 @@ test('book chapters (salinan FE) only point at catalog concepts, once each, for 
   for (const ch of book.chapters) assert.ok(book.books.some((b: any) => b.key === ch.book && b.grade === ch.grade), ch.id);
 });
 
-test('Bab per kelas view: kelas 7 Matematika, Bab 1 Bilangan Bulat berurutan, status, materi dan latihan', () => {
+test('Bab per kelas view: kelas 7 Matematika, Bab I Bilangan Bulat berurutan, status, materi dan latihan', () => {
   const state = { revision: 1, topics: manifest.topics, lessons: manifest.lessons,
     practice: manifest.questions.map(q => ({ code: q.code, concepts: q.concepts.filter(c => c.role === 'PRIMARY' && c.assessable).map(c => c.concept) })), bookChapters: book };
   const v = gradeChapters(state, 7, 'MAT');
   assert.deepEqual(v.books.map((b: any) => b.key), ['MAT7']);
   const bab1 = v.books[0].chapters[0];
-  assert.equal(`${bab1.no}: ${bab1.title}`, 'Bab 1: Bilangan Bulat');
+  assert.equal(`${bab1.no}: ${bab1.title}`, 'Bab I: Bilangan Bulat');
   assert.deepEqual(bab1.cores.map((c: any) => [c.title, c.status.key]), [
     // 1 Des 2026: kedua inti yang tadinya "Segera" kini punya materi dan soal
     ['Bilangan bulat dan garis bilangan', 'ready'],
@@ -51,7 +51,7 @@ test('Bab per kelas view: kelas 7 Matematika, Bab 1 Bilangan Bulat berurutan, st
   // laporan cetak memuat bab dan inti berurutan
   const html = bookReportHtml(state, [7], 'MAT');
   assert.ok(html.indexOf('Bilangan bulat dan garis bilangan') < html.indexOf('Penjumlahan dan pengurangan bilangan bulat'));
-  assert.ok(html.includes('Bab 1: Bilangan Bulat'));
+  assert.ok(html.includes('Bab I: Bilangan Bulat'));
 });
 
 test('book view escapes authored text and reports unknown codes instead of failing', () => {
