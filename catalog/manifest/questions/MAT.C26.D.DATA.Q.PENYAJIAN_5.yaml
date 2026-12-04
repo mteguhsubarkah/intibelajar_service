@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.DATA.Q.PENYAJIAN_5
+familyCode: MAT.C26.D.DATA.F.PENYAJIAN_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-24]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.DATA.PENYAJIAN_DATA_DENGAN_DIAGRAM
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: "Penjualan roti di kantin: Senin 150 bungkus, Selasa 120 bungkus, Rabu 180 bungkus. Persentase kenaikan penjualan dari Selasa ke Rabu adalah …"
+  options:
+    - id: a
+      label: 33,3%
+    - id: b
+      label: 50%
+    - id: c
+      label: 60%
+    - id: d
+      label: 20%
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 50%
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.DATA.PENYAJIAN_DATA_DENGAN_DIAGRAM
+  feedback:
+    correct: "Kenaikan = 180 − 120 = 60 bungkus. Persentase dihitung dari nilai awal (Selasa): 60/120 × 100% = 50%."
+    incorrect: "Jawabannya 50%. Kenaikan = 180 − 120 = 60 bungkus. Persentase dihitung dari nilai awal (Selasa): 60/120 × 100% = 50%."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

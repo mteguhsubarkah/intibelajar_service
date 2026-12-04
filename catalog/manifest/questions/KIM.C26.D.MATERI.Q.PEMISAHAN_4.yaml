@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: KIM.C26.D.MATERI.Q.PEMISAHAN_4
+familyCode: KIM.C26.D.MATERI.F.PEMISAHAN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-060]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: KIM.C26.D.MATERI.METODE_PEMISAHAN_CAMPURAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Campuran air dan alkohol akan dipisahkan berdasarkan perbedaan titik didihnya. Metode yang tepat adalah …
+  options:
+    - id: a
+      label: filtrasi (penyaringan)
+    - id: b
+      label: distilasi (penyulingan)
+    - id: c
+      label: kromatografi
+    - id: d
+      label: sublimasi
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - distilasi (penyulingan)
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.D.MATERI.METODE_PEMISAHAN_CAMPURAN
+  feedback:
+    correct: Distilasi memanaskan campuran sehingga zat bertitik didih lebih rendah (alkohol) menguap lebih dulu, lalu uapnya diembunkan.
+    incorrect: Jawabannya distilasi (penyulingan). Distilasi memanaskan campuran sehingga zat bertitik didih lebih rendah (alkohol) menguap lebih dulu, lalu uapnya diembunkan.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

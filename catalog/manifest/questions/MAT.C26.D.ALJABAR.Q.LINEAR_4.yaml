@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.ALJABAR.Q.LINEAR_4
+familyCode: MAT.C26.D.ALJABAR.F.LINEAR_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-12]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.ALJABAR.PERSAMAAN_LINEAR_SATU_VARIABEL
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Jumlah tiga bilangan genap berurutan adalah 54. Jumlah bilangan terkecil dan terbesar adalah …
+  options:
+    - id: a
+      label: "36"
+    - id: b
+      label: "34"
+    - id: c
+      label: "38"
+    - id: d
+      label: "40"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - "36"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.ALJABAR.PERSAMAAN_LINEAR_SATU_VARIABEL
+  feedback:
+    correct: Misalkan bilangannya n, n + 2, n + 4. Maka 3n + 6 = 54, n = 16. Bilangannya 16, 18, 20; jumlah terkecil dan terbesar 16 + 20 = 36.
+    incorrect: Jawabannya 36. Misalkan bilangannya n, n + 2, n + 4. Maka 3n + 6 = 54, n = 16. Bilangannya 16, 18, 20; jumlah terkecil dan terbesar 16 + 20 = 36.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

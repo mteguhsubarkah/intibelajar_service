@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.DATA.Q.PELUANG_DAN_FREKUENSI_RELATIF_5
+familyCode: MAT.C26.D.DATA.F.PELUANG_DAN_FREKUENSI_RELATIF_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-28]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.DATA.PELUANG_DAN_FREKUENSI_RELATIF
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Dari 400 bibit yang ditanam, 60 bibit tidak tumbuh. Jika ditanam 1.000 bibit dengan kondisi yang sama, perkiraan banyak bibit yang tidak tumbuh adalah …
+  options:
+    - id: a
+      label: 60 bibit
+    - id: b
+      label: 340 bibit
+    - id: c
+      label: 850 bibit
+    - id: d
+      label: 150 bibit
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 150 bibit
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.DATA.PELUANG_DAN_FREKUENSI_RELATIF
+  feedback:
+    correct: Frekuensi relatif tidak tumbuh = 60/400 = 0,15. Perkiraan = 0,15 × 1.000 = 150 bibit.
+    incorrect: Jawabannya 150 bibit. Frekuensi relatif tidak tumbuh = 60/400 = 0,15. Perkiraan = 0,15 × 1.000 = 150 bibit.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

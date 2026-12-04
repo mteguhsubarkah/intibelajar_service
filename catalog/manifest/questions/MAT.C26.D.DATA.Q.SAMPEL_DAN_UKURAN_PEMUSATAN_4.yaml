@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.DATA.Q.SAMPEL_DAN_UKURAN_PEMUSATAN_4
+familyCode: MAT.C26.D.DATA.F.SAMPEL_DAN_UKURAN_PEMUSATAN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-36]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Rata-rata nilai 20 siswa putri adalah 78 dan rata-rata nilai 30 siswa putra adalah 72. Rata-rata nilai seluruh siswa adalah …
+  options:
+    - id: a
+      label: "75"
+    - id: b
+      label: "74"
+    - id: c
+      label: 75,6
+    - id: d
+      label: 74,4
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 74,4
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
+  feedback:
+    correct: "Jumlah nilai = 20 × 78 + 30 × 72 = 1.560 + 2.160 = 3.720. Rata-rata = 3.720 : 50 = 74,4."
+    incorrect: "Jawabannya 74,4. Jumlah nilai = 20 × 78 + 30 × 72 = 1.560 + 2.160 = 3.720. Rata-rata = 3.720 : 50 = 74,4."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

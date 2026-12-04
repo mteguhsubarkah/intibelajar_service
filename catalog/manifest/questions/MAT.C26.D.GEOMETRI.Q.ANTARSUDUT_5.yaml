@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_5
+familyCode: MAT.C26.D.GEOMETRI.F.ANTARSUDUT_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-15]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Dua sudut saling berpenyiku. Jika salah satu sudut besarnya 34°, besar sudut yang lain adalah …
+  options:
+    - id: a
+      label: 146°
+    - id: b
+      label: 34°
+    - id: c
+      label: 56°
+    - id: d
+      label: 66°
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 56°
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT
+  feedback:
+    correct: Sudut berpenyiku berjumlah 90°, jadi sudut lainnya 90° − 34° = 56°.
+    incorrect: Jawabannya 56°. Sudut berpenyiku berjumlah 90°, jadi sudut lainnya 90° − 34° = 56°.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

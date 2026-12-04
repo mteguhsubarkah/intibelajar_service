@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: KIM.C26.D.MATERI.Q.PEMISAHAN_5
+familyCode: KIM.C26.D.MATERI.F.PEMISAHAN_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-074]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: KIM.C26.D.MATERI.METODE_PEMISAHAN_CAMPURAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Campuran air, pasir, dan garam akan dipisahkan sehingga pasir dan garam diperoleh kembali. Urutan cara yang tepat adalah …
+  options:
+    - id: a
+      label: diuapkan dulu, lalu sisa padatannya disaring
+    - id: b
+      label: disublimasi, lalu disaring
+    - id: c
+      label: didistilasi, lalu pasir dan garam dipisahkan dengan magnet
+    - id: d
+      label: disaring untuk memisahkan pasir, lalu filtratnya diuapkan untuk memperoleh garam
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - disaring untuk memisahkan pasir, lalu filtratnya diuapkan untuk memperoleh garam
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.D.MATERI.METODE_PEMISAHAN_CAMPURAN
+  feedback:
+    correct: Pasir tidak larut sehingga tertahan di kertas saring. Garam larut dan ikut ke filtrat, lalu diperoleh kembali dengan penguapan (evaporasi).
+    incorrect: Jawabannya disaring untuk memisahkan pasir, lalu filtratnya diuapkan untuk memperoleh garam. Pasir tidak larut sehingga tertahan di kertas saring. Garam larut dan ikut ke filtrat, lalu diperoleh kembali dengan penguapan (evaporasi).
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

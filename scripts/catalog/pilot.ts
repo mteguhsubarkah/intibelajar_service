@@ -7,6 +7,7 @@ import { MAT_TOPICS, MAT_RELATIONS } from './pilot/mat.js';
 import { MAT_EXISTING } from './pilot/mat-existing.js';
 import { TRI_EXISTING } from './pilot/tri-existing.js';
 import { MULTI } from './pilot/multi.js';
+import { BANK_PDF } from './pilot/bank-pdf.js';
 import { FIS_TOPICS, FIS_RELATIONS } from './pilot/fis.js';
 import { KIM_TOPICS, KIM_RELATIONS } from './pilot/kim.js';
 import { BIO_TOPICS, BIO_RELATIONS } from './pilot/bio.js';
@@ -54,6 +55,8 @@ const SOURCE: Record<NonNullable<PilotQuestion['src']>, string> = {
   UN: 'Gaya soal Ujian Nasional SMA (kisi-kisi UN 2015–2019)',
   SNBT: 'Gaya soal UTBK-SNBT (Tes Skolastik dan Literasi)',
   KM: 'Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024)',
+  UNSMP: 'Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019)',
+  TKA: 'Gaya soal Tes Kemampuan Akademik (TKA) SMP',
 };
 
 function question(topic: string, concept: string, key: string, n: number, q: PilotQuestion, resolve: (ref: string) => string = c => c): Question {
@@ -64,7 +67,7 @@ function question(topic: string, concept: string, key: string, n: number, q: Pil
   return {
     schemaVersion: 1, code, familyCode: `${topic}.F.${key}_${n}`, visibility: 'PUBLIC_PRACTICE', origin: 'AUTHORED',
     itemType: 'MULTIPLE_CHOICE', contextTag: 'PILOT', difficulty: q.d ?? 2, estimatedMinutes: q.min ?? 2,
-    provenance: { source: 'authored:pilot', note: `${SOURCE[q.src ?? 'UN']}; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.` },
+    provenance: { source: 'authored:pilot', note: `${SOURCE[q.src ?? 'UN']}; ${q.from ? `diadaptasi dari ${q.from}; ` : ''}disusun ulang untuk IntiBelajar, bukan salinan soal resmi.` },
     aliases: [],
     concepts: all.map(c => ({ concept: c, role: 'PRIMARY' as const, assessable: true })),
     body: { schemaVersion: 1, prompt: q.p, options: q.o.map((label, i) => ({ id: OPTION_IDS[i]!, label })), hints: [], answerFormat: 'OPTION' },
@@ -125,7 +128,8 @@ export function buildPilot() {
     return code;
   };
   // Soal multi-inti ditempel di belakang soal inti utamanya (nomor soal lama tidak bergeser).
-  const extra = (at: string) => MULTI.filter(m => m.at === at).map(m => m.q);
+  // Soal adaptasi bank soal PDF guru (kode konsep lengkap) ditempel paling belakang, sesudah soal multi-inti.
+  const extra = (at: string, concept: string) => [...MULTI.filter(m => m.at === at), ...BANK_PDF.filter(b => b.at === concept)].map(m => m.q);
   for (const m of MULTI) {
     const [t, id] = m.at.split(':');
     const known = id ? TOPICS.some(x => x.code === t && x.cores.some(c => c.id === id && c.slides)) : EXISTING.some(e => e.concept === m.at);
@@ -152,16 +156,18 @@ export function buildPilot() {
       // inti PLANNED: belum ada materi, jadi belum boleh ada soal
       if (!c.slides) { if (c.q?.length) throw new Error(`${t.code} ${c.id}: soal tanpa materi`); continue; }
       const key = slug(c.id === 'C1' || c.id === 'C2' ? c.codeFrom ?? c.title : c.id), concept = ref(c.id);
-      const qs = [...(c.q ?? []), ...extra(`${t.code}:${c.id}`)].map((q, i) => question(t.code, concept, key, i + 1, q, ref));
+      const qs = [...(c.q ?? []), ...extra(`${t.code}:${c.id}`, concept)].map((q, i) => question(t.code, concept, key, i + 1, q, ref));
       const [l, s] = lesson(t.code, concept, key, c.title, c.min ?? 5, c.slides, qs);
       questions.push(...qs); lessons.push(l); sets.push(s);
     }
   }
   for (const e of EXISTING) {
-    const qs = [...e.q, ...extra(e.concept)].map((q, i) => question(e.topic, e.concept, e.key, i + 1, q, resolver(null)));
+    const qs = [...e.q, ...extra(e.concept, e.concept)].map((q, i) => question(e.topic, e.concept, e.key, i + 1, q, resolver(null)));
     const [l, s] = lesson(e.topic, e.concept, e.key, e.title, e.min ?? 5, e.slides, qs);
     questions.push(...qs); lessons.push(l); sets.push(s);
   }
+  const taught = new Set(questions.map(q => q.concepts[0]!.concept));
+  for (const b of BANK_PDF) if (!taught.has(b.at)) throw new Error(`soal bank PDF: inti ${b.at} tidak ada atau belum punya materi`);
   return { topics, questions, lessons, sets };
 }
 

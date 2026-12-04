@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: FIS.C26.D.LISTRIK.Q.ALTERNATIF_4
+familyCode: FIS.C26.D.LISTRIK.F.ALTERNATIF_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-185]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: FIS.C26.D.LISTRIK.SUMBER_ENERGI_ALTERNATIF
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Pembangkit listrik tenaga gelombang laut belum banyak dibangun. Salah satu kelemahannya adalah …
+  options:
+    - id: a
+      label: daya yang dihasilkan bergantung pada gelombang yang tidak selalu stabil
+    - id: b
+      label: menghasilkan banyak gas rumah kaca
+    - id: c
+      label: bahan bakarnya akan habis
+    - id: d
+      label: menghasilkan limbah radioaktif
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - daya yang dihasilkan bergantung pada gelombang yang tidak selalu stabil
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.D.LISTRIK.SUMBER_ENERGI_ALTERNATIF
+  feedback:
+    correct: Gelombang laut adalah sumber terbarukan dan bersih, tetapi tinggi gelombang berubah-ubah sehingga daya listriknya tidak stabil.
+    incorrect: Jawabannya daya yang dihasilkan bergantung pada gelombang yang tidak selalu stabil. Gelombang laut adalah sumber terbarukan dan bersih, tetapi tinggi gelombang berubah-ubah sehingga daya listriknya tidak stabil.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

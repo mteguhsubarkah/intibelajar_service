@@ -15,8 +15,10 @@ export interface PilotQuestion {
   d?: 1 | 2 | 3;
   /** perkiraan menit (bawaan 2) */
   min?: number;
-  /** gaya rujukan soal: UN SMA, UTBK/SNBT, atau asesmen Kurikulum Merdeka */
-  src?: 'UN' | 'SNBT' | 'KM';
+  /** gaya rujukan soal: UN SMA, UTBK/SNBT, asesmen Kurikulum Merdeka, UN SMP, atau TKA SMP */
+  src?: 'UN' | 'SNBT' | 'KM' | 'UNSMP' | 'TKA';
+  /** butir sumber yang diadaptasi (soal ditulis ulang, bukan disalin); masuk ke catatan provenance */
+  from?: string;
   /**
    * Inti lain yang juga dipakai (soal multi-inti). Tiap entri: id inti di topik yang sama (mis. "VEKTOR"),
    * "KODE_TOPIK:ID" untuk inti pilot di topik lain (mis. "MAT.KUA:PUNCAK"), atau kode konsep lengkap yang sudah

@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.Q.GRADIEN_4
+familyCode: MAT.C26.D.FUNGSI.F.GRADIEN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-16]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Gradien garis 6x − 3y = 12 adalah …
+  options:
+    - id: a
+      label: −2
+    - id: b
+      label: ½
+    - id: c
+      label: −½
+    - id: d
+      label: "2"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - "2"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS
+  feedback:
+    correct: "Ubah ke bentuk y = mx + c: 3y = 6x − 12, y = 2x − 4. Gradiennya 2."
+    incorrect: "Jawabannya 2. Ubah ke bentuk y = mx + c: 3y = 6x − 12, y = 2x − 4. Gradiennya 2."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

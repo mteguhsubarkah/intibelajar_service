@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: KIM.C26.D.MATERI.Q.UNSUR_SENYAWA_DAN_CAMPURAN_5
+familyCode: KIM.C26.D.MATERI.F.UNSUR_SENYAWA_DAN_CAMPURAN_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-054]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: KIM.C26.D.MATERI.UNSUR_SENYAWA_DAN_CAMPURAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Campuran berikut yang termasuk campuran heterogen adalah …
+  options:
+    - id: a
+      label: larutan gula
+    - id: b
+      label: campuran pasir dan air
+    - id: c
+      label: udara bersih
+    - id: d
+      label: air garam
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - campuran pasir dan air
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.D.MATERI.UNSUR_SENYAWA_DAN_CAMPURAN
+  feedback:
+    correct: Pada campuran heterogen komponennya masih dapat dibedakan, seperti pasir di dalam air. Larutan gula, udara, dan air garam homogen.
+    incorrect: Jawabannya campuran pasir dan air. Pada campuran heterogen komponennya masih dapat dibedakan, seperti pasir di dalam air. Larutan gula, udara, dan air garam homogen.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

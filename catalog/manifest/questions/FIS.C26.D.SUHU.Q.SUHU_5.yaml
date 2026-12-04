@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: FIS.C26.D.SUHU.Q.SUHU_5
+familyCode: FIS.C26.D.SUHU.F.SUHU_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-170]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: FIS.C26.D.SUHU.SUHU_DAN_PERPINDAHAN_KALOR
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Peristiwa berikut yang merupakan perpindahan kalor secara konveksi adalah …
+  options:
+    - id: a
+      label: angin laut yang bertiup pada siang hari
+    - id: b
+      label: gagang sendok logam terasa panas saat dicelup ke teh panas
+    - id: c
+      label: badan terasa hangat di dekat api unggun
+    - id: d
+      label: setrika panas melicinkan baju
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - angin laut yang bertiup pada siang hari
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.D.SUHU.SUHU_DAN_PERPINDAHAN_KALOR
+  feedback:
+    correct: Konveksi adalah perpindahan kalor bersama aliran zat (udara/air). Angin laut terjadi karena udara di atas daratan yang lebih panas naik dan digantikan udara laut.
+    incorrect: Jawabannya angin laut yang bertiup pada siang hari. Konveksi adalah perpindahan kalor bersama aliran zat (udara/air). Angin laut terjadi karena udara di atas daratan yang lebih panas naik dan digantikan udara laut.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

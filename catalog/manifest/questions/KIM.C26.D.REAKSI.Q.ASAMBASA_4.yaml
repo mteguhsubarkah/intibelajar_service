@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: KIM.C26.D.REAKSI.Q.ASAMBASA_4
+familyCode: KIM.C26.D.REAKSI.F.ASAMBASA_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN IPA SMP 2013/2014 [IPA14-19]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: KIM.C26.D.REAKSI.ASAM_BASA_DAN_INDIKATOR
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: "Hasil uji empat larutan dengan kertas lakmus: P (lakmus merah menjadi biru, lakmus biru tetap biru), Q (lakmus merah tetap merah, lakmus biru menjadi merah), R (keduanya tidak berubah), S (lakmus merah tetap merah, lakmus biru menjadi merah). Larutan yang bersifat asam adalah …"
+  options:
+    - id: a
+      label: Q dan S
+    - id: b
+      label: P dan R
+    - id: c
+      label: P dan Q
+    - id: d
+      label: R dan S
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - Q dan S
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.D.REAKSI.ASAM_BASA_DAN_INDIKATOR
+  feedback:
+    correct: Asam mengubah lakmus biru menjadi merah (Q dan S). P bersifat basa dan R netral.
+    incorrect: Jawabannya Q dan S. Asam mengubah lakmus biru menjadi merah (Q dan S). P bersifat basa dan R netral.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: KIM.C26.D.MATERI.Q.PERUBAHAN_DAN_PEMISAHAN_4
+familyCode: KIM.C26.D.MATERI.F.PERUBAHAN_DAN_PEMISAHAN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari prediksi UN IPA SMP 2014/2015 [IPA15-20]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: KIM.C26.D.MATERI.PERUBAHAN_DAN_PEMISAHAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: "Perhatikan peristiwa berikut: (1) es batu mencair, (2) kayu dibakar menjadi arang, (3) nasi menjadi basi, (4) kamper menyublim. Peristiwa yang termasuk perubahan kimia adalah …"
+  options:
+    - id: a
+      label: (1) dan (4)
+    - id: b
+      label: (1) dan (2)
+    - id: c
+      label: (2) dan (3)
+    - id: d
+      label: (3) dan (4)
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - (2) dan (3)
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.D.MATERI.PERUBAHAN_DAN_PEMISAHAN
+  feedback:
+    correct: "Perubahan kimia menghasilkan zat baru: arang dari kayu dan nasi basi. Mencair dan menyublim hanya perubahan wujud (fisika)."
+    incorrect: "Jawabannya (2) dan (3). Perubahan kimia menghasilkan zat baru: arang dari kayu dan nasi basi. Mencair dan menyublim hanya perubahan wujud (fisika)."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

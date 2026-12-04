@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: FIS.C26.D.LISTRIK.Q.ALTERNATIF_5
+familyCode: FIS.C26.D.LISTRIK.F.ALTERNATIF_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-191]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: FIS.C26.D.LISTRIK.SUMBER_ENERGI_ALTERNATIF
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: "Perhatikan pernyataan tentang minyak bumi: (1) jumlahnya terbatas dan tidak dapat diperbarui, (2) pembakarannya menghasilkan karbon dioksida, (3) dapat terbentuk kembali dalam waktu singkat, (4) pembakarannya ikut memicu pemanasan global. Kelemahan minyak bumi sebagai sumber energi ditunjukkan nomor …"
+  options:
+    - id: a
+      label: (1), (2), dan (3)
+    - id: b
+      label: (2), (3), dan (4)
+    - id: c
+      label: (1), (2), dan (4)
+    - id: d
+      label: (1), (3), dan (4)
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - (1), (2), dan (4)
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.D.LISTRIK.SUMBER_ENERGI_ALTERNATIF
+  feedback:
+    correct: "Minyak bumi terbentuk selama jutaan tahun, jadi pernyataan (3) salah. Kelemahannya: terbatas, menghasilkan CO₂, dan memicu pemanasan global."
+    incorrect: "Jawabannya (1), (2), dan (4). Minyak bumi terbentuk selama jutaan tahun, jadi pernyataan (3) salah. Kelemahannya: terbatas, menghasilkan CO₂, dan memicu pemanasan global."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

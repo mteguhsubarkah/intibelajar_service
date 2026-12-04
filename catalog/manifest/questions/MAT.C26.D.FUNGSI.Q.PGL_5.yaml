@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.Q.PGL_5
+familyCode: MAT.C26.D.FUNGSI.F.PGL_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-25]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Persamaan garis yang melalui titik (1, 4) dan sejajar garis 3x − y + 2 = 0 adalah …
+  options:
+    - id: a
+      label: 3x − y − 1 = 0
+    - id: b
+      label: 3x − y + 1 = 0
+    - id: c
+      label: x + 3y − 13 = 0
+    - id: d
+      label: 3x + y − 7 = 0
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 3x − y + 1 = 0
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
+  feedback:
+    correct: Garis sejajar punya gradien sama, m = 3. y − 4 = 3(x − 1) ⇒ y = 3x + 1 ⇒ 3x − y + 1 = 0.
+    incorrect: Jawabannya 3x − y + 1 = 0. Garis sejajar punya gradien sama, m = 3. y − 4 = 3(x − 1) ⇒ y = 3x + 1 ⇒ 3x − y + 1 = 0.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

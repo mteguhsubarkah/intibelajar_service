@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.Q.ELIMINASI_4
+familyCode: MAT.C26.D.FUNGSI.F.ELIMINASI_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-038]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.FUNGSI.ELIMINASI_DAN_SUBSTITUSI_SPLDV
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Penyelesaian sistem persamaan 2x + 3y = 13 dan x − y = −1 adalah …
+  options:
+    - id: a
+      label: x = 3, y = 2
+    - id: b
+      label: x = −2, y = 3
+    - id: c
+      label: x = 2, y = 3
+    - id: d
+      label: x = 2, y = −3
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - x = 2, y = 3
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.FUNGSI.ELIMINASI_DAN_SUBSTITUSI_SPLDV
+  feedback:
+    correct: "Dari x − y = −1, x = y − 1. Substitusi: 2(y − 1) + 3y = 13 ⇒ 5y = 15 ⇒ y = 3, x = 2."
+    incorrect: "Jawabannya x = 2, y = 3. Dari x − y = −1, x = y − 1. Substitusi: 2(y − 1) + 3y = 13 ⇒ 5y = 15 ⇒ y = 3, x = 2."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.ALJABAR.Q.LINEAR_5
+familyCode: MAT.C26.D.ALJABAR.F.LINEAR_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Kumpulan Soal UN Matematika SMP 2010–2018 (Forum MGMP Matematika SMP, 2019) [UNMAT-102]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.ALJABAR.PERSAMAAN_LINEAR_SATU_VARIABEL
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Umur kakak k tahun dan kakak 4 tahun lebih tua daripada adik. Jika jumlah umur kakak dan adik 30 tahun, model matematika yang tepat adalah …
+  options:
+    - id: a
+      label: 2k + 4 = 30
+    - id: b
+      label: k + 4 = 30
+    - id: c
+      label: 2k − 4 = 30
+    - id: d
+      label: k − 4 = 30
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 2k − 4 = 30
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.ALJABAR.PERSAMAAN_LINEAR_SATU_VARIABEL
+  feedback:
+    correct: "Umur adik = k − 4. Jumlah umur: k + (k − 4) = 30, yaitu 2k − 4 = 30."
+    incorrect: "Jawabannya 2k − 4 = 30. Umur adik = k − 4. Jumlah umur: k + (k − 4) = 30, yaitu 2k − 4 = 30."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

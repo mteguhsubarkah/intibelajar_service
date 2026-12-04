@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.PENGUKURAN.Q.LUAS_VOLUME_DAN_SKALA_5
+familyCode: MAT.C26.D.PENGUKURAN.F.LUAS_VOLUME_DAN_SKALA_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-32]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.PENGUKURAN.LUAS_VOLUME_DAN_SKALA
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Bola terbesar dimasukkan ke dalam kubus berusuk 12 cm. Volume bola tersebut adalah … (π = 3,14)
+  options:
+    - id: a
+      label: 7.234,56 cm³
+    - id: b
+      label: 452,16 cm³
+    - id: c
+      label: 1.728 cm³
+    - id: d
+      label: 904,32 cm³
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 904,32 cm³
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.PENGUKURAN.LUAS_VOLUME_DAN_SKALA
+  feedback:
+    correct: Diameter bola terbesar sama dengan rusuk kubus, jadi r = 6 cm. V = 4/3 × 3,14 × 6³ = 904,32 cm³.
+    incorrect: Jawabannya 904,32 cm³. Diameter bola terbesar sama dengan rusuk kubus, jadi r = 6 cm. V = 4/3 × 3,14 × 6³ = 904,32 cm³.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

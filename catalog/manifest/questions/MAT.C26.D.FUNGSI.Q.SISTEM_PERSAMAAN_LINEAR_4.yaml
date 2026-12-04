@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.Q.SISTEM_PERSAMAAN_LINEAR_4
+familyCode: MAT.C26.D.FUNGSI.F.SISTEM_PERSAMAAN_LINEAR_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-08]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.FUNGSI.SISTEM_PERSAMAAN_LINEAR
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Di koperasi, 3 pulpen dan 2 buku seharga Rp19.000, sedangkan 1 pulpen dan 4 buku seharga Rp23.000. Harga satu buku adalah …
+  options:
+    - id: a
+      label: Rp5.000
+    - id: b
+      label: Rp3.000
+    - id: c
+      label: Rp4.000
+    - id: d
+      label: Rp6.000
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - Rp5.000
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.FUNGSI.SISTEM_PERSAMAAN_LINEAR
+  feedback:
+    correct: "Dari persamaan kedua p = 23.000 − 4b. Substitusi: 3(23.000 − 4b) + 2b = 19.000 ⇒ 10b = 50.000 ⇒ b = Rp5.000 (pulpen Rp3.000)."
+    incorrect: "Jawabannya Rp5.000. Dari persamaan kedua p = 23.000 − 4b. Substitusi: 3(23.000 − 4b) + 2b = 19.000 ⇒ 10b = 50.000 ⇒ b = Rp5.000 (pulpen Rp3.000)."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

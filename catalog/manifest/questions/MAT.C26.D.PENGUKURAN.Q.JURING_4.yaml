@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.PENGUKURAN.Q.JURING_4
+familyCode: MAT.C26.D.PENGUKURAN.F.JURING_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-23]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.PENGUKURAN.BUSUR_DAN_JURING_LINGKARAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Pada lingkaran berpusat O, ∠AOB = 80° dan ∠BOC = 120°. Jika luas juring AOB 48 cm², luas juring BOC adalah …
+  options:
+    - id: a
+      label: 32 cm²
+    - id: b
+      label: 72 cm²
+    - id: c
+      label: 96 cm²
+    - id: d
+      label: 60 cm²
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 72 cm²
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.PENGUKURAN.BUSUR_DAN_JURING_LINGKARAN
+  feedback:
+    correct: "Luas juring sebanding dengan sudut pusat: luas BOC = 120/80 × 48 = 72 cm²."
+    incorrect: "Jawabannya 72 cm². Luas juring sebanding dengan sudut pusat: luas BOC = 120/80 × 48 = 72 cm²."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

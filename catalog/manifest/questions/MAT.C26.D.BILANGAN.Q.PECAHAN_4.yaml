@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.BILANGAN.Q.PECAHAN_4
+familyCode: MAT.C26.D.BILANGAN.F.PECAHAN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Kumpulan Soal UN Matematika SMP 2010–2018 (Forum MGMP Matematika SMP, 2019) [UNMAT-009]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.BILANGAN.OPERASI_PECAHAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Panitia menerima sumbangan beras 11¾ kg dan 15¼ kg. Jika setiap keluarga menerima 2¼ kg, banyak keluarga yang mendapat beras adalah …
+  options:
+    - id: a
+      label: 10 keluarga
+    - id: b
+      label: 12 keluarga
+    - id: c
+      label: 13 keluarga
+    - id: d
+      label: 15 keluarga
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 12 keluarga
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.BILANGAN.OPERASI_PECAHAN
+  feedback:
+    correct: "Jumlah beras 11¾ + 15¼ = 27 kg. Banyak keluarga = 27 : 2¼ = 27 × 4/9 = 12."
+    incorrect: "Jawabannya 12 keluarga. Jumlah beras 11¾ + 15¼ = 27 kg. Banyak keluarga = 27 : 2¼ = 27 × 4/9 = 12."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: FIS.C26.D.UKUR.Q.BESARAN_DAN_SATUAN_5
+familyCode: FIS.C26.D.UKUR.F.BESARAN_DAN_SATUAN_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-014]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: FIS.C26.D.UKUR.BESARAN_DAN_SATUAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Gelas ukur berisi 60 mL air. Setelah 5 kelereng identik dimasukkan, permukaan air naik menjadi 85 mL. Volume satu kelereng adalah …
+  options:
+    - id: a
+      label: 25 cm³
+    - id: b
+      label: 17 cm³
+    - id: c
+      label: 5 cm³
+    - id: d
+      label: 12 cm³
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 5 cm³
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.D.UKUR.BESARAN_DAN_SATUAN
+  feedback:
+    correct: "Kenaikan air = volume 5 kelereng = 85 − 60 = 25 mL = 25 cm³. Satu kelereng = 25 : 5 = 5 cm³."
+    incorrect: "Jawabannya 5 cm³. Kenaikan air = volume 5 kelereng = 85 − 60 = 25 mL = 25 cm³. Satu kelereng = 25 : 5 = 5 cm³."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: FIS.C26.D.SUHU.Q.KALOR_4
+familyCode: FIS.C26.D.SUHU.F.KALOR_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-150]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: FIS.C26.D.SUHU.KALOR_JENIS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Sebanyak 500 g air dipanaskan dari 25 °C menjadi 75 °C. Jika kalor jenis air 4.200 J/kg°C, kalor yang diperlukan adalah …
+  options:
+    - id: a
+      label: 210.000 J
+    - id: b
+      label: 52.500 J
+    - id: c
+      label: 157.500 J
+    - id: d
+      label: 105.000 J
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 105.000 J
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.D.SUHU.KALOR_JENIS
+  feedback:
+    correct: Q = m × c × ΔT = 0,5 kg × 4.200 J/kg°C × 50 °C = 105.000 J. Ingat ubah gram ke kilogram.
+    incorrect: Jawabannya 105.000 J. Q = m × c × ΔT = 0,5 kg × 4.200 J/kg°C × 50 °C = 105.000 J. Ingat ubah gram ke kilogram.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran
