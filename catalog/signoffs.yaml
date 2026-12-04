@@ -70,3 +70,38 @@ signoffs:
     role: Guru Matematika dan IPA
     date: 2026-12-01
     contentSha256: 2df15ae7c06f4f5db5dc45a7b39d0b1373673a9083aad5d1747aa1bc4ad8a53d
+  - scope: MAT:D
+    name: M. Teguh S.
+    role: Guru Matematika dan IPA
+    date: 2026-12-04
+    contentSha256: fb1d2c34c0691244cdd0e48fe2618721f6514b6ab73a32802c4c50ace19d95c9
+  - scope: MAT:E
+    name: M. Teguh S.
+    role: Guru Matematika dan IPA
+    date: 2026-12-04
+    contentSha256: be77ee018a63889787eb78d0447689dfe69a183923494e1d9cb9e5f9df12cf97
+  - scope: MAT:F
+    name: M. Teguh S.
+    role: Guru Matematika dan IPA
+    date: 2026-12-04
+    contentSha256: 060cae378e02928f48c50cf3242b168b937cf31a2239431a204af50c9cbe307d
+  - scope: MAT:F+
+    name: M. Teguh S.
+    role: Guru Matematika dan IPA
+    date: 2026-12-04
+    contentSha256: c39264ab00403c18f91abff76ca92a30197fb447d50395f7b7594801ce6e015b
+  - scope: FIS:D
+    name: M. Teguh S.
+    role: Guru Matematika dan IPA
+    date: 2026-12-04
+    contentSha256: 39034df5fd92bb7162be1eccf6f4c58fbc4590fc7b36ab329783f8874c1cfe11
+  - scope: KIM:D
+    name: M. Teguh S.
+    role: Guru Matematika dan IPA
+    date: 2026-12-04
+    contentSha256: aca05fa58e639a03eddd274c8ce8e4bea1062bf294c648c64bd21b2a9bd60de7
+  - scope: BIO:D
+    name: M. Teguh S.
+    role: Guru Matematika dan IPA
+    date: 2026-12-04
+    contentSha256: b4b904d178e687f882fbded5f56eabdf313aea8ea9dabec224a5b394000db8f6
