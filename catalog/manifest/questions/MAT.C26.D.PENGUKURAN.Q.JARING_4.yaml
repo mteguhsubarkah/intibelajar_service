@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.PENGUKURAN.Q.JARING_4
+familyCode: MAT.C26.D.PENGUKURAN.F.JARING_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-21]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.PENGUKURAN.JARING_JARING_DAN_LUAS_PERMUKAAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Kotak kado berbentuk kubus dengan rusuk 6 cm diganti kubus dengan rusuk 9 cm. Pertambahan luas permukaannya adalah …
+  options:
+    - id: a
+      label: 180 cm²
+    - id: b
+      label: 450 cm²
+    - id: c
+      label: 486 cm²
+    - id: d
+      label: 270 cm²
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 270 cm²
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.PENGUKURAN.JARING_JARING_DAN_LUAS_PERMUKAAN
+  feedback:
+    correct: "Luas permukaan kubus = 6s². Sebelum: 6 × 36 = 216 cm². Sesudah: 6 × 81 = 486 cm². Pertambahannya 486 − 216 = 270 cm²."
+    incorrect: "Jawabannya 270 cm². Luas permukaan kubus = 6s². Sebelum: 6 × 36 = 216 cm². Sesudah: 6 × 81 = 486 cm². Pertambahannya 486 − 216 = 270 cm²."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

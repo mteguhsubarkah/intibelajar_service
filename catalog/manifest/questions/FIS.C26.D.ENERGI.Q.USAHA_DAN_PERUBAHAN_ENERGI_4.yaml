@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: FIS.C26.D.ENERGI.Q.USAHA_DAN_PERUBAHAN_ENERGI_4
+familyCode: FIS.C26.D.ENERGI.F.USAHA_DAN_PERUBAHAN_ENERGI_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN IPA SMP 2013/2014 [IPA14-06]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: FIS.C26.D.ENERGI.USAHA_DAN_PERUBAHAN_ENERGI
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Dua sepeda motor bermassa sama. Kecepatan motor A dua kali kecepatan motor B. Perbandingan energi kinetik motor A dan motor B adalah …
+  options:
+    - id: a
+      label: "2 : 1"
+    - id: b
+      label: "4 : 1"
+    - id: c
+      label: "1 : 2"
+    - id: d
+      label: "1 : 4"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - "4 : 1"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.D.ENERGI.USAHA_DAN_PERUBAHAN_ENERGI
+  feedback:
+    correct: "Ek = ½mv². Massa sama, jadi Ek sebanding dengan v²: (2)² : 1² = 4 : 1."
+    incorrect: "Jawabannya 4 : 1. Ek = ½mv². Massa sama, jadi Ek sebanding dengan v²: (2)² : 1² = 4 : 1."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

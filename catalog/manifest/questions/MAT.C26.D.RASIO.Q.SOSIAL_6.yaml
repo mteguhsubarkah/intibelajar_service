@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.RASIO.Q.SOSIAL_6
+familyCode: MAT.C26.D.RASIO.F.SOSIAL_6
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-073]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Seorang pedagang membeli 5 karung beras dengan bruto seluruhnya 4 kuintal dan tara 2%. Neto setiap karung adalah …
+  options:
+    - id: a
+      label: 80 kg
+    - id: b
+      label: 78,4 kg
+    - id: c
+      label: 392 kg
+    - id: d
+      label: 81,6 kg
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 78,4 kg
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
+  feedback:
+    correct: "Bruto 4 kuintal = 400 kg. Tara 2% = 8 kg, jadi neto seluruhnya 392 kg. Neto per karung = 392 : 5 = 78,4 kg."
+    incorrect: "Jawabannya 78,4 kg. Bruto 4 kuintal = 400 kg. Tara 2% = 8 kg, jadi neto seluruhnya 392 kg. Neto per karung = 392 : 5 = 78,4 kg."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

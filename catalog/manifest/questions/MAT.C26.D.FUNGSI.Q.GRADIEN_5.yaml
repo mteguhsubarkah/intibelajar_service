@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.Q.GRADIEN_5
+familyCode: MAT.C26.D.FUNGSI.F.GRADIEN_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-050]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Gradien garis yang tegak lurus garis 2x + 5y − 10 = 0 adalah …
+  options:
+    - id: a
+      label: −5/2
+    - id: b
+      label: 5/2
+    - id: c
+      label: 2/5
+    - id: d
+      label: −2/5
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 5/2
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS
+  feedback:
+    correct: Gradien garis 2x + 5y − 10 = 0 adalah −2/5. Garis tegak lurus memenuhi m₁ × m₂ = −1, jadi m₂ = 5/2.
+    incorrect: Jawabannya 5/2. Gradien garis 2x + 5y − 10 = 0 adalah −2/5. Garis tegak lurus memenuhi m₁ × m₂ = −1, jadi m₂ = 5/2.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

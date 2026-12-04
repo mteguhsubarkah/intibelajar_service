@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.PENGUKURAN.Q.LUAS_VOLUME_DAN_SKALA_4
+familyCode: MAT.C26.D.PENGUKURAN.F.LUAS_VOLUME_DAN_SKALA_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-31]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.PENGUKURAN.LUAS_VOLUME_DAN_SKALA
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Sebuah kerucut memiliki diameter alas 14 cm dan tinggi 15 cm. Volume kerucut adalah … (π = 22/7)
+  options:
+    - id: a
+      label: 2.310 cm³
+    - id: b
+      label: 770 cm³
+    - id: c
+      label: 1.540 cm³
+    - id: d
+      label: 385 cm³
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 770 cm³
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.PENGUKURAN.LUAS_VOLUME_DAN_SKALA
+  feedback:
+    correct: r = 7 cm. V = ⅓ × 22/7 × 7² × 15 = ⅓ × 154 × 15 = 770 cm³.
+    incorrect: Jawabannya 770 cm³. r = 7 cm. V = ⅓ × 22/7 × 7² × 15 = ⅓ × 154 × 15 = 770 cm³.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.ALJABAR.Q.PERSAMAAN_DAN_PERTIDAKSAMAAN_4
+familyCode: MAT.C26.D.ALJABAR.F.PERSAMAAN_DAN_PERTIDAKSAMAAN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-14]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.ALJABAR.PERSAMAAN_DAN_PERTIDAKSAMAAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Anggaran kegiatan kelas Rp400.000. Sewa tempat Rp130.000 dan harga setiap kaus panitia Rp35.000. Banyak kaus MAKSIMAL yang dapat dibeli adalah …
+  options:
+    - id: a
+      label: 7 kaus
+    - id: b
+      label: 8 kaus
+    - id: c
+      label: 11 kaus
+    - id: d
+      label: 12 kaus
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 7 kaus
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.ALJABAR.PERSAMAAN_DAN_PERTIDAKSAMAAN
+  feedback:
+    correct: "130.000 + 35.000k ≤ 400.000 ⇒ k ≤ 270.000 : 35.000 ≈ 7,7. Karena k bilangan cacah, k maksimal 7."
+    incorrect: "Jawabannya 7 kaus. 130.000 + 35.000k ≤ 400.000 ⇒ k ≤ 270.000 : 35.000 ≈ 7,7. Karena k bilangan cacah, k maksimal 7."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

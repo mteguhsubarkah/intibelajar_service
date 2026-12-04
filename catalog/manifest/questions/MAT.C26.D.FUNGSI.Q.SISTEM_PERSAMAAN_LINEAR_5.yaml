@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.Q.SISTEM_PERSAMAAN_LINEAR_5
+familyCode: MAT.C26.D.FUNGSI.F.SISTEM_PERSAMAAN_LINEAR_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Kumpulan Soal UN Matematika SMP 2010–2018 (Forum MGMP Matematika SMP, 2019) [UNMAT-166]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.FUNGSI.SISTEM_PERSAMAAN_LINEAR
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Keliling sebuah persegi panjang 50 cm dan panjangnya 5 cm lebih dari lebarnya. Luas persegi panjang itu adalah …
+  options:
+    - id: a
+      label: 125 cm²
+    - id: b
+      label: 250 cm²
+    - id: c
+      label: 150 cm²
+    - id: d
+      label: 100 cm²
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 150 cm²
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.FUNGSI.SISTEM_PERSAMAAN_LINEAR
+  feedback:
+    correct: p + l = 25 dan p − l = 5, jadi p = 15 cm dan l = 10 cm. Luas = 15 × 10 = 150 cm².
+    incorrect: Jawabannya 150 cm². p + l = 25 dan p − l = 5, jadi p = 15 cm dan l = 10 cm. Luas = 15 × 10 = 150 cm².
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

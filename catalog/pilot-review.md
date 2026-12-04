@@ -1078,7 +1078,7 @@ Materi: 3 · Soal: 7
 
 ## Bilangan dan operasi (MAT.C26.D.BILANGAN)
 
-Materi: 7 · Soal: 23
+Materi: 7 · Soal: 27
 
 - [ ] **MAT.C26.D.BILANGAN.Q.GARIS_1** — Bilangan bulat yang terletak di antara −3 dan 2 adalah …
   A. −3, −2, −1, 0, 1, 2 · B. −2, −1, 1 · C. −1, 0, 1 · D. −2, −1, 0, 1
@@ -1131,6 +1131,12 @@ Materi: 7 · Soal: 23
 - [ ] **MAT.C26.D.BILANGAN.Q.PANGKAT_AKAR_DAN_NOTASI_ILMIAH_3** — Nilai dari (5²)³ : 5⁴ adalah …
   A. 625 · B. 5 · C. 25 · D. 125
   Kunci: **C** · (5²)³ = 5⁶, lalu 5⁶ : 5⁴ = 5² = 25.
+- [ ] **MAT.C26.D.BILANGAN.Q.PANGKAT_AKAR_DAN_NOTASI_ILMIAH_4** — Hasil dari 27^(2/3) adalah …
+  A. 18 · B. 9 · C. 6 · D. 3
+  Kunci: **B** · 27^(2/3) = (∛27)² = 3² = 9.
+- [ ] **MAT.C26.D.BILANGAN.Q.PANGKAT_AKAR_DAN_NOTASI_ILMIAH_5** — Hasil dari √12 × √6 adalah …
+  A. 3√2 · B. 6√3 · C. 2√6 · D. 6√2
+  Kunci: **D** · √12 × √6 = √72 = √(36 × 2) = 6√2.
 - [ ] **MAT.C26.D.BILANGAN.Q.PECAHAN_1** — Hasil 2/3 + 3/4 adalah …
   A. 5/12 · B. 6/7 · C. 5/7 · D. 17/12
   Kunci: **D** · KPK 3 dan 4 adalah 12: 8/12 + 9/12 = 17/12. Pembilang dan penyebut tidak boleh dijumlahkan langsung.
@@ -1140,6 +1146,12 @@ Materi: 7 · Soal: 23
 - [ ] **MAT.C26.D.BILANGAN.Q.PECAHAN_3** — Sebuah resep membutuhkan 3/4 cangkir gula untuk 1 loyang kue. Untuk 2½ loyang dibutuhkan … cangkir gula.
   A. 1 1/2 · B. 1 7/8 · C. 2 1/4 · D. 3 1/4
   Kunci: **B** · 3/4 × 5/2 = 15/8 = 1 7/8 cangkir.
+- [ ] **MAT.C26.D.BILANGAN.Q.PECAHAN_4** — Panitia menerima sumbangan beras 11¾ kg dan 15¼ kg. Jika setiap keluarga menerima 2¼ kg, banyak keluarga yang mendapat beras adalah …
+  A. 10 keluarga · B. 12 keluarga · C. 13 keluarga · D. 15 keluarga
+  Kunci: **B** · Jumlah beras 11¾ + 15¼ = 27 kg. Banyak keluarga = 27 : 2¼ = 27 × 4/9 = 12.
+- [ ] **MAT.C26.D.BILANGAN.Q.PECAHAN_5** — Hasil dari 2½ : 1¼ + ⅓ adalah …
+  A. 1⅔ · B. 3⅓ · C. 2 · D. 2⅓
+  Kunci: **D** · Kerjakan pembagian dulu: 2½ : 1¼ = 5/2 × 4/5 = 2. Lalu 2 + ⅓ = 2⅓.
 - [ ] **MAT.C26.D.BILANGAN.Q.ILMIAH_1** — Notasi ilmiah dari 0,00072 adalah …
   A. 72 × 10⁻⁵ · B. 7,2 × 10⁴ · C. 0,72 × 10⁻³ · D. 7,2 × 10⁻⁴
   Kunci: **D** · Koma digeser 4 tempat ke kanan menjadi 7,2, jadi pangkatnya −4. Bentuk 72 × 10⁻⁵ dan 0,72 × 10⁻³ tidak memenuhi 1 ≤ a < 10.
@@ -1152,7 +1164,7 @@ Materi: 7 · Soal: 23
 
 ## Rasio, skala, dan laju (MAT.C26.D.RASIO)
 
-Materi: 7 · Soal: 22
+Materi: 7 · Soal: 28
 
 - [ ] **MAT.C26.D.RASIO.Q.PERBANDINGAN_SENILAI_1** — Harga 4 pensil Rp10.000. Harga 10 pensil yang sama adalah …
   A. Rp20.000 · B. Rp25.000 · C. Rp40.000 · D. Rp4.000
@@ -1163,6 +1175,12 @@ Materi: 7 · Soal: 22
 - [ ] **MAT.C26.D.RASIO.Q.PERBANDINGAN_SENILAI_3** — Pasangan besaran berikut yang merupakan perbandingan senilai adalah …
   A. banyak siswa dan jatah kue per siswa dari kue yang sama · B. banyak pekerja dan lama pekerjaan selesai · C. kecepatan dan waktu tempuh untuk jarak yang sama · D. banyak barang dan total harga
   Kunci: **D** · Makin banyak barang, makin besar total harganya dengan perbandingan tetap. Pasangan lain berbalik nilai.
+- [ ] **MAT.C26.D.RASIO.Q.PERBANDINGAN_SENILAI_4** — Perbandingan kelereng Doni dan Edo 4 : 7. Selisih kelereng mereka 24 butir. Jumlah kelereng mereka adalah …
+  A. 88 butir · B. 56 butir · C. 32 butir · D. 96 butir
+  Kunci: **A** · Selisih 7 − 4 = 3 bagian = 24 butir, jadi 1 bagian = 8 butir. Jumlah = 11 bagian = 88 butir.
+- [ ] **MAT.C26.D.RASIO.Q.PERBANDINGAN_SENILAI_5** — Harga 8 buku tulis Rp36.000. Harga 14 buku tulis yang sama adalah …
+  A. Rp54.000 · B. Rp58.500 · C. Rp63.000 · D. Rp72.000
+  Kunci: **C** · Harga satu buku = 36.000 : 8 = Rp4.500. Harga 14 buku = 14 × 4.500 = Rp63.000.
 - [ ] **MAT.C26.D.RASIO.Q.WAKTU_1** — 2,5 jam sama dengan …
   A. 250 menit · B. 125 menit · C. 90 menit · D. 150 menit
   Kunci: **D** · 2,5 × 60 = 150 menit.
@@ -1211,6 +1229,12 @@ Materi: 7 · Soal: 22
 - [ ] **MAT.C26.D.RASIO.Q.SOSIAL_4** — Sebuah tas dibeli seharga Rp50.000 lalu dijual dengan rugi 10%. Harga jualnya adalah …
   A. Rp55.000 · B. Rp40.000 · C. Rp49.000 · D. Rp45.000
   Kunci: **D** · Rugi 10% × 50.000 = Rp5.000, jadi harga jual 50.000 − 5.000 = Rp45.000.
+- [ ] **MAT.C26.D.RASIO.Q.SOSIAL_5** — Andi menabung Rp2.000.000 di bank dengan bunga tunggal 12% per tahun. Tabungannya menjadi Rp2.160.000 setelah …
+  A. 6 bulan · B. 9 bulan · C. 12 bulan · D. 8 bulan
+  Kunci: **D** · Bunga sebulan = 12% × 2.000.000 : 12 = Rp20.000. Bunga yang diterima Rp160.000, jadi lamanya 160.000 : 20.000 = 8 bulan.
+- [ ] **MAT.C26.D.RASIO.Q.SOSIAL_6** — Seorang pedagang membeli 5 karung beras dengan bruto seluruhnya 4 kuintal dan tara 2%. Neto setiap karung adalah …
+  A. 80 kg · B. 78,4 kg · C. 392 kg · D. 81,6 kg
+  Kunci: **B** · Bruto 4 kuintal = 400 kg. Tara 2% = 8 kg, jadi neto seluruhnya 392 kg. Neto per karung = 392 : 5 = 78,4 kg.
 - [ ] **MAT.C26.D.RASIO.Q.BERBALIK_1** — Suatu pekerjaan selesai oleh 8 orang dalam 15 hari. Jika dikerjakan 12 orang, pekerjaan selesai dalam … hari.
   A. 22,5 · B. 10 · C. 12 · D. 18
   Kunci: **B** · 8 × 15 = 120 hari-kerja; 120 : 12 = 10 hari.
@@ -1220,10 +1244,16 @@ Materi: 7 · Soal: 22
 - [ ] **MAT.C26.D.RASIO.Q.BERBALIK_3** — Mobil dengan kecepatan 60 km/jam membutuhkan 3 jam untuk suatu perjalanan. Jika kecepatannya 90 km/jam, waktunya …
   A. 4,5 jam · B. 1,5 jam · C. 2,5 jam · D. 2 jam
   Kunci: **D** · Jarak tetap 60 × 3 = 180 km; 180 : 90 = 2 jam.
+- [ ] **MAT.C26.D.RASIO.Q.BERBALIK_4** — Delapan tukang dapat menyelesaikan sebuah rumah dalam 30 hari. Agar rumah yang sama selesai dalam 20 hari, banyak tukang yang diperlukan adalah …
+  A. 10 tukang · B. 16 tukang · C. 12 tukang · D. 4 tukang
+  Kunci: **C** · Banyak tukang dan lama kerja berbalik nilai: 8 × 30 = n × 20, jadi n = 240 : 20 = 12 tukang.
+- [ ] **MAT.C26.D.RASIO.Q.BERBALIK_5** — Persediaan pakan cukup untuk 40 ekor ayam selama 15 hari. Jika ayam bertambah 10 ekor, pakan itu cukup untuk …
+  A. 12 hari · B. 10 hari · C. 18 hari · D. 13 hari
+  Kunci: **A** · Pakan = 40 × 15 = 600 jatah ayam-hari. Dengan 50 ekor, pakan cukup untuk 600 : 50 = 12 hari.
 
 ## Pola, bentuk aljabar & persamaan (MAT.C26.D.ALJABAR)
 
-Materi: 3 · Soal: 9
+Materi: 3 · Soal: 15
 
 - [ ] **MAT.C26.D.ALJABAR.Q.POLA_DAN_BENTUK_EKUIVALEN_1** — Rumus suku ke-n dari pola 5, 8, 11, 14, … adalah …
   A. 3n + 2 · B. 5n · C. n + 3 · D. 3n + 5
@@ -1234,6 +1264,12 @@ Materi: 3 · Soal: 9
 - [ ] **MAT.C26.D.ALJABAR.Q.POLA_DAN_BENTUK_EKUIVALEN_3** — Bentuk sederhana dari 5a + 3b − 2a + b adalah …
   A. 3a + 2b · B. 7ab · C. 3a + 4b · D. 7a + 4b
   Kunci: **C** · Gabungkan suku sejenis: 5a − 2a = 3a dan 3b + b = 4b.
+- [ ] **MAT.C26.D.ALJABAR.Q.POLA_DAN_BENTUK_EKUIVALEN_4** — Banyak batu bata pada lapisan ke-n sebuah dinding hiasan mengikuti rumus Uₙ = n(n + 2). Banyak batu bata pada lapisan ke-6 adalah …
+  A. 36 · B. 48 · C. 42 · D. 56
+  Kunci: **B** · Substitusi n = 6: U₆ = 6 × (6 + 2) = 6 × 8 = 48.
+- [ ] **MAT.C26.D.ALJABAR.Q.POLA_DAN_BENTUK_EKUIVALEN_5** — Dua suku berikutnya dari barisan 2, 3, 5, 8, 12, … adalah …
+  A. 16 dan 21 · B. 17 dan 22 · C. 18 dan 25 · D. 17 dan 23
+  Kunci: **D** · Selisih antarsuku bertambah satu: +1, +2, +3, +4, lalu +5 dan +6. Jadi 12 + 5 = 17 dan 17 + 6 = 23.
 - [ ] **MAT.C26.D.ALJABAR.Q.PERSAMAAN_DAN_PERTIDAKSAMAAN_1** — Penyelesaian dari 3x − 5 < 10 adalah …
   A. x < 3 · B. x < 5 · C. x > 5 · D. x < 15
   Kunci: **B** · 3x < 15, lalu bagi 3: x < 5.
@@ -1243,6 +1279,12 @@ Materi: 3 · Soal: 9
 - [ ] **MAT.C26.D.ALJABAR.Q.PERSAMAAN_DAN_PERTIDAKSAMAAN_3** — Tiket masuk taman bermain Rp15.000 dan setiap naik wahana Rp10.000. Uang Rina Rp65.000. Paling banyak Rina dapat naik wahana … kali.
   A. 6 · B. 6,5 · C. 4 · D. 5
   Kunci: **D** · 15.000 + 10.000n ≤ 65.000, sehingga 10.000n ≤ 50.000 dan n ≤ 5.
+- [ ] **MAT.C26.D.ALJABAR.Q.PERSAMAAN_DAN_PERTIDAKSAMAAN_4** — Anggaran kegiatan kelas Rp400.000. Sewa tempat Rp130.000 dan harga setiap kaus panitia Rp35.000. Banyak kaus MAKSIMAL yang dapat dibeli adalah …
+  A. 7 kaus · B. 8 kaus · C. 11 kaus · D. 12 kaus
+  Kunci: **A** · 130.000 + 35.000k ≤ 400.000 ⇒ k ≤ 270.000 : 35.000 ≈ 7,7. Karena k bilangan cacah, k maksimal 7.
+- [ ] **MAT.C26.D.ALJABAR.Q.PERSAMAAN_DAN_PERTIDAKSAMAAN_5** — Himpunan penyelesaian dari 3x − 4 ≤ 5x + 6, dengan x bilangan bulat, adalah …
+  A. {…, −7, −6, −5} · B. {−4, −3, −2, …} · C. {−5, −4, −3, …} · D. {…, −6, −5, −4}
+  Kunci: **C** · 3x − 5x ≤ 6 + 4 ⇒ −2x ≤ 10 ⇒ x ≥ −5 (tanda dibalik karena dibagi bilangan negatif). Jadi {−5, −4, −3, …}.
 - [ ] **MAT.C26.D.ALJABAR.Q.LINEAR_1** — Nilai x yang memenuhi 5x − 8 = 2x + 7 adalah …
   A. −5 · B. 5 · C. 3 · D. 15
   Kunci: **B** · 5x − 2x = 7 + 8, jadi 3x = 15 dan x = 5.
@@ -1252,10 +1294,16 @@ Materi: 3 · Soal: 9
 - [ ] **MAT.C26.D.ALJABAR.Q.LINEAR_3** — Keliling sebuah persegi panjang 46 cm. Panjangnya 5 cm lebih dari lebarnya. Lebar persegi panjang itu adalah …
   A. 14 cm · B. 18 cm · C. 10,5 cm · D. 9 cm
   Kunci: **D** · 2(l + 5 + l) = 46 → 4l + 10 = 46 → l = 9 cm.
+- [ ] **MAT.C26.D.ALJABAR.Q.LINEAR_4** — Jumlah tiga bilangan genap berurutan adalah 54. Jumlah bilangan terkecil dan terbesar adalah …
+  A. 36 · B. 34 · C. 38 · D. 40
+  Kunci: **A** · Misalkan bilangannya n, n + 2, n + 4. Maka 3n + 6 = 54, n = 16. Bilangannya 16, 18, 20; jumlah terkecil dan terbesar 16 + 20 = 36.
+- [ ] **MAT.C26.D.ALJABAR.Q.LINEAR_5** — Umur kakak k tahun dan kakak 4 tahun lebih tua daripada adik. Jika jumlah umur kakak dan adik 30 tahun, model matematika yang tepat adalah …
+  A. 2k + 4 = 30 · B. k + 4 = 30 · C. 2k − 4 = 30 · D. k − 4 = 30
+  Kunci: **C** · Umur adik = k − 4. Jumlah umur: k + (k − 4) = 30, yaitu 2k − 4 = 30.
 
 ## Relasi, fungsi linear, dan SPLDV (MAT.C26.D.FUNGSI)
 
-Materi: 7 · Soal: 22
+Materi: 7 · Soal: 34
 
 - [ ] **MAT.C26.D.FUNGSI.Q.HIMPUNAN_1** — A adalah himpunan bilangan prima yang kurang dari 10. Nilai n(A) adalah …
   A. 5 · B. 3 · C. 9 · D. 4
@@ -1266,6 +1314,12 @@ Materi: 7 · Soal: 22
 - [ ] **MAT.C26.D.FUNGSI.Q.HIMPUNAN_3** — Dari 40 siswa, 25 siswa suka matematika, 20 siswa suka IPA, dan 10 siswa suka keduanya. Banyak siswa yang tidak suka keduanya adalah …
   A. 0 · B. 5 · C. 15 · D. 10
   Kunci: **B** · Yang suka minimal satu: 25 + 20 − 10 = 35. Yang tidak suka keduanya: 40 − 35 = 5.
+- [ ] **MAT.C26.D.FUNGSI.Q.HIMPUNAN_4** — Dari 60 siswa, 35 siswa mengikuti pramuka, 28 siswa mengikuti PMR, dan 9 siswa tidak mengikuti keduanya. Banyak siswa yang mengikuti keduanya adalah …
+  A. 12 siswa · B. 3 siswa · C. 9 siswa · D. 21 siswa
+  Kunci: **A** · Siswa yang ikut minimal satu kegiatan = 60 − 9 = 51. Yang ikut keduanya = 35 + 28 − 51 = 12 siswa.
+- [ ] **MAT.C26.D.FUNGSI.Q.HIMPUNAN_5** — Diketahui P = {bilangan prima kurang dari 15} dan Q = {bilangan ganjil kurang dari 10}. P ∩ Q adalah …
+  A. {1, 3, 5, 7} · B. {2, 3, 5, 7} · C. {3, 5, 7} · D. {3, 5, 7, 9}
+  Kunci: **C** · P = {2, 3, 5, 7, 11, 13} dan Q = {1, 3, 5, 7, 9}. Anggota yang ada di keduanya: {3, 5, 7}. Ingat, 1 bukan bilangan prima.
 - [ ] **MAT.C26.D.FUNGSI.Q.FUNGSI_DAN_GRAFIK_1** — Jika f(x) = 3x − 4, nilai f(5) adalah …
   A. −11 · B. 11 · C. 19 · D. 1
   Kunci: **B** · f(5) = 3 × 5 − 4 = 11.
@@ -1275,6 +1329,12 @@ Materi: 7 · Soal: 22
 - [ ] **MAT.C26.D.FUNGSI.Q.FUNGSI_DAN_GRAFIK_3** — Relasi berikut yang merupakan fungsi adalah …
   A. {(2, a), (2, b), (3, c)} · B. {(3, a), (3, b), (4, a)} · C. {(1, a), (1, b), (2, c)} · D. {(1, a), (2, a), (3, b)}
   Kunci: **D** · Setiap anggota domain (1, 2, 3) punya tepat satu pasangan. Pada pilihan lain ada anggota domain yang punya dua pasangan.
+- [ ] **MAT.C26.D.FUNGSI.Q.FUNGSI_DAN_GRAFIK_4** — Fungsi f(x) = ax + b dengan f(0) = −3 dan f(2) = 5. Nilai f(−1) adalah …
+  A. 1 · B. −1 · C. −7 · D. −4
+  Kunci: **C** · f(0) = b = −3. f(2) = 2a − 3 = 5, jadi a = 4. Maka f(−1) = 4 × (−1) − 3 = −7.
+- [ ] **MAT.C26.D.FUNGSI.Q.FUNGSI_DAN_GRAFIK_5** — Tarif parkir sebuah gedung: 1 jam Rp5.000, 2 jam Rp8.000, 3 jam Rp11.000, dan seterusnya bertambah tetap. Rumus tarif t (rupiah) untuk x jam adalah …
+  A. t = 3.000x + 2.000 · B. t = 5.000x · C. t = 3.000x + 5.000 · D. t = 2.000x + 3.000
+  Kunci: **A** · Tarif naik Rp3.000 tiap jam, jadi t = 3.000x + c. Untuk x = 1: 3.000 + c = 5.000, c = 2.000.
 - [ ] **MAT.C26.D.FUNGSI.Q.KARTESIUS_1** — Titik P(−3, 5) terletak di kuadran …
   A. II · B. I · C. III · D. IV
   Kunci: **A** · x negatif (kiri) dan y positif (atas): kuadran II.
@@ -1293,6 +1353,12 @@ Materi: 7 · Soal: 22
 - [ ] **MAT.C26.D.FUNGSI.Q.GRADIEN_3** — Garis yang tegak lurus garis bergradien 2/3 memiliki gradien …
   A. 3/2 · B. 2/3 · C. −2/3 · D. −3/2
   Kunci: **D** · m₁ × m₂ = −1, jadi m₂ = −1 : (2/3) = −3/2.
+- [ ] **MAT.C26.D.FUNGSI.Q.GRADIEN_4** — Gradien garis 6x − 3y = 12 adalah …
+  A. −2 · B. ½ · C. −½ · D. 2
+  Kunci: **D** · Ubah ke bentuk y = mx + c: 3y = 6x − 12, y = 2x − 4. Gradiennya 2.
+- [ ] **MAT.C26.D.FUNGSI.Q.GRADIEN_5** — Gradien garis yang tegak lurus garis 2x + 5y − 10 = 0 adalah …
+  A. −5/2 · B. 5/2 · C. 2/5 · D. −2/5
+  Kunci: **B** · Gradien garis 2x + 5y − 10 = 0 adalah −2/5. Garis tegak lurus memenuhi m₁ × m₂ = −1, jadi m₂ = 5/2.
 - [ ] **MAT.C26.D.FUNGSI.Q.PGL_1** — Persamaan garis yang bergradien 2 dan melalui titik (1, 5) adalah …
   A. y = 2x − 3 · B. y = x + 4 · C. y = 2x + 3 · D. y = 2x + 5
   Kunci: **C** · y − 5 = 2(x − 1), jadi y = 2x − 2 + 5 = 2x + 3.
@@ -1305,6 +1371,12 @@ Materi: 7 · Soal: 22
 - [ ] **MAT.C26.D.FUNGSI.Q.PGL_4** — Tarif taksi Rp7.000 untuk buka pintu ditambah Rp5.000 per km. Ongkos perjalanan 8 km adalah …
   A. Rp40.000 · B. Rp56.000 · C. Rp35.000 · D. Rp47.000
   Kunci: **D** · y = 5.000 × 8 + 7.000 = 40.000 + 7.000 = Rp47.000.
+- [ ] **MAT.C26.D.FUNGSI.Q.PGL_5** — Persamaan garis yang melalui titik (1, 4) dan sejajar garis 3x − y + 2 = 0 adalah …
+  A. 3x − y − 1 = 0 · B. 3x − y + 1 = 0 · C. x + 3y − 13 = 0 · D. 3x + y − 7 = 0
+  Kunci: **B** · Garis sejajar punya gradien sama, m = 3. y − 4 = 3(x − 1) ⇒ y = 3x + 1 ⇒ 3x − y + 1 = 0.
+- [ ] **MAT.C26.D.FUNGSI.Q.PGL_6** — Persamaan garis yang melalui titik (2, −1) dan tegak lurus garis y = 2x + 5 adalah …
+  A. 2x + y − 3 = 0 · B. x − 2y − 4 = 0 · C. x + 2y + 4 = 0 · D. x + 2y = 0
+  Kunci: **D** · Gradien tegak lurus m = −½. y + 1 = −½(x − 2) ⇒ 2y + 2 = −x + 2 ⇒ x + 2y = 0.
 - [ ] **MAT.C26.D.FUNGSI.Q.SISTEM_PERSAMAAN_LINEAR_1** — Pasangan (x, y) yang memenuhi x + y = 7 dan x − y = 1 adalah …
   A. (4, 3) · B. (3, 4) · C. (5, 2) · D. (6, 1)
   Kunci: **A** · 4 + 3 = 7 dan 4 − 3 = 1. Pasangan (3, 4) hanya memenuhi persamaan pertama.
@@ -1314,6 +1386,12 @@ Materi: 7 · Soal: 22
 - [ ] **MAT.C26.D.FUNGSI.Q.SISTEM_PERSAMAAN_LINEAR_3** — Sistem persamaan 2x + y = 5 dan 4x + 2y = 7 memiliki …
   A. tepat satu penyelesaian · B. tak hingga banyak penyelesaian · C. tidak ada penyelesaian · D. dua penyelesaian
   Kunci: **C** · Persamaan kedua dibagi 2 menjadi 2x + y = 3,5, sedangkan persamaan pertama 2x + y = 5. Kedua garis sejajar, jadi tidak berpotongan.
+- [ ] **MAT.C26.D.FUNGSI.Q.SISTEM_PERSAMAAN_LINEAR_4** — Di koperasi, 3 pulpen dan 2 buku seharga Rp19.000, sedangkan 1 pulpen dan 4 buku seharga Rp23.000. Harga satu buku adalah …
+  A. Rp5.000 · B. Rp3.000 · C. Rp4.000 · D. Rp6.000
+  Kunci: **A** · Dari persamaan kedua p = 23.000 − 4b. Substitusi: 3(23.000 − 4b) + 2b = 19.000 ⇒ 10b = 50.000 ⇒ b = Rp5.000 (pulpen Rp3.000).
+- [ ] **MAT.C26.D.FUNGSI.Q.SISTEM_PERSAMAAN_LINEAR_5** — Keliling sebuah persegi panjang 50 cm dan panjangnya 5 cm lebih dari lebarnya. Luas persegi panjang itu adalah …
+  A. 125 cm² · B. 250 cm² · C. 150 cm² · D. 100 cm²
+  Kunci: **C** · p + l = 25 dan p − l = 5, jadi p = 15 cm dan l = 10 cm. Luas = 15 × 10 = 150 cm².
 - [ ] **MAT.C26.D.FUNGSI.Q.ELIMINASI_1** — Penyelesaian dari 2x + y = 11 dan x − y = 1 adalah …
   A. x = 5, y = 1 · B. x = 4, y = 4 · C. x = 4, y = 3 · D. x = 3, y = 5
   Kunci: **C** · Jumlahkan kedua persamaan: 3x = 12, jadi x = 4 dan y = 11 − 8 = 3.
@@ -1323,10 +1401,16 @@ Materi: 7 · Soal: 22
 - [ ] **MAT.C26.D.FUNGSI.Q.ELIMINASI_3** — Jumlah dua bilangan 30 dan selisihnya 8. Hasil kali kedua bilangan itu adalah …
   A. 209 · B. 220 · C. 176 · D. 240
   Kunci: **A** · x + y = 30 dan x − y = 8, jadi x = 19 dan y = 11. Hasil kalinya 19 × 11 = 209.
+- [ ] **MAT.C26.D.FUNGSI.Q.ELIMINASI_4** — Penyelesaian sistem persamaan 2x + 3y = 13 dan x − y = −1 adalah …
+  A. x = 3, y = 2 · B. x = −2, y = 3 · C. x = 2, y = 3 · D. x = 2, y = −3
+  Kunci: **C** · Dari x − y = −1, x = y − 1. Substitusi: 2(y − 1) + 3y = 13 ⇒ 5y = 15 ⇒ y = 3, x = 2.
+- [ ] **MAT.C26.D.FUNGSI.Q.ELIMINASI_5** — Jika y = 2x + 1 dan 3x + 2y = 16, nilai 4x − y adalah …
+  A. 3 · B. 13 · C. −3 · D. 7
+  Kunci: **A** · Substitusi y: 3x + 2(2x + 1) = 16 ⇒ 7x = 14 ⇒ x = 2, y = 5. Jadi 4x − y = 8 − 5 = 3.
 
 ## Sudut, kesebangunan & Pythagoras (MAT.C26.D.GEOMETRI)
 
-Materi: 4 · Soal: 13
+Materi: 4 · Soal: 19
 
 - [ ] **MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_1** — Sudut A dan sudut B saling berpelurus. Jika besar sudut A = 115°, besar sudut B adalah …
   A. 65° · B. 25° · C. 115° · D. 245°
@@ -1340,6 +1424,12 @@ Materi: 4 · Soal: 13
 - [ ] **MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_4** — Penyiku sudut 34° adalah …
   A. 66° · B. 56° · C. 146° · D. 34°
   Kunci: **B** · Berpenyiku berarti jumlahnya 90°: 90° − 34° = 56°. 146° adalah pelurusnya.
+- [ ] **MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_5** — Dua sudut saling berpenyiku. Jika salah satu sudut besarnya 34°, besar sudut yang lain adalah …
+  A. 146° · B. 34° · C. 56° · D. 66°
+  Kunci: **C** · Sudut berpenyiku berjumlah 90°, jadi sudut lainnya 90° − 34° = 56°.
+- [ ] **MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_6** — Dua garis sejajar dipotong sebuah garis lain. Dua sudut dalam berseberangan besarnya (3x + 10)° dan (5x − 30)°. Nilai x adalah …
+  A. 20 · B. 25 · C. 15 · D. 10
+  Kunci: **A** · Sudut dalam berseberangan sama besar: 3x + 10 = 5x − 30, jadi 2x = 40 dan x = 20.
 - [ ] **MAT.C26.D.GEOMETRI.Q.SUDUT_DAN_KESEBANGUNAN_1** — Pelurus sudut 65° adalah …
   A. 125° · B. 295° · C. 25° · D. 115°
   Kunci: **D** · Sudut berpelurus berjumlah 180°: 180° − 65° = 115°. Jawaban 25° adalah penyikunya.
@@ -1358,6 +1448,12 @@ Materi: 4 · Soal: 13
 - [ ] **MAT.C26.D.GEOMETRI.Q.TEOREMA_PYTHAGORAS_3** — Tangga sepanjang 13 m bersandar pada dinding. Kaki tangga berjarak 5 m dari dinding. Tinggi ujung tangga dari lantai adalah …
   A. 12 m · B. 18 m · C. √194 m · D. 8 m
   Kunci: **A** · Tangga adalah sisi miring: √(13² − 5²) = √(169 − 25) = √144 = 12 m.
+- [ ] **MAT.C26.D.GEOMETRI.Q.TEOREMA_PYTHAGORAS_4** — Sebuah perahu bergerak 9 km ke barat lalu 12 km ke selatan. Jarak perahu dari titik awal adalah …
+  A. 21 km · B. 3 km · C. 15 km · D. 225 km
+  Kunci: **C** · Arah barat dan selatan saling tegak lurus: jarak = √(9² + 12²) = √225 = 15 km.
+- [ ] **MAT.C26.D.GEOMETRI.Q.TEOREMA_PYTHAGORAS_5** — Sebuah belah ketupat memiliki keliling 52 cm dan panjang salah satu diagonalnya 24 cm. Luas belah ketupat itu adalah …
+  A. 120 cm² · B. 240 cm² · C. 156 cm² · D. 312 cm²
+  Kunci: **A** · Sisi = 52 : 4 = 13 cm. Setengah diagonal 12 cm, setengah diagonal lain = √(13² − 12²) = 5 cm, jadi diagonalnya 10 cm. Luas = 24 × 10 : 2 = 120 cm².
 - [ ] **MAT.C26.D.GEOMETRI.Q.KONGRUEN_1** — Pernyataan berikut yang benar adalah …
   A. setiap dua bangun yang kongruen pasti sebangun · B. dua persegi panjang selalu sebangun · C. dua segitiga dengan sudut-sudut sama pasti kongruen · D. setiap dua bangun yang sebangun pasti kongruen
   Kunci: **A** · Kongruen berarti bentuk dan ukuran sama, jadi pasti sebangun. Sebaliknya belum tentu.
@@ -1367,10 +1463,16 @@ Materi: 4 · Soal: 13
 - [ ] **MAT.C26.D.GEOMETRI.Q.KONGRUEN_3** — Pada segitiga ABC dan DEF diketahui AB = DE dan ∠B = ∠E. Agar kedua segitiga kongruen dengan syarat s-sd-s, harus diketahui juga …
   A. ∠A = ∠D · B. ∠C = ∠F · C. BC = EF · D. AC = DF
   Kunci: **C** · Syarat s-sd-s memerlukan sudut yang diapit dua sisi. ∠B diapit oleh AB dan BC, jadi perlu BC = EF.
+- [ ] **MAT.C26.D.GEOMETRI.Q.KONGRUEN_4** — Pada sore hari, tongkat setinggi 1,5 m memiliki bayangan 2 m. Pada saat yang sama, bayangan sebuah menara 24 m. Tinggi menara adalah …
+  A. 18 m · B. 32 m · C. 16 m · D. 20 m
+  Kunci: **A** · Tongkat dan menara membentuk segitiga sebangun: t/24 = 1,5/2, jadi t = 18 m.
+- [ ] **MAT.C26.D.GEOMETRI.Q.KONGRUEN_5** — Segitiga ABC sebangun dengan segitiga PQR, dengan AB bersesuaian dengan PQ dan BC bersesuaian dengan QR. Jika AB = 6 cm, BC = 9 cm, dan PQ = 10 cm, panjang QR adalah …
+  A. 13 cm · B. 12 cm · C. 15 cm · D. 5,4 cm
+  Kunci: **C** · Sisi bersesuaian sebanding: QR/BC = PQ/AB = 10/6, jadi QR = 9 × 10/6 = 15 cm.
 
 ## Lingkaran, bangun ruang & transformasi (MAT.C26.D.PENGUKURAN)
 
-Materi: 5 · Soal: 15
+Materi: 5 · Soal: 25
 
 - [ ] **MAT.C26.D.PENGUKURAN.Q.LINGKARAN_1** — Keliling lingkaran yang berjari-jari 7 cm (π = 22/7) adalah …
   A. 154 cm · B. 88 cm · C. 44 cm · D. 22 cm
@@ -1381,6 +1483,12 @@ Materi: 5 · Soal: 15
 - [ ] **MAT.C26.D.PENGUKURAN.Q.LINGKARAN_3** — Sebuah roda berjari-jari 35 cm berputar 100 kali. Jarak yang ditempuh roda adalah …
   A. 220 m · B. 110 m · C. 22 m · D. 2.200 m
   Kunci: **A** · Satu putaran = keliling = 2 × 22/7 × 35 = 220 cm. 100 putaran = 22.000 cm = 220 m.
+- [ ] **MAT.C26.D.PENGUKURAN.Q.LINGKARAN_4** — Keliling sebuah lingkaran 44 cm. Luas lingkaran tersebut adalah … (π = 22/7)
+  A. 616 cm² · B. 88 cm² · C. 308 cm² · D. 154 cm²
+  Kunci: **D** · K = 2πr ⇒ 44 = 2 × 22/7 × r ⇒ r = 7 cm. L = 22/7 × 7² = 154 cm².
+- [ ] **MAT.C26.D.PENGUKURAN.Q.LINGKARAN_5** — Sebuah taman berbentuk persegi bersisi 20 m. Di tengahnya ada kolam berbentuk lingkaran berdiameter 14 m. Luas taman di luar kolam adalah … (π = 22/7)
+  A. 154 m² · B. 246 m² · C. 554 m² · D. 316 m²
+  Kunci: **B** · Luas persegi = 400 m². Luas kolam = 22/7 × 7² = 154 m². Luas di luar kolam = 400 − 154 = 246 m².
 - [ ] **MAT.C26.D.PENGUKURAN.Q.LUAS_VOLUME_DAN_SKALA_1** — Volume balok berukuran 10 cm × 6 cm × 5 cm adalah …
   A. 210 cm³ · B. 30 cm³ · C. 600 cm³ · D. 300 cm³
   Kunci: **D** · 10 × 6 × 5 = 300 cm³.
@@ -1390,6 +1498,12 @@ Materi: 5 · Soal: 15
 - [ ] **MAT.C26.D.PENGUKURAN.Q.LUAS_VOLUME_DAN_SKALA_3** — Semua rusuk sebuah balok diperbesar menjadi 3 kali semula. Volumenya menjadi … kali semula.
   A. 9 · B. 27 · C. 3 · D. 6
   Kunci: **B** · Volume berubah sebesar k³ = 3³ = 27 kali.
+- [ ] **MAT.C26.D.PENGUKURAN.Q.LUAS_VOLUME_DAN_SKALA_4** — Sebuah kerucut memiliki diameter alas 14 cm dan tinggi 15 cm. Volume kerucut adalah … (π = 22/7)
+  A. 2.310 cm³ · B. 770 cm³ · C. 1.540 cm³ · D. 385 cm³
+  Kunci: **B** · r = 7 cm. V = ⅓ × 22/7 × 7² × 15 = ⅓ × 154 × 15 = 770 cm³.
+- [ ] **MAT.C26.D.PENGUKURAN.Q.LUAS_VOLUME_DAN_SKALA_5** — Bola terbesar dimasukkan ke dalam kubus berusuk 12 cm. Volume bola tersebut adalah … (π = 3,14)
+  A. 7.234,56 cm³ · B. 452,16 cm³ · C. 1.728 cm³ · D. 904,32 cm³
+  Kunci: **D** · Diameter bola terbesar sama dengan rusuk kubus, jadi r = 6 cm. V = 4/3 × 3,14 × 6³ = 904,32 cm³.
 - [ ] **MAT.C26.D.PENGUKURAN.Q.TRANSFORMASI_KOORDINAT_1** — Titik A(3, −2) ditranslasikan oleh (−4, 5). Bayangan titik A adalah …
   A. (−1, −7) · B. (7, 3) · C. (−1, 3) · D. (7, −7)
   Kunci: **C** · 3 + (−4) = −1 dan −2 + 5 = 3.
@@ -1399,6 +1513,12 @@ Materi: 5 · Soal: 15
 - [ ] **MAT.C26.D.PENGUKURAN.Q.TRANSFORMASI_KOORDINAT_3** — Bayangan titik Q(4, 1) oleh rotasi 90° berlawanan arah jarum jam dengan pusat O(0, 0) adalah …
   A. (−1, 4) · B. (1, −4) · C. (−4, −1) · D. (4, −1)
   Kunci: **A** · (x, y) → (−y, x), jadi (4, 1) → (−1, 4).
+- [ ] **MAT.C26.D.PENGUKURAN.Q.TRANSFORMASI_KOORDINAT_4** — Titik A(3, −2) ditranslasi 5 satuan ke kiri dan 4 satuan ke atas. Koordinat bayangannya adalah …
+  A. (8, 2) · B. (−2, −6) · C. (−2, 2) · D. (8, −6)
+  Kunci: **C** · Ke kiri mengurangi x, ke atas menambah y: (3 − 5, −2 + 4) = (−2, 2).
+- [ ] **MAT.C26.D.PENGUKURAN.Q.TRANSFORMASI_KOORDINAT_5** — Titik P(2, 5) dirotasi 90° berlawanan arah jarum jam dengan pusat O(0, 0). Koordinat bayangannya adalah …
+  A. (−5, 2) · B. (5, −2) · C. (−2, −5) · D. (2, −5)
+  Kunci: **A** · Rotasi 90° berlawanan arah jarum jam: (x, y) → (−y, x). Jadi (2, 5) → (−5, 2).
 - [ ] **MAT.C26.D.PENGUKURAN.Q.JARING_1** — Luas permukaan kubus dengan panjang rusuk 5 cm adalah …
   A. 150 cm² · B. 100 cm² · C. 25 cm² · D. 125 cm²
   Kunci: **A** · 6 × 5² = 6 × 25 = 150 cm². Jawaban 125 adalah volumenya (cm³).
@@ -1408,6 +1528,12 @@ Materi: 5 · Soal: 15
 - [ ] **MAT.C26.D.PENGUKURAN.Q.JARING_3** — Sebuah kotak berbentuk kubus tanpa tutup dengan rusuk 20 cm akan dicat bagian luarnya. Luas yang dicat adalah …
   A. 1.600 cm² · B. 2.400 cm² · C. 2.000 cm² · D. 8.000 cm²
   Kunci: **C** · Tanpa tutup, sisinya tinggal 5: 5 × 20² = 2.000 cm².
+- [ ] **MAT.C26.D.PENGUKURAN.Q.JARING_4** — Kotak kado berbentuk kubus dengan rusuk 6 cm diganti kubus dengan rusuk 9 cm. Pertambahan luas permukaannya adalah …
+  A. 180 cm² · B. 450 cm² · C. 486 cm² · D. 270 cm²
+  Kunci: **D** · Luas permukaan kubus = 6s². Sebelum: 6 × 36 = 216 cm². Sesudah: 6 × 81 = 486 cm². Pertambahannya 486 − 216 = 270 cm².
+- [ ] **MAT.C26.D.PENGUKURAN.Q.JARING_5** — Sebuah bola berjari-jari 6 cm tepat masuk ke dalam tabung (menyinggung alas, tutup, dan selimut). Luas permukaan tabung adalah … (π = 3,14)
+  A. 452,16 cm² · B. 678,24 cm² · C. 565,2 cm² · D. 904,32 cm²
+  Kunci: **B** · Jari-jari tabung 6 cm dan tingginya sama dengan diameter bola, 12 cm. L = 2πr(r + t) = 2 × 3,14 × 6 × 18 = 678,24 cm².
 - [ ] **MAT.C26.D.PENGUKURAN.Q.JURING_1** — Panjang busur dengan sudut pusat 60° pada lingkaran berjari-jari 21 cm (π = 22/7) adalah …
   A. 22 cm · B. 11 cm · C. 66 cm · D. 231 cm
   Kunci: **A** · 60°/360° = 1/6; keliling = 2 × 22/7 × 21 = 132 cm; 132 : 6 = 22 cm.
@@ -1417,10 +1543,16 @@ Materi: 5 · Soal: 15
 - [ ] **MAT.C26.D.PENGUKURAN.Q.JURING_3** — Sebuah pizza berdiameter 28 cm dipotong menjadi 8 potong sama besar. Luas satu potong pizza (π = 22/7) adalah …
   A. 308 cm² · B. 38,5 cm² · C. 77 cm² · D. 154 cm²
   Kunci: **C** · Jari-jarinya 14 cm, luas pizza 616 cm², jadi satu potong 616 : 8 = 77 cm².
+- [ ] **MAT.C26.D.PENGUKURAN.Q.JURING_4** — Pada lingkaran berpusat O, ∠AOB = 80° dan ∠BOC = 120°. Jika luas juring AOB 48 cm², luas juring BOC adalah …
+  A. 32 cm² · B. 72 cm² · C. 96 cm² · D. 60 cm²
+  Kunci: **B** · Luas juring sebanding dengan sudut pusat: luas BOC = 120/80 × 48 = 72 cm².
+- [ ] **MAT.C26.D.PENGUKURAN.Q.JURING_5** — Keliling sebuah lingkaran 88 cm. Panjang busur di depan sudut pusat 45° adalah …
+  A. 22 cm · B. 44 cm · C. 5,5 cm · D. 11 cm
+  Kunci: **D** · Panjang busur = 45°/360° × keliling = ⅛ × 88 = 11 cm.
 
 ## Data dan peluang sederhana (MAT.C26.D.DATA)
 
-Materi: 5 · Soal: 15
+Materi: 5 · Soal: 21
 
 - [ ] **MAT.C26.D.DATA.Q.PENYAJIAN_1** — Diagram yang paling tepat untuk menunjukkan perubahan suhu badan pasien dari jam ke jam adalah …
   A. diagram garis · B. diagram lingkaran · C. piktogram · D. tabel turus
@@ -1431,6 +1563,12 @@ Materi: 5 · Soal: 15
 - [ ] **MAT.C26.D.DATA.Q.PENYAJIAN_3** — Pada diagram lingkaran kegiatan 40 siswa, kegiatan pramuka sebesar 30%. Banyak siswa yang memilih pramuka adalah …
   A. 10 · B. 28 · C. 12 · D. 30
   Kunci: **C** · 30% × 40 = 12 siswa.
+- [ ] **MAT.C26.D.DATA.Q.PENYAJIAN_4** — Pada diagram lingkaran kegemaran 180 siswa, sektor olahraga bersudut 120°, sektor musik 90°, dan sisanya lain-lain. Banyak siswa yang gemar musik adalah …
+  A. 60 siswa · B. 90 siswa · C. 75 siswa · D. 45 siswa
+  Kunci: **D** · Banyak siswa sebanding dengan sudut sektor: 90°/360° × 180 = ¼ × 180 = 45 siswa.
+- [ ] **MAT.C26.D.DATA.Q.PENYAJIAN_5** — Penjualan roti di kantin: Senin 150 bungkus, Selasa 120 bungkus, Rabu 180 bungkus. Persentase kenaikan penjualan dari Selasa ke Rabu adalah …
+  A. 33,3% · B. 50% · C. 60% · D. 20%
+  Kunci: **B** · Kenaikan = 180 − 120 = 60 bungkus. Persentase dihitung dari nilai awal (Selasa): 60/120 × 100% = 50%.
 - [ ] **MAT.C26.D.DATA.Q.SAMPEL_DAN_UKURAN_PEMUSATAN_1** — Mean dari data 6, 8, 7, 9, 10 adalah …
   A. 9 · B. 40 · C. 7 · D. 8
   Kunci: **D** · Jumlahnya 40 dan banyak datanya 5, jadi mean = 40 : 5 = 8.
@@ -1440,6 +1578,12 @@ Materi: 5 · Soal: 15
 - [ ] **MAT.C26.D.DATA.Q.SAMPEL_DAN_UKURAN_PEMUSATAN_3** — Nilai rata-rata 9 siswa adalah 70. Seorang siswa yang ikut ujian susulan mendapat nilai 80. Nilai rata-rata 10 siswa itu menjadi …
   A. 70,5 · B. 71 · C. 75 · D. 72
   Kunci: **B** · Jumlah nilai 9 siswa = 630; ditambah 80 menjadi 710; 710 : 10 = 71.
+- [ ] **MAT.C26.D.DATA.Q.SAMPEL_DAN_UKURAN_PEMUSATAN_4** — Rata-rata nilai 20 siswa putri adalah 78 dan rata-rata nilai 30 siswa putra adalah 72. Rata-rata nilai seluruh siswa adalah …
+  A. 75 · B. 74 · C. 75,6 · D. 74,4
+  Kunci: **D** · Jumlah nilai = 20 × 78 + 30 × 72 = 1.560 + 2.160 = 3.720. Rata-rata = 3.720 : 50 = 74,4.
+- [ ] **MAT.C26.D.DATA.Q.SAMPEL_DAN_UKURAN_PEMUSATAN_5** — Rata-rata berat 9 anak adalah 40 kg. Setelah Dika ikut ditimbang, rata-ratanya menjadi 41 kg. Berat Dika adalah …
+  A. 41 kg · B. 50 kg · C. 45 kg · D. 49 kg
+  Kunci: **B** · Jumlah berat 9 anak = 360 kg. Jumlah berat 10 anak = 410 kg. Berat Dika = 410 − 360 = 50 kg.
 - [ ] **MAT.C26.D.DATA.Q.SEBARAN_1** — Jangkauan dari data 7, 4, 9, 6, 10, 5 adalah …
   A. 7 · B. 6 · C. 10 · D. 4
   Kunci: **B** · Data terbesar 10 dan terkecil 4, jadi jangkauannya 10 − 4 = 6.
@@ -1458,6 +1602,12 @@ Materi: 5 · Soal: 15
 - [ ] **MAT.C26.D.DATA.Q.PELUANG_DAN_FREKUENSI_RELATIF_3** — Sebuah kantong berisi 4 kelereng merah dan 6 kelereng biru. Satu kelereng diambil secara acak. Peluang terambil kelereng merah adalah …
   A. 2/5 · B. 3/5 · C. 4/6 · D. 1/4
   Kunci: **A** · Semua kelereng ada 10, yang merah 4, jadi peluangnya 4/10 = 2/5.
+- [ ] **MAT.C26.D.DATA.Q.PELUANG_DAN_FREKUENSI_RELATIF_4** — Sebuah dadu dilempar sekali. Peluang muncul mata dadu faktor dari 8 adalah …
+  A. 2/3 · B. 1/2 · C. 1/3 · D. 1/6
+  Kunci: **B** · Faktor 8 yang ada pada dadu: 1, 2, 4 (tiga kejadian dari enam). Peluangnya 3/6 = 1/2.
+- [ ] **MAT.C26.D.DATA.Q.PELUANG_DAN_FREKUENSI_RELATIF_5** — Dari 400 bibit yang ditanam, 60 bibit tidak tumbuh. Jika ditanam 1.000 bibit dengan kondisi yang sama, perkiraan banyak bibit yang tidak tumbuh adalah …
+  A. 60 bibit · B. 340 bibit · C. 850 bibit · D. 150 bibit
+  Kunci: **D** · Frekuensi relatif tidak tumbuh = 60/400 = 0,15. Perkiraan = 0,15 × 1.000 = 150 bibit.
 - [ ] **MAT.C26.D.DATA.Q.SAMPEL_1** — Kepala sekolah ingin mengetahui makanan kantin favorit seluruh siswa. Sampel yang paling representatif adalah …
   A. semua anggota OSIS · B. siswa yang berada di kantin pukul 07.00 · C. 10 siswa dari kelas 7A · D. 30 siswa yang dipilih acak dari setiap kelas
   Kunci: **D** · Memilih acak dari setiap kelas memberi kesempatan yang sama bagi semua siswa untuk terpilih.
@@ -1502,7 +1652,7 @@ Materi: 3 · Soal: 9
 
 ## Pengukuran dan kerja ilmiah (FIS.C26.D.UKUR)
 
-Materi: 2 · Soal: 6
+Materi: 2 · Soal: 8
 
 - [ ] **FIS.C26.D.UKUR.Q.BESARAN_DAN_SATUAN_1** — Kelompok besaran berikut yang semuanya besaran pokok adalah …
   A. massa, berat, gaya · B. suhu, kecepatan, waktu · C. panjang, massa, waktu · D. panjang, luas, volume
@@ -1513,6 +1663,12 @@ Materi: 2 · Soal: 6
 - [ ] **FIS.C26.D.UKUR.Q.BESARAN_DAN_SATUAN_3** — Kecepatan 54 km/jam sama dengan …
   A. 15 m/s · B. 5,4 m/s · C. 150 m/s · D. 30 m/s
   Kunci: **A** · 54 : 3,6 = 15 m/s.
+- [ ] **FIS.C26.D.UKUR.Q.BESARAN_DAN_SATUAN_4** — Kelompok berikut yang semuanya besaran pokok dengan satuan SI yang benar adalah …
+  A. massa (kg), waktu (s), suhu (K) · B. massa (kg), kecepatan (m/s), waktu (s) · C. panjang (cm), suhu (°C), kuat arus (A) · D. gaya (N), panjang (m), waktu (s)
+  Kunci: **A** · Kecepatan dan gaya adalah besaran turunan, sedangkan satuan SI panjang adalah meter dan suhu adalah kelvin.
+- [ ] **FIS.C26.D.UKUR.Q.BESARAN_DAN_SATUAN_5** — Gelas ukur berisi 60 mL air. Setelah 5 kelereng identik dimasukkan, permukaan air naik menjadi 85 mL. Volume satu kelereng adalah …
+  A. 25 cm³ · B. 17 cm³ · C. 5 cm³ · D. 12 cm³
+  Kunci: **C** · Kenaikan air = volume 5 kelereng = 85 − 60 = 25 mL = 25 cm³. Satu kelereng = 25 : 5 = 5 cm³.
 - [ ] **FIS.C26.D.UKUR.Q.VARIABEL_DAN_BUKTI_1** — Siswa menyelidiki pengaruh suhu air terhadap waktu larut gula. Variabel terikatnya adalah …
   A. jumlah gula · B. jenis gelas · C. suhu air · D. waktu larut gula
   Kunci: **D** · Yang diukur sebagai akibat adalah waktu larut gula. Suhu air variabel bebas; jumlah gula dan jenis gelas variabel kontrol.
@@ -1525,7 +1681,7 @@ Materi: 2 · Soal: 6
 
 ## Suhu dan kalor (FIS.C26.D.SUHU)
 
-Materi: 2 · Soal: 6
+Materi: 2 · Soal: 10
 
 - [ ] **FIS.C26.D.SUHU.Q.SUHU_1** — Suhu 27 °C dalam skala Kelvin adalah …
   A. 246 K · B. 300 K · C. 273 K · D. 327 K
@@ -1536,6 +1692,12 @@ Materi: 2 · Soal: 6
 - [ ] **FIS.C26.D.SUHU.Q.SUHU_3** — Angin laut pada siang hari terjadi karena …
   A. radiasi dari Bulan · B. konduksi kalor oleh air · C. konduksi kalor oleh tanah · D. konveksi udara dari laut ke darat
   Kunci: **D** · Daratan lebih cepat panas, udara di atasnya naik, lalu udara laut yang lebih sejuk mengalir ke darat (konveksi).
+- [ ] **FIS.C26.D.SUHU.Q.SUHU_4** — Suhu sebuah benda terukur 45 °C. Jika diukur dengan termometer Fahrenheit, hasilnya …
+  A. 81 °F · B. 77 °F · C. 113 °F · D. 25 °F
+  Kunci: **C** · T(°F) = 9/5 × T(°C) + 32 = 9/5 × 45 + 32 = 81 + 32 = 113 °F.
+- [ ] **FIS.C26.D.SUHU.Q.SUHU_5** — Peristiwa berikut yang merupakan perpindahan kalor secara konveksi adalah …
+  A. angin laut yang bertiup pada siang hari · B. gagang sendok logam terasa panas saat dicelup ke teh panas · C. badan terasa hangat di dekat api unggun · D. setrika panas melicinkan baju
+  Kunci: **A** · Konveksi adalah perpindahan kalor bersama aliran zat (udara/air). Angin laut terjadi karena udara di atas daratan yang lebih panas naik dan digantikan udara laut.
 - [ ] **FIS.C26.D.SUHU.Q.KALOR_1** — Kalor yang diperlukan untuk memanaskan 2 kg air dari 25 °C menjadi 75 °C (c = 4.200 J/kg°C) adalah …
   A. 8.400 J · B. 420.000 J · C. 210.000 J · D. 630.000 J
   Kunci: **B** · Q = 2 × 4.200 × (75 − 25) = 420.000 J.
@@ -1545,6 +1707,12 @@ Materi: 2 · Soal: 6
 - [ ] **FIS.C26.D.SUHU.Q.KALOR_3** — Es yang sedang melebur pada 0 °C terus dipanaskan. Selama proses melebur, suhunya …
   A. turun · B. naik lalu turun · C. naik dengan cepat · D. tetap 0 °C sampai semua es mencair
   Kunci: **D** · Kalor dipakai untuk mengubah wujud, bukan menaikkan suhu, sampai semua es mencair.
+- [ ] **FIS.C26.D.SUHU.Q.KALOR_4** — Sebanyak 500 g air dipanaskan dari 25 °C menjadi 75 °C. Jika kalor jenis air 4.200 J/kg°C, kalor yang diperlukan adalah …
+  A. 210.000 J · B. 52.500 J · C. 157.500 J · D. 105.000 J
+  Kunci: **D** · Q = m × c × ΔT = 0,5 kg × 4.200 J/kg°C × 50 °C = 105.000 J. Ingat ubah gram ke kilogram.
+- [ ] **FIS.C26.D.SUHU.Q.KALOR_5** — Es 100 g bersuhu 0 °C dipanaskan sampai menjadi air bersuhu 20 °C. Kalor lebur es 80 kal/g dan kalor jenis air 1 kal/g°C. Kalor total yang diperlukan adalah …
+  A. 8.000 kal · B. 10.000 kal · C. 2.000 kal · D. 8.020 kal
+  Kunci: **B** · Melebur: Q₁ = m × L = 100 × 80 = 8.000 kal. Menaikkan suhu air: Q₂ = 100 × 1 × 20 = 2.000 kal. Total 10.000 kal.
 
 ## Gerak dan gaya (FIS.C26.D.GERAK)
 
@@ -1621,7 +1789,7 @@ Materi: 4 · Soal: 12
 
 ## Usaha, energi, dan pesawat sederhana (FIS.C26.D.ENERGI)
 
-Materi: 2 · Soal: 6
+Materi: 2 · Soal: 8
 
 - [ ] **FIS.C26.D.ENERGI.Q.USAHA_DAN_PERUBAHAN_ENERGI_1** — Gaya 50 N memindahkan kotak sejauh 4 m searah gaya. Usaha yang dilakukan adalah …
   A. 12,5 J · B. 54 J · C. 46 J · D. 200 J
@@ -1632,6 +1800,12 @@ Materi: 2 · Soal: 6
 - [ ] **FIS.C26.D.ENERGI.Q.USAHA_DAN_PERUBAHAN_ENERGI_3** — Perubahan energi pada senter yang menyala adalah …
   A. panas → kimia → listrik · B. kimia → listrik → cahaya dan panas · C. listrik → kimia → cahaya · D. cahaya → listrik → kimia
   Kunci: **B** · Baterai menyimpan energi kimia, diubah menjadi energi listrik, lalu lampu mengubahnya menjadi cahaya dan panas.
+- [ ] **FIS.C26.D.ENERGI.Q.USAHA_DAN_PERUBAHAN_ENERGI_4** — Dua sepeda motor bermassa sama. Kecepatan motor A dua kali kecepatan motor B. Perbandingan energi kinetik motor A dan motor B adalah …
+  A. 2 : 1 · B. 4 : 1 · C. 1 : 2 · D. 1 : 4
+  Kunci: **B** · Ek = ½mv². Massa sama, jadi Ek sebanding dengan v²: (2)² : 1² = 4 : 1.
+- [ ] **FIS.C26.D.ENERGI.Q.USAHA_DAN_PERUBAHAN_ENERGI_5** — Kegiatan berikut yang TIDAK melakukan usaha menurut pengertian fisika adalah …
+  A. menarik koper hingga berpindah 5 m · B. mengangkat tas dari lantai ke atas meja · C. mendorong gerobak sampai bergerak · D. mendorong tembok yang tetap diam
+  Kunci: **D** · Usaha W = F × s. Tembok tidak berpindah (s = 0), jadi usahanya nol walaupun ada gaya.
 - [ ] **FIS.C26.D.ENERGI.Q.PESAWAT_1** — Linggis dengan lengan beban 20 cm dan lengan kuasa 100 cm dipakai untuk mengangkat batu seberat 500 N. Gaya kuasa yang diperlukan adalah …
   A. 25 N · B. 250 N · C. 100 N · D. 2.500 N
   Kunci: **C** · 500 × 20 = F × 100, jadi F = 100 N.
@@ -1685,7 +1859,7 @@ Materi: 4 · Soal: 12
 
 ## Kelistrikan & energi ramah lingkungan (FIS.C26.D.LISTRIK)
 
-Materi: 6 · Soal: 18
+Materi: 6 · Soal: 20
 
 - [ ] **FIS.C26.D.LISTRIK.Q.STATIS_1** — Penggaris plastik digosok dengan kain wol sehingga penggaris bermuatan negatif. Yang terjadi adalah …
   A. proton berpindah dari penggaris ke kain wol · B. elektron berpindah dari penggaris ke kain wol · C. muatan negatif tercipta karena gesekan · D. elektron berpindah dari kain wol ke penggaris
@@ -1741,10 +1915,16 @@ Materi: 6 · Soal: 18
 - [ ] **FIS.C26.D.LISTRIK.Q.ALTERNATIF_3** — Sebuah panel surya menghasilkan daya 100 W selama 5 jam. Energi itu cukup untuk menyalakan sebuah lampu 10 W selama …
   A. 500 jam · B. 5 jam · C. 10 jam · D. 50 jam
   Kunci: **D** · Energi = 100 W × 5 jam = 500 Wh. Lampu 10 W menyala 500 : 10 = 50 jam.
+- [ ] **FIS.C26.D.LISTRIK.Q.ALTERNATIF_4** — Pembangkit listrik tenaga gelombang laut belum banyak dibangun. Salah satu kelemahannya adalah …
+  A. daya yang dihasilkan bergantung pada gelombang yang tidak selalu stabil · B. menghasilkan banyak gas rumah kaca · C. bahan bakarnya akan habis · D. menghasilkan limbah radioaktif
+  Kunci: **A** · Gelombang laut adalah sumber terbarukan dan bersih, tetapi tinggi gelombang berubah-ubah sehingga daya listriknya tidak stabil.
+- [ ] **FIS.C26.D.LISTRIK.Q.ALTERNATIF_5** — Perhatikan pernyataan tentang minyak bumi: (1) jumlahnya terbatas dan tidak dapat diperbarui, (2) pembakarannya menghasilkan karbon dioksida, (3) dapat terbentuk kembali dalam waktu singkat, (4) pembakarannya ikut memicu pemanasan global. Kelemahan minyak bumi sebagai sumber energi ditunjukkan nomor …
+  A. (1), (2), dan (3) · B. (2), (3), dan (4) · C. (1), (2), dan (4) · D. (1), (3), dan (4)
+  Kunci: **C** · Minyak bumi terbentuk selama jutaan tahun, jadi pernyataan (3) salah. Kelemahannya: terbatas, menghasilkan CO₂, dan memicu pemanasan global.
 
 ## Klasifikasi dan sifat materi (KIM.C26.D.MATERI)
 
-Materi: 3 · Soal: 9
+Materi: 3 · Soal: 15
 
 - [ ] **KIM.C26.D.MATERI.Q.UNSUR_SENYAWA_DAN_CAMPURAN_1** — Kelompok zat berikut yang semuanya unsur adalah …
   A. udara, sirup, besi · B. emas, air, tembaga · C. besi, oksigen, emas · D. air, garam, gula
@@ -1755,6 +1935,12 @@ Materi: 3 · Soal: 9
 - [ ] **KIM.C26.D.MATERI.Q.UNSUR_SENYAWA_DAN_CAMPURAN_3** — Ciri senyawa adalah …
   A. tersusun dari unsur-unsur dengan perbandingan tetap · B. dapat dipisahkan dengan penyaringan · C. komposisinya berubah-ubah · D. sifatnya sama dengan unsur penyusunnya
   Kunci: **A** · Senyawa selalu tersusun dengan perbandingan tetap dan sifatnya baru, berbeda dari unsur penyusunnya.
+- [ ] **KIM.C26.D.MATERI.Q.UNSUR_SENYAWA_DAN_CAMPURAN_4** — Perhatikan zat berikut: (1) air, (2) udara, (3) emas, (4) garam dapur. Zat yang termasuk senyawa adalah …
+  A. (2) dan (3) · B. (1) dan (2) · C. (3) dan (4) · D. (1) dan (4)
+  Kunci: **D** · Air (H₂O) dan garam dapur (NaCl) tersusun dari dua unsur yang bergabung secara kimia. Udara adalah campuran dan emas adalah unsur.
+- [ ] **KIM.C26.D.MATERI.Q.UNSUR_SENYAWA_DAN_CAMPURAN_5** — Campuran berikut yang termasuk campuran heterogen adalah …
+  A. larutan gula · B. campuran pasir dan air · C. udara bersih · D. air garam
+  Kunci: **B** · Pada campuran heterogen komponennya masih dapat dibedakan, seperti pasir di dalam air. Larutan gula, udara, dan air garam homogen.
 - [ ] **KIM.C26.D.MATERI.Q.PERUBAHAN_DAN_PEMISAHAN_1** — Contoh perubahan kimia adalah …
   A. kertas dilipat · B. air menguap · C. es mencair · D. besi berkarat
   Kunci: **D** · Karat adalah zat baru (besi oksida). Pilihan lain hanya mengubah bentuk atau wujud.
@@ -1764,6 +1950,12 @@ Materi: 3 · Soal: 9
 - [ ] **KIM.C26.D.MATERI.Q.PERUBAHAN_DAN_PEMISAHAN_3** — Sifat "mudah terbakar" merupakan …
   A. sifat fisika · B. sifat kimia · C. perubahan fisika · D. campuran
   Kunci: **B** · Mudah terbakar adalah kemampuan suatu zat berubah menjadi zat baru, jadi termasuk sifat kimia.
+- [ ] **KIM.C26.D.MATERI.Q.PERUBAHAN_DAN_PEMISAHAN_4** — Perhatikan peristiwa berikut: (1) es batu mencair, (2) kayu dibakar menjadi arang, (3) nasi menjadi basi, (4) kamper menyublim. Peristiwa yang termasuk perubahan kimia adalah …
+  A. (1) dan (4) · B. (1) dan (2) · C. (2) dan (3) · D. (3) dan (4)
+  Kunci: **C** · Perubahan kimia menghasilkan zat baru: arang dari kayu dan nasi basi. Mencair dan menyublim hanya perubahan wujud (fisika).
+- [ ] **KIM.C26.D.MATERI.Q.PERUBAHAN_DAN_PEMISAHAN_5** — Perhatikan sifat-sifat besi berikut: (1) dapat ditempa, (2) dapat berkarat, (3) titik lelehnya tinggi, (4) bereaksi dengan asam. Sifat kimia besi ditunjukkan nomor …
+  A. (2) dan (4) · B. (1) dan (3) · C. (1) dan (2) · D. (3) dan (4)
+  Kunci: **A** · Sifat kimia tampak saat zat bereaksi membentuk zat baru (berkarat, bereaksi dengan asam). Dapat ditempa dan titik leleh adalah sifat fisika.
 - [ ] **KIM.C26.D.MATERI.Q.PEMISAHAN_1** — Petani garam memperoleh garam dari air laut dengan cara …
   A. penguapan · B. sublimasi · C. kromatografi · D. penyaringan
   Kunci: **A** · Air laut dijemur sampai airnya menguap dan garamnya tertinggal.
@@ -1773,6 +1965,12 @@ Materi: 3 · Soal: 9
 - [ ] **KIM.C26.D.MATERI.Q.PEMISAHAN_3** — Pembuatan air suling (akuades) memanfaatkan perbedaan …
   A. kemagnetan · B. ukuran partikel · C. titik didih · D. warna
   Kunci: **C** · Air diuapkan lalu diembunkan kembali, sedangkan zat terlarut dengan titik didih lebih tinggi tertinggal.
+- [ ] **KIM.C26.D.MATERI.Q.PEMISAHAN_4** — Campuran air dan alkohol akan dipisahkan berdasarkan perbedaan titik didihnya. Metode yang tepat adalah …
+  A. filtrasi (penyaringan) · B. distilasi (penyulingan) · C. kromatografi · D. sublimasi
+  Kunci: **B** · Distilasi memanaskan campuran sehingga zat bertitik didih lebih rendah (alkohol) menguap lebih dulu, lalu uapnya diembunkan.
+- [ ] **KIM.C26.D.MATERI.Q.PEMISAHAN_5** — Campuran air, pasir, dan garam akan dipisahkan sehingga pasir dan garam diperoleh kembali. Urutan cara yang tepat adalah …
+  A. diuapkan dulu, lalu sisa padatannya disaring · B. disublimasi, lalu disaring · C. didistilasi, lalu pasir dan garam dipisahkan dengan magnet · D. disaring untuk memisahkan pasir, lalu filtratnya diuapkan untuk memperoleh garam
+  Kunci: **D** · Pasir tidak larut sehingga tertahan di kertas saring. Garam larut dan ikut ke filtrat, lalu diperoleh kembali dengan penguapan (evaporasi).
 
 ## Zat aditif dan adiktif (KIM.C26.D.ZAT)
 
@@ -1799,7 +1997,7 @@ Materi: 2 · Soal: 6
 
 ## Ciri dan klasifikasi makhluk hidup (BIO.C26.D.KLASIFIKASI)
 
-Materi: 2 · Soal: 6
+Materi: 2 · Soal: 10
 
 - [ ] **BIO.C26.D.KLASIFIKASI.Q.CIRI_KEHIDUPAN_1** — Daun putri malu menutup saat disentuh. Hal ini menunjukkan ciri makhluk hidup, yaitu …
   A. mengeluarkan zat sisa · B. bernapas · C. peka terhadap rangsang · D. berkembang biak
@@ -1810,6 +2008,12 @@ Materi: 2 · Soal: 6
 - [ ] **BIO.C26.D.KLASIFIKASI.Q.CIRI_KEHIDUPAN_3** — Mobil dapat bergerak dan memerlukan bensin, tetapi bukan makhluk hidup karena …
   A. tidak tumbuh dan tidak berkembang biak · B. terbuat dari logam · C. tidak bersuara · D. tidak berwarna
   Kunci: **A** · Mobil tidak memiliki semua ciri kehidupan, misalnya tumbuh dan berkembang biak.
+- [ ] **BIO.C26.D.KLASIFIKASI.Q.CIRI_KEHIDUPAN_4** — Peristiwa berikut yang menunjukkan bahwa makhluk hidup bernapas adalah …
+  A. daun putri malu menutup saat disentuh · B. biji kacang hijau berkecambah · C. ikan paus muncul ke permukaan secara berkala untuk mengambil udara · D. kucing melahirkan anak
+  Kunci: **C** · Paus bernapas dengan paru-paru sehingga harus naik mengambil udara. Pilihan lain menunjukkan peka rangsang, tumbuh, dan berkembang biak.
+- [ ] **BIO.C26.D.KLASIFIKASI.Q.CIRI_KEHIDUPAN_5** — Sebuah benda dapat bergerak dan bertambah ukurannya, tetapi tidak dapat berkembang biak dan tidak memerlukan makanan. Kesimpulan yang tepat adalah benda itu …
+  A. benda tak hidup, karena tidak menunjukkan semua ciri makhluk hidup · B. makhluk hidup, karena dapat bergerak · C. makhluk hidup, karena bertambah ukurannya · D. makhluk hidup, karena memiliki dua ciri kehidupan
+  Kunci: **A** · Makhluk hidup menunjukkan semua ciri kehidupan sekaligus. Kristal garam juga bisa "tumbuh" dan awan bisa bergerak, tetapi keduanya benda tak hidup.
 - [ ] **BIO.C26.D.KLASIFIKASI.Q.KLASIFIKASI_BERDASARKAN_KARAKTER_1** — Hewan berikut yang termasuk vertebrata adalah …
   A. ubur-ubur · B. kupu-kupu · C. cacing tanah · D. katak
   Kunci: **D** · Katak memiliki tulang belakang (amfibi). Hewan lain invertebrata.
@@ -1819,6 +2023,12 @@ Materi: 2 · Soal: 6
 - [ ] **BIO.C26.D.KLASIFIKASI.Q.KLASIFIKASI_BERDASARKAN_KARAKTER_3** — Kelelawar dikelompokkan ke dalam mamalia, bukan burung, karena …
   A. dapat terbang · B. menyusui anaknya dan berambut · C. hidup di gua · D. aktif pada malam hari
   Kunci: **B** · Menyusui dan berambut adalah ciri khas mamalia; kemampuan terbang bukan dasar pengelompokan.
+- [ ] **BIO.C26.D.KLASIFIKASI.Q.KLASIFIKASI_BERDASARKAN_KARAKTER_4** — Seekor hewan ditemukan di kebun dengan ciri: tubuh lunak dan tidak beruas, bergerak dengan kaki perut berotot, serta memiliki cangkang dari zat kapur. Hewan tersebut termasuk kelompok …
+  A. Arthropoda · B. Annelida · C. Echinodermata · D. Mollusca
+  Kunci: **D** · Tubuh lunak, kaki perut berotot, dan cangkang kapur adalah ciri Mollusca (siput). Arthropoda beruas, Annelida bergelang, Echinodermata berkulit duri.
+- [ ] **BIO.C26.D.KLASIFIKASI.Q.KLASIFIKASI_BERDASARKAN_KARAKTER_5** — Rina mencatat ciri sebuah tumbuhan: akar serabut, batang beruas, tulang daun sejajar, dan bagian bunga berkelipatan 3. Tumbuhan itu kemungkinan besar adalah …
+  A. kacang tanah (dikotil) · B. jagung (monokotil) · C. pakis haji (Gymnospermae) · D. paku sayur (Pteridophyta)
+  Kunci: **B** · Akar serabut, tulang daun sejajar, dan bunga berkelipatan 3 adalah ciri tumbuhan monokotil, misalnya jagung.
 
 ## Organisasi kehidupan & sistem organ (BIO.C26.D.ORGAN)
 
@@ -2027,7 +2237,7 @@ Materi: 4 · Soal: 12
 
 ## Reaksi kimia dan asam–basa dasar (KIM.C26.D.REAKSI)
 
-Materi: 4 · Soal: 12
+Materi: 4 · Soal: 14
 
 - [ ] **KIM.C26.D.REAKSI.Q.CIRI_CIRI_REAKSI_KIMIA_1** — Tanda terjadinya reaksi kimia adalah …
   A. benda berpindah tempat · B. terbentuk gas atau endapan · C. benda berubah ukuran · D. zat berubah wujud saja
@@ -2065,6 +2275,12 @@ Materi: 4 · Soal: 12
 - [ ] **KIM.C26.D.REAKSI.Q.ASAMBASA_3** — Air sabun ditetesi ekstrak kubis ungu. Warna yang kemungkinan muncul adalah …
   A. hijau · B. tetap ungu · C. tidak berwarna · D. merah
   Kunci: **A** · Air sabun bersifat basa, dan ekstrak kubis ungu berubah kehijauan dalam basa.
+- [ ] **KIM.C26.D.REAKSI.Q.ASAMBASA_4** — Hasil uji empat larutan dengan kertas lakmus: P (lakmus merah menjadi biru, lakmus biru tetap biru), Q (lakmus merah tetap merah, lakmus biru menjadi merah), R (keduanya tidak berubah), S (lakmus merah tetap merah, lakmus biru menjadi merah). Larutan yang bersifat asam adalah …
+  A. Q dan S · B. P dan R · C. P dan Q · D. R dan S
+  Kunci: **A** · Asam mengubah lakmus biru menjadi merah (Q dan S). P bersifat basa dan R netral.
+- [ ] **KIM.C26.D.REAKSI.Q.ASAMBASA_5** — Perhatikan ciri-ciri larutan berikut: (1) terasa licin di kulit, (2) mengubah lakmus biru menjadi merah, (3) pH lebih dari 7, (4) bereaksi dengan logam menghasilkan gas hidrogen. Ciri larutan basa ditunjukkan nomor …
+  A. (2) dan (4) · B. (1) dan (2) · C. (1) dan (3) · D. (3) dan (4)
+  Kunci: **C** · Basa terasa licin dan ber-pH lebih dari 7. Mengubah lakmus biru menjadi merah dan bereaksi dengan logam menghasilkan H₂ adalah ciri asam.
 
 ## Koordinasi, reproduksi, dan homeostasis (BIO.C26.D.KOORDINASI)
 

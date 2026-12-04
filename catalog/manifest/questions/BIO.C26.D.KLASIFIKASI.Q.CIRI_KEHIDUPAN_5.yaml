@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.KLASIFIKASI.Q.CIRI_KEHIDUPAN_5
+familyCode: BIO.C26.D.KLASIFIKASI.F.CIRI_KEHIDUPAN_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-043]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.KLASIFIKASI.CIRI_KEHIDUPAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Sebuah benda dapat bergerak dan bertambah ukurannya, tetapi tidak dapat berkembang biak dan tidak memerlukan makanan. Kesimpulan yang tepat adalah benda itu …
+  options:
+    - id: a
+      label: benda tak hidup, karena tidak menunjukkan semua ciri makhluk hidup
+    - id: b
+      label: makhluk hidup, karena dapat bergerak
+    - id: c
+      label: makhluk hidup, karena bertambah ukurannya
+    - id: d
+      label: makhluk hidup, karena memiliki dua ciri kehidupan
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - benda tak hidup, karena tidak menunjukkan semua ciri makhluk hidup
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.KLASIFIKASI.CIRI_KEHIDUPAN
+  feedback:
+    correct: Makhluk hidup menunjukkan semua ciri kehidupan sekaligus. Kristal garam juga bisa "tumbuh" dan awan bisa bergerak, tetapi keduanya benda tak hidup.
+    incorrect: Jawabannya benda tak hidup, karena tidak menunjukkan semua ciri makhluk hidup. Makhluk hidup menunjukkan semua ciri kehidupan sekaligus. Kristal garam juga bisa "tumbuh" dan awan bisa bergerak, tetapi keduanya benda tak hidup.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

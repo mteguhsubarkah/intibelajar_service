@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.DATA.Q.SAMPEL_DAN_UKURAN_PEMUSATAN_5
+familyCode: MAT.C26.D.DATA.F.SAMPEL_DAN_UKURAN_PEMUSATAN_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-176]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Rata-rata berat 9 anak adalah 40 kg. Setelah Dika ikut ditimbang, rata-ratanya menjadi 41 kg. Berat Dika adalah …
+  options:
+    - id: a
+      label: 41 kg
+    - id: b
+      label: 50 kg
+    - id: c
+      label: 45 kg
+    - id: d
+      label: 49 kg
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 50 kg
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
+  feedback:
+    correct: Jumlah berat 9 anak = 360 kg. Jumlah berat 10 anak = 410 kg. Berat Dika = 410 − 360 = 50 kg.
+    incorrect: Jawabannya 50 kg. Jumlah berat 9 anak = 360 kg. Jumlah berat 10 anak = 410 kg. Berat Dika = 410 − 360 = 50 kg.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

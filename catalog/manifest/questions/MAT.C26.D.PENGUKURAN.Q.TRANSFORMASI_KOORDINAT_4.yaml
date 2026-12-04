@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.PENGUKURAN.Q.TRANSFORMASI_KOORDINAT_4
+familyCode: MAT.C26.D.PENGUKURAN.F.TRANSFORMASI_KOORDINAT_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-19]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.PENGUKURAN.TRANSFORMASI_KOORDINAT
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Titik A(3, −2) ditranslasi 5 satuan ke kiri dan 4 satuan ke atas. Koordinat bayangannya adalah …
+  options:
+    - id: a
+      label: (8, 2)
+    - id: b
+      label: (−2, −6)
+    - id: c
+      label: (−2, 2)
+    - id: d
+      label: (8, −6)
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - (−2, 2)
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.PENGUKURAN.TRANSFORMASI_KOORDINAT
+  feedback:
+    correct: "Ke kiri mengurangi x, ke atas menambah y: (3 − 5, −2 + 4) = (−2, 2)."
+    incorrect: "Jawabannya (−2, 2). Ke kiri mengurangi x, ke atas menambah y: (3 − 5, −2 + 4) = (−2, 2)."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

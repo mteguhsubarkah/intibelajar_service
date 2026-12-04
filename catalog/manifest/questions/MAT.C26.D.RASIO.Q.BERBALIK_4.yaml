@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.RASIO.Q.BERBALIK_4
+familyCode: MAT.C26.D.RASIO.F.BERBALIK_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-03]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.RASIO.PERBANDINGAN_BERBALIK_NILAI
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Delapan tukang dapat menyelesaikan sebuah rumah dalam 30 hari. Agar rumah yang sama selesai dalam 20 hari, banyak tukang yang diperlukan adalah …
+  options:
+    - id: a
+      label: 10 tukang
+    - id: b
+      label: 16 tukang
+    - id: c
+      label: 12 tukang
+    - id: d
+      label: 4 tukang
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 12 tukang
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.RASIO.PERBANDINGAN_BERBALIK_NILAI
+  feedback:
+    correct: "Banyak tukang dan lama kerja berbalik nilai: 8 × 30 = n × 20, jadi n = 240 : 20 = 12 tukang."
+    incorrect: "Jawabannya 12 tukang. Banyak tukang dan lama kerja berbalik nilai: 8 × 30 = n × 20, jadi n = 240 : 20 = 12 tukang."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

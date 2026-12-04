@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.RASIO.Q.BERBALIK_5
+familyCode: MAT.C26.D.RASIO.F.BERBALIK_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-011]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.RASIO.PERBANDINGAN_BERBALIK_NILAI
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Persediaan pakan cukup untuk 40 ekor ayam selama 15 hari. Jika ayam bertambah 10 ekor, pakan itu cukup untuk …
+  options:
+    - id: a
+      label: 12 hari
+    - id: b
+      label: 10 hari
+    - id: c
+      label: 18 hari
+    - id: d
+      label: 13 hari
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 12 hari
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.RASIO.PERBANDINGAN_BERBALIK_NILAI
+  feedback:
+    correct: "Pakan = 40 × 15 = 600 jatah ayam-hari. Dengan 50 ekor, pakan cukup untuk 600 : 50 = 12 hari."
+    incorrect: "Jawabannya 12 hari. Pakan = 40 × 15 = 600 jatah ayam-hari. Dengan 50 ekor, pakan cukup untuk 600 : 50 = 12 hari."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

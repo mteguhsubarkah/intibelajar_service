@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.GEOMETRI.Q.KONGRUEN_4
+familyCode: MAT.C26.D.GEOMETRI.F.KONGRUEN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-28]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.GEOMETRI.KONGRUEN_DAN_SEBANGUN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Pada sore hari, tongkat setinggi 1,5 m memiliki bayangan 2 m. Pada saat yang sama, bayangan sebuah menara 24 m. Tinggi menara adalah …
+  options:
+    - id: a
+      label: 18 m
+    - id: b
+      label: 32 m
+    - id: c
+      label: 16 m
+    - id: d
+      label: 20 m
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 18 m
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.GEOMETRI.KONGRUEN_DAN_SEBANGUN
+  feedback:
+    correct: "Tongkat dan menara membentuk segitiga sebangun: t/24 = 1,5/2, jadi t = 18 m."
+    incorrect: "Jawabannya 18 m. Tongkat dan menara membentuk segitiga sebangun: t/24 = 1,5/2, jadi t = 18 m."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

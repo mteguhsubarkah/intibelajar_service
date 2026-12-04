@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: FIS.C26.D.SUHU.Q.KALOR_5
+familyCode: FIS.C26.D.SUHU.F.KALOR_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 3
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN IPA SMP 2013/2014 [IPA14-04]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: FIS.C26.D.SUHU.KALOR_JENIS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Es 100 g bersuhu 0 °C dipanaskan sampai menjadi air bersuhu 20 °C. Kalor lebur es 80 kal/g dan kalor jenis air 1 kal/g°C. Kalor total yang diperlukan adalah …
+  options:
+    - id: a
+      label: 8.000 kal
+    - id: b
+      label: 10.000 kal
+    - id: c
+      label: 2.000 kal
+    - id: d
+      label: 8.020 kal
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 10.000 kal
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.D.SUHU.KALOR_JENIS
+  feedback:
+    correct: "Melebur: Q₁ = m × L = 100 × 80 = 8.000 kal. Menaikkan suhu air: Q₂ = 100 × 1 × 20 = 2.000 kal. Total 10.000 kal."
+    incorrect: "Jawabannya 10.000 kal. Melebur: Q₁ = m × L = 100 × 80 = 8.000 kal. Menaikkan suhu air: Q₂ = 100 × 1 × 20 = 2.000 kal. Total 10.000 kal."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

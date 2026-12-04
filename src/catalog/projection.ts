@@ -51,11 +51,13 @@ export const conceptView = (c: ConceptRow, prerequisites: { conceptId: string; k
  * Asal soal untuk siswa, dari provenance revisi soal. Soal ujian asli (exam: nama, tahun, nomor) diberi label ujiannya;
  * soal yang ditulis tim tetap "Soal IntiBelajar", dengan gaya rujukannya bila ada (bukan klaim sebagai soal resmi).
  */
-const STYLES: [RegExp, string][] = [[/UTBK|SNBT/i, 'Gaya UTBK-SNBT'], [/Ujian Nasional|\bUN\b/i, 'Gaya UN SMA'], [/Kurikulum Merdeka/i, 'Gaya Kurikulum Merdeka']];
+const STYLES: [RegExp, string][] = [[/UTBK|SNBT/i, 'Gaya UTBK-SNBT'], [/Ujian Nasional SMP|\bUN SMP\b/i, 'Gaya UN SMP'], [/Ujian Nasional|\bUN\b/i, 'Gaya UN SMA'], [/Tes Kemampuan Akademik|\bTKA\b/i, 'Gaya TKA SMP'], [/Kurikulum Merdeka/i, 'Gaya Kurikulum Merdeka']];
 export const questionSource = (p: QuestionRow['provenance']) => {
   const exam = p?.exam;
   if (exam?.name && Number.isInteger(exam.year)) return { kind: 'EXAM' as const, label: `${exam.name} ${exam.year}${exam.number ? ` · no. ${exam.number}` : ''}` };
-  const style = STYLES.find(([re]) => re.test(p?.note ?? ''))?.[1];
+  // Gaya dibaca dari bagian pertama catatan saja; sisanya (mis. "diadaptasi dari UN IPA SMP 2014") menyebut sumber, bukan gaya.
+  const head = (p?.note ?? '').split(';')[0]!;
+  const style = STYLES.find(([re]) => re.test(head))?.[1];
   return { kind: 'AUTHORED' as const, label: 'Soal IntiBelajar', ...(style ? { style } : {}) };
 };
 

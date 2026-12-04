@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.RASIO.Q.PERBANDINGAN_SENILAI_5
+familyCode: MAT.C26.D.RASIO.F.PERBANDINGAN_SENILAI_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-075]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.RASIO.PERBANDINGAN_SENILAI
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Harga 8 buku tulis Rp36.000. Harga 14 buku tulis yang sama adalah …
+  options:
+    - id: a
+      label: Rp54.000
+    - id: b
+      label: Rp58.500
+    - id: c
+      label: Rp63.000
+    - id: d
+      label: Rp72.000
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - Rp63.000
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.RASIO.PERBANDINGAN_SENILAI
+  feedback:
+    correct: "Harga satu buku = 36.000 : 8 = Rp4.500. Harga 14 buku = 14 × 4.500 = Rp63.000."
+    incorrect: "Jawabannya Rp63.000. Harga satu buku = 36.000 : 8 = Rp4.500. Harga 14 buku = 14 × 4.500 = Rp63.000."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

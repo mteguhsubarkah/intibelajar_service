@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.DATA.Q.PENYAJIAN_4
+familyCode: MAT.C26.D.DATA.F.PENYAJIAN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-38]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.DATA.PENYAJIAN_DATA_DENGAN_DIAGRAM
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Pada diagram lingkaran kegemaran 180 siswa, sektor olahraga bersudut 120°, sektor musik 90°, dan sisanya lain-lain. Banyak siswa yang gemar musik adalah …
+  options:
+    - id: a
+      label: 60 siswa
+    - id: b
+      label: 90 siswa
+    - id: c
+      label: 75 siswa
+    - id: d
+      label: 45 siswa
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 45 siswa
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.DATA.PENYAJIAN_DATA_DENGAN_DIAGRAM
+  feedback:
+    correct: "Banyak siswa sebanding dengan sudut sektor: 90°/360° × 180 = ¼ × 180 = 45 siswa."
+    incorrect: "Jawabannya 45 siswa. Banyak siswa sebanding dengan sudut sektor: 90°/360° × 180 = ¼ × 180 = 45 siswa."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

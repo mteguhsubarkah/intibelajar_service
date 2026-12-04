@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.FUNGSI.Q.HIMPUNAN_4
+familyCode: MAT.C26.D.FUNGSI.F.HIMPUNAN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-13]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.FUNGSI.HIMPUNAN_DAN_DIAGRAM_VENN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Dari 60 siswa, 35 siswa mengikuti pramuka, 28 siswa mengikuti PMR, dan 9 siswa tidak mengikuti keduanya. Banyak siswa yang mengikuti keduanya adalah …
+  options:
+    - id: a
+      label: 12 siswa
+    - id: b
+      label: 3 siswa
+    - id: c
+      label: 9 siswa
+    - id: d
+      label: 21 siswa
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 12 siswa
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.FUNGSI.HIMPUNAN_DAN_DIAGRAM_VENN
+  feedback:
+    correct: Siswa yang ikut minimal satu kegiatan = 60 − 9 = 51. Yang ikut keduanya = 35 + 28 − 51 = 12 siswa.
+    incorrect: Jawabannya 12 siswa. Siswa yang ikut minimal satu kegiatan = 60 − 9 = 51. Yang ikut keduanya = 35 + 28 − 51 = 12 siswa.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

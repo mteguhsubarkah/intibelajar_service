@@ -34,6 +34,10 @@ test("question source: real exams by name and year, team questions as Soal IntiB
   assert.deepEqual(questionSource({ source: "x", exam: { name: "UN SMA", year: 2019, number: 14 } }), { kind: "EXAM", label: "UN SMA 2019 · no. 14" });
   assert.deepEqual(questionSource({ source: "authored:pilot", note: "Gaya soal UTBK-SNBT (Tes Skolastik); disusun ulang" }), { kind: "AUTHORED", label: "Soal IntiBelajar", style: "Gaya UTBK-SNBT" });
   assert.deepEqual(questionSource({ source: "authored:pilot", note: "Gaya soal Ujian Nasional SMA (kisi-kisi UN 2015–2019)" }), { kind: "AUTHORED", label: "Soal IntiBelajar", style: "Gaya UN SMA" });
+  assert.deepEqual(questionSource({ source: "authored:pilot", note: "Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-03]; disusun ulang" }), { kind: "AUTHORED", label: "Soal IntiBelajar", style: "Gaya UN SMP" });
+  assert.deepEqual(questionSource({ source: "authored:pilot", note: "Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-03]" }), { kind: "AUTHORED", label: "Soal IntiBelajar", style: "Gaya TKA SMP" });
+  // sumber adaptasi di belakang titik koma tidak mengubah gaya
+  assert.deepEqual(questionSource({ source: "authored:pilot", note: "Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari UN IPA SMP 2013/2014 [IPA14-19]" }), { kind: "AUTHORED", label: "Soal IntiBelajar", style: "Gaya Kurikulum Merdeka" });
   assert.deepEqual(questionSource(null), { kind: "AUTHORED", label: "Soal IntiBelajar" });
 });
 

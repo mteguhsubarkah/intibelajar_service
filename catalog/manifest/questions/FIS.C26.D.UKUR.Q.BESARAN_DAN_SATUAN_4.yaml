@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: FIS.C26.D.UKUR.Q.BESARAN_DAN_SATUAN_4
+familyCode: FIS.C26.D.UKUR.F.BESARAN_DAN_SATUAN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-004]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: FIS.C26.D.UKUR.BESARAN_DAN_SATUAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Kelompok berikut yang semuanya besaran pokok dengan satuan SI yang benar adalah …
+  options:
+    - id: a
+      label: massa (kg), waktu (s), suhu (K)
+    - id: b
+      label: massa (kg), kecepatan (m/s), waktu (s)
+    - id: c
+      label: panjang (cm), suhu (°C), kuat arus (A)
+    - id: d
+      label: gaya (N), panjang (m), waktu (s)
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - massa (kg), waktu (s), suhu (K)
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.D.UKUR.BESARAN_DAN_SATUAN
+  feedback:
+    correct: Kecepatan dan gaya adalah besaran turunan, sedangkan satuan SI panjang adalah meter dan suhu adalah kelvin.
+    incorrect: Jawabannya massa (kg), waktu (s), suhu (K). Kecepatan dan gaya adalah besaran turunan, sedangkan satuan SI panjang adalah meter dan suhu adalah kelvin.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

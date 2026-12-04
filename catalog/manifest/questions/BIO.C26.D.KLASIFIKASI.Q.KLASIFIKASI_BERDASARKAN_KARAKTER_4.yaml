@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: BIO.C26.D.KLASIFIKASI.Q.KLASIFIKASI_BERDASARKAN_KARAKTER_4
+familyCode: BIO.C26.D.KLASIFIKASI.F.KLASIFIKASI_BERDASARKAN_KARAKTER_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN IPA SMP 2013/2014 [IPA14-25]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: BIO.C26.D.KLASIFIKASI.KLASIFIKASI_BERDASARKAN_KARAKTER
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: "Seekor hewan ditemukan di kebun dengan ciri: tubuh lunak dan tidak beruas, bergerak dengan kaki perut berotot, serta memiliki cangkang dari zat kapur. Hewan tersebut termasuk kelompok …"
+  options:
+    - id: a
+      label: Arthropoda
+    - id: b
+      label: Annelida
+    - id: c
+      label: Echinodermata
+    - id: d
+      label: Mollusca
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - Mollusca
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.D.KLASIFIKASI.KLASIFIKASI_BERDASARKAN_KARAKTER
+  feedback:
+    correct: Tubuh lunak, kaki perut berotot, dan cangkang kapur adalah ciri Mollusca (siput). Arthropoda beruas, Annelida bergelang, Echinodermata berkulit duri.
+    incorrect: Jawabannya Mollusca. Tubuh lunak, kaki perut berotot, dan cangkang kapur adalah ciri Mollusca (siput). Arthropoda beruas, Annelida bergelang, Echinodermata berkulit duri.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

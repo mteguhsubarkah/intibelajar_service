@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.PENGUKURAN.Q.LINGKARAN_4
+familyCode: MAT.C26.D.PENGUKURAN.F.LINGKARAN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Kumpulan Soal UN Matematika SMP 2010–2018 (Forum MGMP Matematika SMP, 2019) [UNMAT-220]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Keliling sebuah lingkaran 44 cm. Luas lingkaran tersebut adalah … (π = 22/7)
+  options:
+    - id: a
+      label: 616 cm²
+    - id: b
+      label: 88 cm²
+    - id: c
+      label: 308 cm²
+    - id: d
+      label: 154 cm²
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 154 cm²
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN
+  feedback:
+    correct: K = 2πr ⇒ 44 = 2 × 22/7 × r ⇒ r = 7 cm. L = 22/7 × 7² = 154 cm².
+    incorrect: Jawabannya 154 cm². K = 2πr ⇒ 44 = 2 × 22/7 × r ⇒ r = 7 cm. L = 22/7 × 7² = 154 cm².
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

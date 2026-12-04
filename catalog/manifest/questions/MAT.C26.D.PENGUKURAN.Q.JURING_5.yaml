@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.PENGUKURAN.Q.JURING_5
+familyCode: MAT.C26.D.PENGUKURAN.F.JURING_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-127]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.PENGUKURAN.BUSUR_DAN_JURING_LINGKARAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Keliling sebuah lingkaran 88 cm. Panjang busur di depan sudut pusat 45° adalah …
+  options:
+    - id: a
+      label: 22 cm
+    - id: b
+      label: 44 cm
+    - id: c
+      label: 5,5 cm
+    - id: d
+      label: 11 cm
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 11 cm
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.PENGUKURAN.BUSUR_DAN_JURING_LINGKARAN
+  feedback:
+    correct: Panjang busur = 45°/360° × keliling = ⅛ × 88 = 11 cm.
+    incorrect: Jawabannya 11 cm. Panjang busur = 45°/360° × keliling = ⅛ × 88 = 11 cm.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

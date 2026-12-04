@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.ALJABAR.Q.POLA_DAN_BENTUK_EKUIVALEN_4
+familyCode: MAT.C26.D.ALJABAR.F.POLA_DAN_BENTUK_EKUIVALEN_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-09]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.ALJABAR.POLA_DAN_BENTUK_EKUIVALEN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Banyak batu bata pada lapisan ke-n sebuah dinding hiasan mengikuti rumus Uₙ = n(n + 2). Banyak batu bata pada lapisan ke-6 adalah …
+  options:
+    - id: a
+      label: "36"
+    - id: b
+      label: "48"
+    - id: c
+      label: "42"
+    - id: d
+      label: "56"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - "48"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.ALJABAR.POLA_DAN_BENTUK_EKUIVALEN
+  feedback:
+    correct: "Substitusi n = 6: U₆ = 6 × (6 + 2) = 6 × 8 = 48."
+    incorrect: "Jawabannya 48. Substitusi n = 6: U₆ = 6 × (6 + 2) = 6 × 8 = 48."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

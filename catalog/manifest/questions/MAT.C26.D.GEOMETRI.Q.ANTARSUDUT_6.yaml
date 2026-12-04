@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: MAT.C26.D.GEOMETRI.Q.ANTARSUDUT_6
+familyCode: MAT.C26.D.GEOMETRI.F.ANTARSUDUT_6
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-079]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Dua garis sejajar dipotong sebuah garis lain. Dua sudut dalam berseberangan besarnya (3x + 10)° dan (5x − 30)°. Nilai x adalah …
+  options:
+    - id: a
+      label: "20"
+    - id: b
+      label: "25"
+    - id: c
+      label: "15"
+    - id: d
+      label: "10"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - "20"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT
+  feedback:
+    correct: "Sudut dalam berseberangan sama besar: 3x + 10 = 5x − 30, jadi 2x = 40 dan x = 20."
+    incorrect: "Jawabannya 20. Sudut dalam berseberangan sama besar: 3x + 10 = 5x − 30, jadi 2x = 40 dan x = 20."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

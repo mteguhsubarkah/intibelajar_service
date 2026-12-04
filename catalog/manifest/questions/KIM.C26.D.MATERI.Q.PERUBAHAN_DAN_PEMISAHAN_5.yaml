@@ -1,0 +1,54 @@
+schemaVersion: 1
+code: KIM.C26.D.MATERI.Q.PERUBAHAN_DAN_PEMISAHAN_5
+familyCode: KIM.C26.D.MATERI.F.PERUBAHAN_DAN_PEMISAHAN_5
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: authored:pilot
+  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-067]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+aliases: []
+concepts:
+  - concept: KIM.C26.D.MATERI.PERUBAHAN_DAN_PEMISAHAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: "Perhatikan sifat-sifat besi berikut: (1) dapat ditempa, (2) dapat berkarat, (3) titik lelehnya tinggi, (4) bereaksi dengan asam. Sifat kimia besi ditunjukkan nomor …"
+  options:
+    - id: a
+      label: (2) dan (4)
+    - id: b
+      label: (1) dan (3)
+    - id: c
+      label: (1) dan (2)
+    - id: d
+      label: (3) dan (4)
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - (2) dan (4)
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.D.MATERI.PERUBAHAN_DAN_PEMISAHAN
+  feedback:
+    correct: Sifat kimia tampak saat zat bereaksi membentuk zat baru (berkarat, bereaksi dengan asam). Dapat ditempa dan titik leleh adalah sifat fisika.
+    incorrect: Jawabannya (2) dan (4). Sifat kimia tampak saat zat bereaksi membentuk zat baru (berkarat, bereaksi dengan asam). Dapat ditempa dan titik leleh adalah sifat fisika.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran
