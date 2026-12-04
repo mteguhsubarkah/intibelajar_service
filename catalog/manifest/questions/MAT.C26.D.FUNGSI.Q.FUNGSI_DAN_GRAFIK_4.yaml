@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-14]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-14]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 14
 aliases: []
 concepts:
   - concept: MAT.C26.D.FUNGSI.FUNGSI_DAN_GRAFIK
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Fungsi f(x) = ax + b dengan f(0) = −3 dan f(2) = 5. Nilai f(−1) adalah …
+  prompt: Suatu fungsi didefinisikan dengan rumus f(x) = mx + n. Jika f(0) = 4 dan f(−1) = 1, maka nilai f(−3) adalah ….
   options:
     - id: a
-      label: "1"
+      label: −13
     - id: b
-      label: −1
+      label: −5
     - id: c
-      label: −7
+      label: "5"
     - id: d
-      label: −4
+      label: "13"
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: b
   acceptedForms:
-    - −7
+    - −5
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.FUNGSI.FUNGSI_DAN_GRAFIK
   feedback:
-    correct: f(0) = b = −3. f(2) = 2a − 3 = 5, jadi a = 4. Maka f(−1) = 4 × (−1) − 3 = −7.
-    incorrect: Jawabannya −7. f(0) = b = −3. f(2) = 2a − 3 = 5, jadi a = 4. Maka f(−1) = 4 × (−1) − 3 = −7.
+    correct: f(0) = n = 4. f(−1) = −m + 4 = 1, jadi m = 3. Maka f(−3) = 3 × (−3) + 4 = −5.
+    incorrect: Jawabannya −5. f(0) = n = 4. f(−1) = −m + 4 = 1, jadi m = 3. Maka f(−3) = 3 × (−3) + 4 = −5.
 review:
   status: PROPOSED
   decision: D7

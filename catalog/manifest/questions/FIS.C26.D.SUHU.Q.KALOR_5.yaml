@@ -9,7 +9,7 @@ difficulty: 3
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN IPA SMP 2013/2014 [IPA14-04]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari naskah UN IPA SMP/MTs 2013/2014 (Pusat Penilaian Pendidikan, Balitbang Kemendikbud) [IPA14-04]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: FIS.C26.D.SUHU.KALOR_JENIS

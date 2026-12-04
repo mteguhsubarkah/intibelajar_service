@@ -4449,7 +4449,7 @@ components:
     QuestionSource:
       type: object
       additionalProperties: false
-      description: Where a question comes from, for the learner. EXAM = a real exam paper (name, year, number); AUTHORED = written by the IntiBelajar team, with the exam style it follows when known.
+      description: Where a question comes from, for the learner. EXAM = a real exam paper, labelled with its name, year and number when known (also prediction papers, named as such); AUTHORED = written by the IntiBelajar team, labelled "Soal IntiBelajar".
       required: [kind, label]
       properties:
         kind:
@@ -4458,9 +4458,6 @@ components:
         label:
           type: string
           maxLength: 120
-        style:
-          type: string
-          maxLength: 60
     PracticeQuestionStatus:
       type: string
       enum:

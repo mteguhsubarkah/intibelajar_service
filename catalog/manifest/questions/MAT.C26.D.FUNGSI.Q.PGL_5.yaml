@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-25]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-25]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 25
 aliases: []
 concepts:
   - concept: MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Persamaan garis yang melalui titik (1, 4) dan sejajar garis 3x − y + 2 = 0 adalah …
+  prompt: Persamaan garis melalui titik (2, −3) dan sejajar garis 2x − 3y + 5 = 0 adalah ….
   options:
     - id: a
-      label: 3x − y − 1 = 0
+      label: 3x + 2y = 13
     - id: b
-      label: 3x − y + 1 = 0
+      label: 3x − 2y = 13
     - id: c
-      label: x + 3y − 13 = 0
+      label: 2x + 3y = 13
     - id: d
-      label: 3x + y − 7 = 0
+      label: 2x − 3y = 13
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: d
   acceptedForms:
-    - 3x − y + 1 = 0
+    - 2x − 3y = 13
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
   feedback:
-    correct: Garis sejajar punya gradien sama, m = 3. y − 4 = 3(x − 1) ⇒ y = 3x + 1 ⇒ 3x − y + 1 = 0.
-    incorrect: Jawabannya 3x − y + 1 = 0. Garis sejajar punya gradien sama, m = 3. y − 4 = 3(x − 1) ⇒ y = 3x + 1 ⇒ 3x − y + 1 = 0.
+    correct: "Garis sejajar punya gradien sama, jadi bentuknya 2x − 3y = c. Substitusi (2, −3): c = 2 × 2 − 3 × (−3) = 13. Persamaannya 2x − 3y = 13."
+    incorrect: "Jawabannya 2x − 3y = 13. Garis sejajar punya gradien sama, jadi bentuknya 2x − 3y = c. Substitusi (2, −3): c = 2 × 2 − 3 × (−3) = 13. Persamaannya 2x − 3y = 13."
 review:
   status: PROPOSED
   decision: D7

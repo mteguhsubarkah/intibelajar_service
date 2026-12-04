@@ -8,8 +8,11 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Kumpulan Soal UN Matematika SMP 2010–2018 (Forum MGMP Matematika SMP, 2019) [UNMAT-009]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari Kumpulan Soal UN Matematika SMP 2010–2018 (Forum MGMP Matematika SMP, 2019) [UNMAT-009]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2018
 aliases: []
 concepts:
   - concept: MAT.C26.D.BILANGAN.OPERASI_PECAHAN
@@ -17,32 +20,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Panitia menerima sumbangan beras 11¾ kg dan 15¼ kg. Jika setiap keluarga menerima 2¼ kg, banyak keluarga yang mendapat beras adalah …
+  prompt: Panitia kegiatan sosial menerima sumbangan terigu beratnya 21¾ kg dan 23¼ kg untuk dibagikan pada warga. Jika setiap warga menerima 2½ kg, banyak warga yang menerima sumbangan terigu tersebut adalah ….
   options:
     - id: a
-      label: 10 keluarga
+      label: 21 orang
     - id: b
-      label: 12 keluarga
+      label: 20 orang
     - id: c
-      label: 13 keluarga
+      label: 18 orang
     - id: d
-      label: 15 keluarga
+      label: 15 orang
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: c
   acceptedForms:
-    - 12 keluarga
+    - 18 orang
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.BILANGAN.OPERASI_PECAHAN
   feedback:
-    correct: "Jumlah beras 11¾ + 15¼ = 27 kg. Banyak keluarga = 27 : 2¼ = 27 × 4/9 = 12."
-    incorrect: "Jawabannya 12 keluarga. Jumlah beras 11¾ + 15¼ = 27 kg. Banyak keluarga = 27 : 2¼ = 27 × 4/9 = 12."
+    correct: "Jumlah terigu 21¾ + 23¼ = 45 kg. Banyak warga = 45 : 2½ = 45 × 2/5 = 18 orang."
+    incorrect: "Jawabannya 18 orang. Jumlah terigu 21¾ + 23¼ = 45 kg. Banyak warga = 45 : 2½ = 45 × 2/5 = 18 orang."
 review:
   status: PROPOSED
   decision: D7

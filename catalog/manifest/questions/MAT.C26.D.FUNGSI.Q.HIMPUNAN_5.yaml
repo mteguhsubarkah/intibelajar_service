@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-005]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari Bank Soal Matematika SMP "Matematika UN SMP 2008" (SSC, soalmatematikasaya.blogspot.com) [BANK-005]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.FUNGSI.HIMPUNAN_DAN_DIAGRAM_VENN
@@ -24,16 +24,16 @@ body:
     - id: b
       label: "{2, 3, 5, 7}"
     - id: c
-      label: "{3, 5, 7}"
-    - id: d
       label: "{3, 5, 7, 9}"
+    - id: d
+      label: "{3, 5, 7}"
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: d
   acceptedForms:
     - "{3, 5, 7}"
   solutionPaths: []

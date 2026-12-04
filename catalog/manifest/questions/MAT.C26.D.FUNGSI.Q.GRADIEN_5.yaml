@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-050]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari Bank Soal Matematika SMP "Matematika UN SMP 2008" (SSC, soalmatematikasaya.blogspot.com) [BANK-050]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS
@@ -22,9 +22,9 @@ body:
     - id: a
       label: −5/2
     - id: b
-      label: 5/2
-    - id: c
       label: 2/5
+    - id: c
+      label: 5/2
     - id: d
       label: −2/5
   hints: []
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: c
   acceptedForms:
     - 5/2
   solutionPaths: []

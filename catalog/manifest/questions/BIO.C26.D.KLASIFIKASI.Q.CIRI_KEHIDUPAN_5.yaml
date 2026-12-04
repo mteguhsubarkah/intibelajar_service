@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-043]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-043]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: BIO.C26.D.KLASIFIKASI.CIRI_KEHIDUPAN
@@ -20,20 +20,20 @@ body:
   prompt: Sebuah benda dapat bergerak dan bertambah ukurannya, tetapi tidak dapat berkembang biak dan tidak memerlukan makanan. Kesimpulan yang tepat adalah benda itu …
   options:
     - id: a
-      label: benda tak hidup, karena tidak menunjukkan semua ciri makhluk hidup
-    - id: b
       label: makhluk hidup, karena dapat bergerak
-    - id: c
+    - id: b
       label: makhluk hidup, karena bertambah ukurannya
-    - id: d
+    - id: c
       label: makhluk hidup, karena memiliki dua ciri kehidupan
+    - id: d
+      label: benda tak hidup, karena tidak menunjukkan semua ciri makhluk hidup
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: a
+    optionId: d
   acceptedForms:
     - benda tak hidup, karena tidak menunjukkan semua ciri makhluk hidup
   solutionPaths: []

@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 1
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN IPA SMP 2013/2014 [IPA14-25]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN IPA SMP/MTs 2013/2014 (Pusat Penilaian Pendidikan, Balitbang Kemendikbud) [IPA14-25]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN IPA SMP
+    year: 2014
+    number: 25
 aliases: []
 concepts:
   - concept: BIO.C26.D.KLASIFIKASI.KLASIFIKASI_BERDASARKAN_KARAKTER
@@ -17,14 +21,19 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: "Seekor hewan ditemukan di kebun dengan ciri: tubuh lunak dan tidak beruas, bergerak dengan kaki perut berotot, serta memiliki cangkang dari zat kapur. Hewan tersebut termasuk kelompok …"
+  prompt: |-
+    Ditemukan seekor hewan yang memiliki ciri-ciri sebagai berikut:
+    (1) Tubuhnya lunak berlendir
+    (2) Bergerak dengan menggunakan otot perut
+    (3) Memiliki cangkang yang keras
+    Hewan tersebut termasuk dalam kelompok ….
   options:
     - id: a
-      label: Arthropoda
+      label: Porifera
     - id: b
-      label: Annelida
+      label: Coelenterata
     - id: c
-      label: Echinodermata
+      label: Arthropoda
     - id: d
       label: Mollusca
   hints: []
@@ -41,8 +50,8 @@ rubric:
   finalAnswerEvidence:
     - BIO.C26.D.KLASIFIKASI.KLASIFIKASI_BERDASARKAN_KARAKTER
   feedback:
-    correct: Tubuh lunak, kaki perut berotot, dan cangkang kapur adalah ciri Mollusca (siput). Arthropoda beruas, Annelida bergelang, Echinodermata berkulit duri.
-    incorrect: Jawabannya Mollusca. Tubuh lunak, kaki perut berotot, dan cangkang kapur adalah ciri Mollusca (siput). Arthropoda beruas, Annelida bergelang, Echinodermata berkulit duri.
+    correct: Tubuh lunak berlendir, bergerak dengan otot perut, dan bercangkang keras adalah ciri Mollusca, misalnya siput.
+    incorrect: Jawabannya Mollusca. Tubuh lunak berlendir, bergerak dengan otot perut, dan bercangkang keras adalah ciri Mollusca, misalnya siput.
 review:
   status: PROPOSED
   decision: D7

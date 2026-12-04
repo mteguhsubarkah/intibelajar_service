@@ -30,14 +30,14 @@ test("chapter set: untried first, one combined, one missed, then the oldest prac
   assert.deepEqual(pickChapterSet([]), []);
 });
 
-test("question source: real exams by name and year, team questions as Soal IntiBelajar with their style", () => {
+test("question source: real exams by name and year, team questions as Soal IntiBelajar without a style label", () => {
   assert.deepEqual(questionSource({ source: "x", exam: { name: "UN SMA", year: 2019, number: 14 } }), { kind: "EXAM", label: "UN SMA 2019 · no. 14" });
-  assert.deepEqual(questionSource({ source: "authored:pilot", note: "Gaya soal UTBK-SNBT (Tes Skolastik); disusun ulang" }), { kind: "AUTHORED", label: "Soal IntiBelajar", style: "Gaya UTBK-SNBT" });
-  assert.deepEqual(questionSource({ source: "authored:pilot", note: "Gaya soal Ujian Nasional SMA (kisi-kisi UN 2015–2019)" }), { kind: "AUTHORED", label: "Soal IntiBelajar", style: "Gaya UN SMA" });
-  assert.deepEqual(questionSource({ source: "authored:pilot", note: "Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-03]; disusun ulang" }), { kind: "AUTHORED", label: "Soal IntiBelajar", style: "Gaya UN SMP" });
-  assert.deepEqual(questionSource({ source: "authored:pilot", note: "Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-03]" }), { kind: "AUTHORED", label: "Soal IntiBelajar", style: "Gaya TKA SMP" });
-  // sumber adaptasi di belakang titik koma tidak mengubah gaya
-  assert.deepEqual(questionSource({ source: "authored:pilot", note: "Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari UN IPA SMP 2013/2014 [IPA14-19]" }), { kind: "AUTHORED", label: "Soal IntiBelajar", style: "Gaya Kurikulum Merdeka" });
+  assert.deepEqual(questionSource({ source: "exam:pilot", note: "Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 [UN12-03]", exam: { name: "UN Matematika SMP", year: 2012, number: 3 } }), { kind: "EXAM", label: "UN Matematika SMP 2012 · no. 3" });
+  assert.deepEqual(questionSource({ source: "exam:pilot", exam: { name: "UN Matematika SMP", year: 2018 } }), { kind: "EXAM", label: "UN Matematika SMP 2018" });
+  assert.deepEqual(questionSource({ source: "exam:pilot", exam: { name: "Prediksi UN IPA SMP", year: 2015, number: 20 } }), { kind: "EXAM", label: "Prediksi UN IPA SMP 2015 · no. 20" });
+  // catatan gaya (internal) tidak lagi menjadi label untuk siswa
+  for (const note of ["Gaya soal UTBK-SNBT (Tes Skolastik); disusun ulang", "Gaya soal Ujian Nasional SMA (kisi-kisi UN 2015–2019)", "Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024)", "Disusun ulang untuk IntiBelajar dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-03]; bukan salinan soal sumber."])
+    assert.deepEqual(questionSource({ source: "authored:pilot", note }), { kind: "AUTHORED", label: "Soal IntiBelajar" });
   assert.deepEqual(questionSource(null), { kind: "AUTHORED", label: "Soal IntiBelajar" });
 });
 

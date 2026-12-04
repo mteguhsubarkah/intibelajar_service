@@ -8,8 +8,11 @@ contextTag: PILOT
 difficulty: 1
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Kumpulan Soal UN Matematika SMP 2010–2018 (Forum MGMP Matematika SMP, 2019) [UNMAT-102]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari Kumpulan Soal UN Matematika SMP 2010–2018 (Forum MGMP Matematika SMP, 2019) [UNMAT-102]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2015
 aliases: []
 concepts:
   - concept: MAT.C26.D.ALJABAR.PERSAMAAN_LINEAR_SATU_VARIABEL
@@ -17,32 +20,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Umur kakak k tahun dan kakak 4 tahun lebih tua daripada adik. Jika jumlah umur kakak dan adik 30 tahun, model matematika yang tepat adalah …
+  prompt: Umur ayah p tahun dan ayah 6 tahun lebih tua dari paman. Jika jumlah umur paman dan ayah 38 tahun, maka model matematika yang tepat adalah ….
   options:
     - id: a
-      label: 2k + 4 = 30
+      label: 2p + 6 = 38
     - id: b
-      label: k + 4 = 30
+      label: 2p − 6 = 38
     - id: c
-      label: 2k − 4 = 30
+      label: p + 6 = 38
     - id: d
-      label: k − 4 = 30
+      label: p − 6 = 38
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: b
   acceptedForms:
-    - 2k − 4 = 30
+    - 2p − 6 = 38
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.ALJABAR.PERSAMAAN_LINEAR_SATU_VARIABEL
   feedback:
-    correct: "Umur adik = k − 4. Jumlah umur: k + (k − 4) = 30, yaitu 2k − 4 = 30."
-    incorrect: "Jawabannya 2k − 4 = 30. Umur adik = k − 4. Jumlah umur: k + (k − 4) = 30, yaitu 2k − 4 = 30."
+    correct: "Umur paman = p − 6. Jumlah umur paman dan ayah: (p − 6) + p = 38, yaitu 2p − 6 = 38."
+    incorrect: "Jawabannya 2p − 6 = 38. Umur paman = p − 6. Jumlah umur paman dan ayah: (p − 6) + p = 38, yaitu 2p − 6 = 38."
 review:
   status: PROPOSED
   decision: D7

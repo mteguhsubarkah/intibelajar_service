@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-103]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-103]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: KIM.C26.D.MATERI.UNSUR_SENYAWA_DAN_CAMPURAN
@@ -24,16 +24,16 @@ body:
     - id: b
       label: (1) dan (2)
     - id: c
-      label: (3) dan (4)
-    - id: d
       label: (1) dan (4)
+    - id: d
+      label: (3) dan (4)
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: c
   acceptedForms:
     - (1) dan (4)
   solutionPaths: []

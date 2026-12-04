@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 1
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN IPA SMP 2015/2016 [IPA16-13]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN IPA SMP/MTs 2015/2016 (Pusat Penilaian Pendidikan, Balitbang Kemendikbud) [IPA16-13]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN IPA SMP
+    year: 2016
+    number: 13
 aliases: []
 concepts:
   - concept: FIS.C26.D.ENERGI.USAHA_DAN_PERUBAHAN_ENERGI
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Kegiatan berikut yang TIDAK melakukan usaha menurut pengertian fisika adalah …
+  prompt: Kegiatan berikut yang tidak melakukan usaha adalah ….
   options:
     - id: a
-      label: menarik koper hingga berpindah 5 m
+      label: seorang kuli memindahkan karung
     - id: b
-      label: mengangkat tas dari lantai ke atas meja
+      label: ibu berjalan ke pasar membawa tas
     - id: c
-      label: mendorong gerobak sampai bergerak
+      label: seorang atlet angkat besi menahan barbel di atas kepala
     - id: d
-      label: mendorong tembok yang tetap diam
+      label: seorang anak mendorong meja belajar sejauh 20 cm
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: c
   acceptedForms:
-    - mendorong tembok yang tetap diam
+    - seorang atlet angkat besi menahan barbel di atas kepala
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.D.ENERGI.USAHA_DAN_PERUBAHAN_ENERGI
   feedback:
-    correct: Usaha W = F × s. Tembok tidak berpindah (s = 0), jadi usahanya nol walaupun ada gaya.
-    incorrect: Jawabannya mendorong tembok yang tetap diam. Usaha W = F × s. Tembok tidak berpindah (s = 0), jadi usahanya nol walaupun ada gaya.
+    correct: Usaha W = F × s. Atlet yang menahan barbel diam di atas kepala memang mengerahkan gaya, tetapi barbelnya tidak berpindah (s = 0), jadi usahanya nol.
+    incorrect: Jawabannya seorang atlet angkat besi menahan barbel di atas kepala. Usaha W = F × s. Atlet yang menahan barbel diam di atas kepala memang mengerahkan gaya, tetapi barbelnya tidak berpindah (s = 0), jadi usahanya nol.
 review:
   status: PROPOSED
   decision: D7

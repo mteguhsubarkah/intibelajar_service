@@ -5,11 +5,15 @@ visibility: PUBLIC_PRACTICE
 origin: AUTHORED
 itemType: MULTIPLE_CHOICE
 contextTag: PILOT
-difficulty: 2
+difficulty: 1
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari prediksi UN IPA SMP 2014/2015 [IPA15-03]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari berkas prediksi ("Bocoran") UN IPA SMP/MTs 2014/2015 dari pak-anang.blogspot.com, bukan naskah UN resmi [IPA15-03]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: Prediksi UN IPA SMP
+    year: 2015
+    number: 3
 aliases: []
 concepts:
   - concept: FIS.C26.D.SUHU.SUHU_DAN_PERPINDAHAN_KALOR
@@ -17,16 +21,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Suhu sebuah benda terukur 45 °C. Jika diukur dengan termometer Fahrenheit, hasilnya …
+  prompt: Suatu benda diukur dengan menggunakan termometer berskala Celsius menunjukkan 35°C, berapa suhu benda tersebut ketika diukur menggunakan termometer berskala Fahrenheit ….
   options:
     - id: a
-      label: 81 °F
+      label: 63°F
     - id: b
-      label: 77 °F
+      label: 67°F
     - id: c
-      label: 113 °F
+      label: 95°F
     - id: d
-      label: 25 °F
+      label: 104°F
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +39,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - 113 °F
+    - 95°F
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.D.SUHU.SUHU_DAN_PERPINDAHAN_KALOR
   feedback:
-    correct: T(°F) = 9/5 × T(°C) + 32 = 9/5 × 45 + 32 = 81 + 32 = 113 °F.
-    incorrect: Jawabannya 113 °F. T(°F) = 9/5 × T(°C) + 32 = 9/5 × 45 + 32 = 81 + 32 = 113 °F.
+    correct: T(°F) = 9/5 × T(°C) + 32 = 9/5 × 35 + 32 = 63 + 32 = 95°F.
+    incorrect: Jawabannya 95°F. T(°F) = 9/5 × T(°C) + 32 = 9/5 × 35 + 32 = 63 + 32 = 95°F.
 review:
   status: PROPOSED
   decision: D7

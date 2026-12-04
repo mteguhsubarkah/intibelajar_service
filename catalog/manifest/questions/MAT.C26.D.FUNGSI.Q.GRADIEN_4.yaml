@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 1
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-16]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-16]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 16
 aliases: []
 concepts:
   - concept: MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Gradien garis 6x − 3y = 12 adalah …
+  prompt: Gradien garis dengan persamaan 4x − 6y = 24 adalah …
   options:
     - id: a
-      label: −2
+      label: 3/2
     - id: b
-      label: ½
+      label: 2/3
     - id: c
-      label: −½
+      label: −2/3
     - id: d
-      label: "2"
+      label: −3/2
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: b
   acceptedForms:
-    - "2"
+    - 2/3
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS
   feedback:
-    correct: "Ubah ke bentuk y = mx + c: 3y = 6x − 12, y = 2x − 4. Gradiennya 2."
-    incorrect: "Jawabannya 2. Ubah ke bentuk y = mx + c: 3y = 6x − 12, y = 2x − 4. Gradiennya 2."
+    correct: "Ubah ke bentuk y = mx + c: 6y = 4x − 24, jadi y = (2/3)x − 4. Gradiennya 2/3."
+    incorrect: "Jawabannya 2/3. Ubah ke bentuk y = mx + c: 6y = 4x − 24, jadi y = (2/3)x − 4. Gradiennya 2/3."
 review:
   status: PROPOSED
   decision: D7

@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari prediksi UN IPA SMP 2014/2015 [IPA15-22]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari berkas prediksi ("Bocoran") UN IPA SMP/MTs 2014/2015 dari pak-anang.blogspot.com, bukan naskah UN resmi [IPA15-22]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: Prediksi UN IPA SMP
+    year: 2015
+    number: 22
 aliases: []
 concepts:
   - concept: BIO.C26.D.KLASIFIKASI.KLASIFIKASI_BERDASARKAN_KARAKTER
@@ -17,32 +21,40 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: "Rina mencatat ciri sebuah tumbuhan: akar serabut, batang beruas, tulang daun sejajar, dan bagian bunga berkelipatan 3. Tumbuhan itu kemungkinan besar adalah …"
+  prompt: |-
+    Perhatikan ciri-ciri tumbuhan berikut!
+    1. Akar serabut
+    2. Batang beruas dan berbuku
+    3. Tulang daun menyirip
+    4. Bagian bunga berjumlah 5 atau kelipatannya
+    5. Biji tidak terbungkus daun buah
+    6. Mengalami pertumbuhan sekunder
+    Berdasarkan ciri-ciri tersebut yang tergolong tumbuhan dikotil adalah ….
   options:
     - id: a
-      label: kacang tanah (dikotil)
+      label: 1, 2 dan 4
     - id: b
-      label: jagung (monokotil)
+      label: 1, 2 dan 6
     - id: c
-      label: pakis haji (Gymnospermae)
+      label: 3, 4 dan 6
     - id: d
-      label: paku sayur (Pteridophyta)
+      label: 3, 4 dan 5
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: c
   acceptedForms:
-    - jagung (monokotil)
+    - 3, 4 dan 6
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.D.KLASIFIKASI.KLASIFIKASI_BERDASARKAN_KARAKTER
   feedback:
-    correct: Akar serabut, tulang daun sejajar, dan bunga berkelipatan 3 adalah ciri tumbuhan monokotil, misalnya jagung.
-    incorrect: Jawabannya jagung (monokotil). Akar serabut, tulang daun sejajar, dan bunga berkelipatan 3 adalah ciri tumbuhan monokotil, misalnya jagung.
+    correct: Dikotil bertulang daun menyirip (3), bagian bunganya berkelipatan 4 atau 5 (4), dan mengalami pertumbuhan sekunder (6). Akar serabut dan batang beruas adalah ciri monokotil, sedangkan biji tidak terbungkus adalah ciri tumbuhan berbiji terbuka.
+    incorrect: Jawabannya 3, 4 dan 6. Dikotil bertulang daun menyirip (3), bagian bunganya berkelipatan 4 atau 5 (4), dan mengalami pertumbuhan sekunder (6). Akar serabut dan batang beruas adalah ciri monokotil, sedangkan biji tidak terbungkus adalah ciri tumbuhan berbiji terbuka.
 review:
   status: PROPOSED
   decision: D7

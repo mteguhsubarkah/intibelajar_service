@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN IPA SMP 2013/2014 [IPA14-06]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN IPA SMP/MTs 2013/2014 (Pusat Penilaian Pendidikan, Balitbang Kemendikbud) [IPA14-06]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN IPA SMP
+    year: 2014
+    number: 6
 aliases: []
 concepts:
   - concept: FIS.C26.D.ENERGI.USAHA_DAN_PERUBAHAN_ENERGI
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Dua sepeda motor bermassa sama. Kecepatan motor A dua kali kecepatan motor B. Perbandingan energi kinetik motor A dan motor B adalah …
+  prompt: "Mobil A dan mobil B memiliki massa yang sama. Kedua mobil bergerak dengan energi kinetik berbeda. Jika energi kinetik mobil A dibanding energi kinetik mobil B, 4 : 9, maka kecepatan mobil A dibanding kecepatan mobil B adalah …."
   options:
     - id: a
-      label: "2 : 1"
+      label: "2 : 3"
     - id: b
-      label: "4 : 1"
+      label: "3 : 2"
     - id: c
-      label: "1 : 2"
+      label: "4 : 9"
     - id: d
-      label: "1 : 4"
+      label: "9 : 4"
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: a
   acceptedForms:
-    - "4 : 1"
+    - "2 : 3"
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.D.ENERGI.USAHA_DAN_PERUBAHAN_ENERGI
   feedback:
-    correct: "Ek = ½mv². Massa sama, jadi Ek sebanding dengan v²: (2)² : 1² = 4 : 1."
-    incorrect: "Jawabannya 4 : 1. Ek = ½mv². Massa sama, jadi Ek sebanding dengan v²: (2)² : 1² = 4 : 1."
+    correct: "Ek = ½mv² dan massanya sama, jadi Ek sebanding dengan v². vA : vB = √4 : √9 = 2 : 3."
+    incorrect: "Jawabannya 2 : 3. Ek = ½mv² dan massanya sama, jadi Ek sebanding dengan v². vA : vB = √4 : √9 = 2 : 3."
 review:
   status: PROPOSED
   decision: D7

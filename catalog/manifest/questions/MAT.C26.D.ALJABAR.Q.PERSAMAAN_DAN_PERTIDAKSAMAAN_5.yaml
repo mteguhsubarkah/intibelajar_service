@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-11]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-11]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 11
 aliases: []
 concepts:
   - concept: MAT.C26.D.ALJABAR.PERSAMAAN_DAN_PERTIDAKSAMAAN
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Himpunan penyelesaian dari 3x − 4 ≤ 5x + 6, dengan x bilangan bulat, adalah …
+  prompt: Himpunan penyelesaian dari −2x − 3 ≥ −5x + 9, untuk x bilangan bulat adalah ….
   options:
     - id: a
-      label: "{…, −7, −6, −5}"
+      label: "{−3, −2, −1, 0, …}"
     - id: b
-      label: "{−4, −3, −2, …}"
+      label: "{−1, 0, 1, 2, …}"
     - id: c
-      label: "{−5, −4, −3, …}"
+      label: "{2, 3, 4, …}"
     - id: d
-      label: "{…, −6, −5, −4}"
+      label: "{4, 5, 6, 7, …}"
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: d
   acceptedForms:
-    - "{−5, −4, −3, …}"
+    - "{4, 5, 6, 7, …}"
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.ALJABAR.PERSAMAAN_DAN_PERTIDAKSAMAAN
   feedback:
-    correct: 3x − 5x ≤ 6 + 4 ⇒ −2x ≤ 10 ⇒ x ≥ −5 (tanda dibalik karena dibagi bilangan negatif). Jadi {−5, −4, −3, …}.
-    incorrect: Jawabannya {−5, −4, −3, …}. 3x − 5x ≤ 6 + 4 ⇒ −2x ≤ 10 ⇒ x ≥ −5 (tanda dibalik karena dibagi bilangan negatif). Jadi {−5, −4, −3, …}.
+    correct: −2x + 5x ≥ 9 + 3, jadi 3x ≥ 12 dan x ≥ 4. Bilangan bulatnya {4, 5, 6, 7, …}.
+    incorrect: Jawabannya {4, 5, 6, 7, …}. −2x + 5x ≥ 9 + 3, jadi 3x ≥ 12 dan x ≥ 4. Bilangan bulatnya {4, 5, 6, 7, …}.
 review:
   status: PROPOSED
   decision: D7

@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-073]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari Bank Soal Matematika SMP "Matematika UN SMP 2008" (SSC, soalmatematikasaya.blogspot.com) [BANK-073]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
@@ -22,9 +22,9 @@ body:
     - id: a
       label: 80 kg
     - id: b
-      label: 78,4 kg
-    - id: c
       label: 392 kg
+    - id: c
+      label: 78,4 kg
     - id: d
       label: 81,6 kg
   hints: []
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: c
   acceptedForms:
     - 78,4 kg
   solutionPaths: []

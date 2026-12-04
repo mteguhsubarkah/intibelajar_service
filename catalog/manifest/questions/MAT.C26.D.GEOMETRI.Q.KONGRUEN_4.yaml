@@ -5,11 +5,15 @@ visibility: PUBLIC_PRACTICE
 origin: AUTHORED
 itemType: MULTIPLE_CHOICE
 contextTag: PILOT
-difficulty: 1
+difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-28]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-28]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 28
 aliases: []
 concepts:
   - concept: MAT.C26.D.GEOMETRI.KONGRUEN_DAN_SEBANGUN
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pada sore hari, tongkat setinggi 1,5 m memiliki bayangan 2 m. Pada saat yang sama, bayangan sebuah menara 24 m. Tinggi menara adalah …
+  prompt: Sebuah tiang yang tingginya 2 m memiliki bayangan 150 cm. Pada saat yang sama bayangan sebuah pohon 12 m. Tinggi pohon tersebut adalah ….
   options:
     - id: a
-      label: 18 m
+      label: 8 m
     - id: b
-      label: 32 m
+      label: 9 m
     - id: c
-      label: 16 m
+      label: 15 m
     - id: d
-      label: 20 m
+      label: 16 m
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: a
+    optionId: d
   acceptedForms:
-    - 18 m
+    - 16 m
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.GEOMETRI.KONGRUEN_DAN_SEBANGUN
   feedback:
-    correct: "Tongkat dan menara membentuk segitiga sebangun: t/24 = 1,5/2, jadi t = 18 m."
-    incorrect: "Jawabannya 18 m. Tongkat dan menara membentuk segitiga sebangun: t/24 = 1,5/2, jadi t = 18 m."
+    correct: "Pada saat yang sama, perbandingan tinggi dan bayangan sama: 2 m : 1,5 m = t : 12 m, jadi t = 2 × 12 : 1,5 = 16 m."
+    incorrect: "Jawabannya 16 m. Pada saat yang sama, perbandingan tinggi dan bayangan sama: 2 m : 1,5 m = t : 12 m, jadi t = 2 × 12 : 1,5 = 16 m."
 review:
   status: PROPOSED
   decision: D7

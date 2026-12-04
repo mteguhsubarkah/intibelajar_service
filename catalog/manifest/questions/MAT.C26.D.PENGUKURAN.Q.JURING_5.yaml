@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-127]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari Bank Soal Matematika SMP "Matematika UN SMP 2008" (SSC, soalmatematikasaya.blogspot.com) [BANK-127]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.PENGUKURAN.BUSUR_DAN_JURING_LINGKARAN
@@ -22,18 +22,18 @@ body:
     - id: a
       label: 22 cm
     - id: b
-      label: 44 cm
-    - id: c
-      label: 5,5 cm
-    - id: d
       label: 11 cm
+    - id: c
+      label: 44 cm
+    - id: d
+      label: 5,5 cm
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: b
   acceptedForms:
     - 11 cm
   solutionPaths: []

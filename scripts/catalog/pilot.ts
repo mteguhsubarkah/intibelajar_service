@@ -55,9 +55,13 @@ const SOURCE: Record<NonNullable<PilotQuestion['src']>, string> = {
   UN: 'Gaya soal Ujian Nasional SMA (kisi-kisi UN 2015–2019)',
   SNBT: 'Gaya soal UTBK-SNBT (Tes Skolastik dan Literasi)',
   KM: 'Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024)',
-  UNSMP: 'Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019)',
-  TKA: 'Gaya soal Tes Kemampuan Akademik (TKA) SMP',
 };
+// Catatan asal soal (internal, tidak tampil ke siswa). Soal ujian asli membawa `exam` sehingga siswa melihat label
+// ujiannya; soal yang disusun ulang dari butir sumber tampil sebagai "Soal IntiBelajar".
+const provenance = (q: PilotQuestion): Question['provenance'] =>
+  q.exam ? { source: 'exam:pilot', note: `Soal asli dari ${q.from ?? q.exam.name}; teks dan opsi apa adanya, hanya salah ketik dirapikan.`, exam: q.exam }
+  : q.from ? { source: 'authored:pilot', note: `Disusun ulang untuk IntiBelajar dari ${q.from}; bukan salinan soal sumber.` }
+  : { source: 'authored:pilot', note: `${SOURCE[q.src ?? 'UN']}; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.` };
 
 function question(topic: string, concept: string, key: string, n: number, q: PilotQuestion, resolve: (ref: string) => string = c => c): Question {
   if (q.o.length < 2 || q.o.length > 5 || q.a < 0 || q.a >= q.o.length) throw new Error(`${topic} ${key} soal ${n}: opsi/kunci tidak valid`);
@@ -67,7 +71,7 @@ function question(topic: string, concept: string, key: string, n: number, q: Pil
   return {
     schemaVersion: 1, code, familyCode: `${topic}.F.${key}_${n}`, visibility: 'PUBLIC_PRACTICE', origin: 'AUTHORED',
     itemType: 'MULTIPLE_CHOICE', contextTag: 'PILOT', difficulty: q.d ?? 2, estimatedMinutes: q.min ?? 2,
-    provenance: { source: 'authored:pilot', note: `${SOURCE[q.src ?? 'UN']}; ${q.from ? `diadaptasi dari ${q.from}; ` : ''}disusun ulang untuk IntiBelajar, bukan salinan soal resmi.` },
+    provenance: provenance(q),
     aliases: [],
     concepts: all.map(c => ({ concept: c, role: 'PRIMARY' as const, assessable: true })),
     body: { schemaVersion: 1, prompt: q.p, options: q.o.map((label, i) => ({ id: OPTION_IDS[i]!, label })), hints: [], answerFormat: 'OPTION' },

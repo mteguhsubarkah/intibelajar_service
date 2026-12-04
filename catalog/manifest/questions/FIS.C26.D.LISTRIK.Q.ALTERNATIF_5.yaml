@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-191]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-191]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: FIS.C26.D.LISTRIK.SUMBER_ENERGI_ALTERNATIF
@@ -24,16 +24,16 @@ body:
     - id: b
       label: (2), (3), dan (4)
     - id: c
-      label: (1), (2), dan (4)
-    - id: d
       label: (1), (3), dan (4)
+    - id: d
+      label: (1), (2), dan (4)
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: d
   acceptedForms:
     - (1), (2), dan (4)
   solutionPaths: []

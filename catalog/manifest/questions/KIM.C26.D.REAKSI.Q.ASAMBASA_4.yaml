@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN IPA SMP 2013/2014 [IPA14-19]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN IPA SMP/MTs 2013/2014 (Pusat Penilaian Pendidikan, Balitbang Kemendikbud) [IPA14-19]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN IPA SMP
+    year: 2014
+    number: 19
 aliases: []
 concepts:
   - concept: KIM.C26.D.REAKSI.ASAM_BASA_DAN_INDIKATOR
@@ -17,32 +21,39 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: "Hasil uji empat larutan dengan kertas lakmus: P (lakmus merah menjadi biru, lakmus biru tetap biru), Q (lakmus merah tetap merah, lakmus biru menjadi merah), R (keduanya tidak berubah), S (lakmus merah tetap merah, lakmus biru menjadi merah). Larutan yang bersifat asam adalah …"
+  prompt: |-
+    Perhatikan tabel berikut!
+    No | Larutan | Indikator Lakmus | Perubahan warna
+    (1) | A | Biru | Biru
+    (2) | B | Merah | Merah
+    (3) | C | Merah | Biru
+    (4) | D | Biru | Merah
+    Pasangan larutan yang bersifat asam adalah nomor ….
   options:
     - id: a
-      label: Q dan S
+      label: (1) dan (2)
     - id: b
-      label: P dan R
+      label: (1) dan (3)
     - id: c
-      label: P dan Q
+      label: (2) dan (3)
     - id: d
-      label: R dan S
+      label: (2) dan (4)
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: a
+    optionId: d
   acceptedForms:
-    - Q dan S
+    - (2) dan (4)
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.D.REAKSI.ASAM_BASA_DAN_INDIKATOR
   feedback:
-    correct: Asam mengubah lakmus biru menjadi merah (Q dan S). P bersifat basa dan R netral.
-    incorrect: Jawabannya Q dan S. Asam mengubah lakmus biru menjadi merah (Q dan S). P bersifat basa dan R netral.
+    correct: Larutan asam mengubah lakmus biru menjadi merah dan tidak mengubah lakmus merah. Itu terjadi pada larutan B (2) dan D (4).
+    incorrect: Jawabannya (2) dan (4). Larutan asam mengubah lakmus biru menjadi merah dan tidak mengubah lakmus merah. Itu terjadi pada larutan B (2) dan D (4).
 review:
   status: PROPOSED
   decision: D7

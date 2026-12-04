@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-08]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-08]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.FUNGSI.SISTEM_PERSAMAAN_LINEAR
@@ -20,20 +20,20 @@ body:
   prompt: Di koperasi, 3 pulpen dan 2 buku seharga Rp19.000, sedangkan 1 pulpen dan 4 buku seharga Rp23.000. Harga satu buku adalah …
   options:
     - id: a
-      label: Rp5.000
-    - id: b
       label: Rp3.000
-    - id: c
+    - id: b
       label: Rp4.000
-    - id: d
+    - id: c
       label: Rp6.000
+    - id: d
+      label: Rp5.000
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: a
+    optionId: d
   acceptedForms:
     - Rp5.000
   solutionPaths: []

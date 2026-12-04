@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-079]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari Bank Soal Matematika SMP "Matematika UN SMP 2008" (SSC, soalmatematikasaya.blogspot.com) [BANK-079]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT
@@ -20,20 +20,20 @@ body:
   prompt: Dua garis sejajar dipotong sebuah garis lain. Dua sudut dalam berseberangan besarnya (3x + 10)° dan (5x − 30)°. Nilai x adalah …
   options:
     - id: a
-      label: "20"
-    - id: b
       label: "25"
-    - id: c
+    - id: b
       label: "15"
-    - id: d
+    - id: c
       label: "10"
+    - id: d
+      label: "20"
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: a
+    optionId: d
   acceptedForms:
     - "20"
   solutionPaths: []

@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-21]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-21]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.PENGUKURAN.JARING_JARING_DAN_LUAS_PERMUKAAN
@@ -24,16 +24,16 @@ body:
     - id: b
       label: 450 cm²
     - id: c
-      label: 486 cm²
-    - id: d
       label: 270 cm²
+    - id: d
+      label: 486 cm²
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: c
   acceptedForms:
     - 270 cm²
   solutionPaths: []
