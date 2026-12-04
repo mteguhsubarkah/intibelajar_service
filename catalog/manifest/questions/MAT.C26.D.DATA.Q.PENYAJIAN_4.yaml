@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-38]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-38]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.DATA.PENYAJIAN_DATA_DENGAN_DIAGRAM
@@ -22,18 +22,18 @@ body:
     - id: a
       label: 60 siswa
     - id: b
-      label: 90 siswa
-    - id: c
-      label: 75 siswa
-    - id: d
       label: 45 siswa
+    - id: c
+      label: 90 siswa
+    - id: d
+      label: 75 siswa
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: b
   acceptedForms:
     - 45 siswa
   solutionPaths: []

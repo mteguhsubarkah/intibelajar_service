@@ -1399,6 +1399,31 @@
             "note": {
               "type": "string",
               "maxLength": 400
+            },
+            "exam": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "year"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 2,
+                  "maxLength": 80
+                },
+                "year": {
+                  "type": "integer",
+                  "minimum": 1990,
+                  "maximum": 2100
+                },
+                "number": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 200
+                }
+              }
             }
           }
         },

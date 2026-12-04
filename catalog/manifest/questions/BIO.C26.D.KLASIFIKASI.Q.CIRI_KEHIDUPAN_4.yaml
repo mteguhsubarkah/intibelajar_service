@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-024]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-024]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: BIO.C26.D.KLASIFIKASI.CIRI_KEHIDUPAN
@@ -22,9 +22,9 @@ body:
     - id: a
       label: daun putri malu menutup saat disentuh
     - id: b
-      label: biji kacang hijau berkecambah
-    - id: c
       label: ikan paus muncul ke permukaan secara berkala untuk mengambil udara
+    - id: c
+      label: biji kacang hijau berkecambah
     - id: d
       label: kucing melahirkan anak
   hints: []
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: b
   acceptedForms:
     - ikan paus muncul ke permukaan secara berkala untuk mengambil udara
   solutionPaths: []

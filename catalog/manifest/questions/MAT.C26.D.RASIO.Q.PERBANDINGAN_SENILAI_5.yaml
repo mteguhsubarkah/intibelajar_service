@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-075]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari Bank Soal Matematika SMP "Matematika UN SMP 2008" (SSC, soalmatematikasaya.blogspot.com) [BANK-075]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.RASIO.PERBANDINGAN_SENILAI
@@ -22,9 +22,9 @@ body:
     - id: a
       label: Rp54.000
     - id: b
-      label: Rp58.500
-    - id: c
       label: Rp63.000
+    - id: c
+      label: Rp58.500
     - id: d
       label: Rp72.000
   hints: []
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: b
   acceptedForms:
     - Rp63.000
   solutionPaths: []

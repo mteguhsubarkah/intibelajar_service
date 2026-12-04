@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-171]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari Bank Soal Matematika SMP "Matematika UN SMP 2008" (SSC, soalmatematikasaya.blogspot.com) [BANK-171]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.PENGUKURAN.TRANSFORMASI_KOORDINAT
@@ -20,9 +20,9 @@ body:
   prompt: Titik P(2, 5) dirotasi 90° berlawanan arah jarum jam dengan pusat O(0, 0). Koordinat bayangannya adalah …
   options:
     - id: a
-      label: (−5, 2)
-    - id: b
       label: (5, −2)
+    - id: b
+      label: (−5, 2)
     - id: c
       label: (−2, −5)
     - id: d
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: a
+    optionId: b
   acceptedForms:
     - (−5, 2)
   solutionPaths: []

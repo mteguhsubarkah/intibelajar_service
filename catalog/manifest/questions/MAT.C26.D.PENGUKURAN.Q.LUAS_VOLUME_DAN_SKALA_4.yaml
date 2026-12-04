@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-31]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-31]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 31
 aliases: []
 concepts:
   - concept: MAT.C26.D.PENGUKURAN.LUAS_VOLUME_DAN_SKALA
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Sebuah kerucut memiliki diameter alas 14 cm dan tinggi 15 cm. Volume kerucut adalah … (π = 22/7)
+  prompt: Tinggi sebuah kerucut 30 cm dan diameter alasnya 21 cm, dengan π = 22/7. Volume kerucut itu adalah ….
   options:
     - id: a
-      label: 2.310 cm³
+      label: 16.860 cm³
     - id: b
-      label: 770 cm³
+      label: 10.395 cm³
     - id: c
-      label: 1.540 cm³
+      label: 6.930 cm³
     - id: d
-      label: 385 cm³
+      label: 3.465 cm³
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: d
   acceptedForms:
-    - 770 cm³
+    - 3.465 cm³
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.PENGUKURAN.LUAS_VOLUME_DAN_SKALA
   feedback:
-    correct: r = 7 cm. V = ⅓ × 22/7 × 7² × 15 = ⅓ × 154 × 15 = 770 cm³.
-    incorrect: Jawabannya 770 cm³. r = 7 cm. V = ⅓ × 22/7 × 7² × 15 = ⅓ × 154 × 15 = 770 cm³.
+    correct: "r = 21 : 2 = 10,5 cm. V = ⅓ × 22/7 × 10,5 × 10,5 × 30 = 3.465 cm³."
+    incorrect: "Jawabannya 3.465 cm³. r = 21 : 2 = 10,5 cm. V = ⅓ × 22/7 × 10,5 × 10,5 × 30 = 3.465 cm³."
 review:
   status: PROPOSED
   decision: D7

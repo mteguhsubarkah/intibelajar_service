@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-176]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari Bank Soal Matematika SMP "Matematika UN SMP 2008" (SSC, soalmatematikasaya.blogspot.com) [BANK-176]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
@@ -22,18 +22,18 @@ body:
     - id: a
       label: 41 kg
     - id: b
-      label: 50 kg
-    - id: c
       label: 45 kg
-    - id: d
+    - id: c
       label: 49 kg
+    - id: d
+      label: 50 kg
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: d
   acceptedForms:
     - 50 kg
   solutionPaths: []

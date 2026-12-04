@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-047]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari Bank Soal Matematika SMP "Matematika UN SMP 2008" (SSC, soalmatematikasaya.blogspot.com) [BANK-047]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
@@ -24,16 +24,16 @@ body:
     - id: b
       label: x − 2y − 4 = 0
     - id: c
-      label: x + 2y + 4 = 0
-    - id: d
       label: x + 2y = 0
+    - id: d
+      label: x + 2y + 4 = 0
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: c
   acceptedForms:
     - x + 2y = 0
   solutionPaths: []

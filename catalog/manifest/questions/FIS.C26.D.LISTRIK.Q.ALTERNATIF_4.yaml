@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-185]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-185]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: FIS.C26.D.LISTRIK.SUMBER_ENERGI_ALTERNATIF
@@ -20,9 +20,9 @@ body:
   prompt: Pembangkit listrik tenaga gelombang laut belum banyak dibangun. Salah satu kelemahannya adalah …
   options:
     - id: a
-      label: daya yang dihasilkan bergantung pada gelombang yang tidak selalu stabil
-    - id: b
       label: menghasilkan banyak gas rumah kaca
+    - id: b
+      label: daya yang dihasilkan bergantung pada gelombang yang tidak selalu stabil
     - id: c
       label: bahan bakarnya akan habis
     - id: d
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: a
+    optionId: b
   acceptedForms:
     - daya yang dihasilkan bergantung pada gelombang yang tidak selalu stabil
   solutionPaths: []

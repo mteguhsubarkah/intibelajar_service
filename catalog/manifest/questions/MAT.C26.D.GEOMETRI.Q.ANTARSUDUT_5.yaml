@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-15]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-15]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT
@@ -20,11 +20,11 @@ body:
   prompt: Dua sudut saling berpenyiku. Jika salah satu sudut besarnya 34°, besar sudut yang lain adalah …
   options:
     - id: a
-      label: 146°
-    - id: b
-      label: 34°
-    - id: c
       label: 56°
+    - id: b
+      label: 146°
+    - id: c
+      label: 34°
     - id: d
       label: 66°
   hints: []
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: a
   acceptedForms:
     - 56°
   solutionPaths: []

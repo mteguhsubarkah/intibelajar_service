@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-19]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-19]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.PENGUKURAN.TRANSFORMASI_KOORDINAT
@@ -22,9 +22,9 @@ body:
     - id: a
       label: (8, 2)
     - id: b
-      label: (−2, −6)
-    - id: c
       label: (−2, 2)
+    - id: c
+      label: (−2, −6)
     - id: d
       label: (8, −6)
   hints: []
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: b
   acceptedForms:
     - (−2, 2)
   solutionPaths: []

@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-36]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-36]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 36
 aliases: []
 concepts:
   - concept: MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Rata-rata nilai 20 siswa putri adalah 78 dan rata-rata nilai 30 siswa putra adalah 72. Rata-rata nilai seluruh siswa adalah …
+  prompt: Nilai rata-rata 24 siswa wanita adalah 70, sedangkan rata-rata nilai 16 siswa pria adalah 80. Nilai rata-rata keseluruhan siswa tersebut adalah ….
   options:
     - id: a
-      label: "75"
-    - id: b
       label: "74"
+    - id: b
+      label: "75"
     - id: c
-      label: 75,6
+      label: "76"
     - id: d
-      label: 74,4
+      label: "78"
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: a
   acceptedForms:
-    - 74,4
+    - "74"
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
   feedback:
-    correct: "Jumlah nilai = 20 × 78 + 30 × 72 = 1.560 + 2.160 = 3.720. Rata-rata = 3.720 : 50 = 74,4."
-    incorrect: "Jawabannya 74,4. Jumlah nilai = 20 × 78 + 30 × 72 = 1.560 + 2.160 = 3.720. Rata-rata = 3.720 : 50 = 74,4."
+    correct: "Jumlah nilai = 24 × 70 + 16 × 80 = 1.680 + 1.280 = 2.960. Rata-rata = 2.960 : 40 = 74."
+    incorrect: "Jawabannya 74. Jumlah nilai = 24 × 70 + 16 × 80 = 1.680 + 1.280 = 2.960. Rata-rata = 2.960 : 40 = 74."
 review:
   status: PROPOSED
   decision: D7

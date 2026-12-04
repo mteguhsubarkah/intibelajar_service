@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-28]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-28]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.DATA.PELUANG_DAN_FREKUENSI_RELATIF
@@ -20,20 +20,20 @@ body:
   prompt: Dari 400 bibit yang ditanam, 60 bibit tidak tumbuh. Jika ditanam 1.000 bibit dengan kondisi yang sama, perkiraan banyak bibit yang tidak tumbuh adalah …
   options:
     - id: a
-      label: 60 bibit
-    - id: b
-      label: 340 bibit
-    - id: c
-      label: 850 bibit
-    - id: d
       label: 150 bibit
+    - id: b
+      label: 60 bibit
+    - id: c
+      label: 340 bibit
+    - id: d
+      label: 850 bibit
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: a
   acceptedForms:
     - 150 bibit
   solutionPaths: []

@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-09]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-09]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.ALJABAR.POLA_DAN_BENTUK_EKUIVALEN
@@ -22,9 +22,9 @@ body:
     - id: a
       label: "36"
     - id: b
-      label: "48"
-    - id: c
       label: "42"
+    - id: c
+      label: "48"
     - id: d
       label: "56"
   hints: []
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: c
   acceptedForms:
     - "48"
   solutionPaths: []

@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-13]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-13]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 13
 aliases: []
 concepts:
   - concept: MAT.C26.D.FUNGSI.HIMPUNAN_DAN_DIAGRAM_VENN
@@ -17,16 +21,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Dari 60 siswa, 35 siswa mengikuti pramuka, 28 siswa mengikuti PMR, dan 9 siswa tidak mengikuti keduanya. Banyak siswa yang mengikuti keduanya adalah …
+  prompt: Perhimpunan pengrajin beranggota 73 orang, 42 orang memproduksi anyaman rotan dan 37 orang memproduksi anyaman rotan dan anyaman bambu. Banyak orang yang hanya memproduksi anyaman bambu adalah …. orang.
   options:
     - id: a
-      label: 12 siswa
+      label: "31"
     - id: b
-      label: 3 siswa
+      label: "36"
     - id: c
-      label: 9 siswa
+      label: "42"
     - id: d
-      label: 21 siswa
+      label: "68"
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +39,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - 12 siswa
+    - "31"
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.FUNGSI.HIMPUNAN_DAN_DIAGRAM_VENN
   feedback:
-    correct: Siswa yang ikut minimal satu kegiatan = 60 − 9 = 51. Yang ikut keduanya = 35 + 28 − 51 = 12 siswa.
-    incorrect: Jawabannya 12 siswa. Siswa yang ikut minimal satu kegiatan = 60 − 9 = 51. Yang ikut keduanya = 35 + 28 − 51 = 12 siswa.
+    correct: Setiap anggota memproduksi anyaman rotan atau bambu. Yang memproduksi rotan (termasuk yang membuat keduanya) ada 42 orang, jadi yang hanya membuat anyaman bambu = 73 − 42 = 31 orang.
+    incorrect: Jawabannya 31. Setiap anggota memproduksi anyaman rotan atau bambu. Yang memproduksi rotan (termasuk yang membuat keduanya) ada 42 orang, jadi yang hanya membuat anyaman bambu = 73 − 42 = 31 orang.
 review:
   status: PROPOSED
   decision: D7

@@ -5,11 +5,15 @@ visibility: PUBLIC_PRACTICE
 origin: AUTHORED
 itemType: MULTIPLE_CHOICE
 contextTag: PILOT
-difficulty: 2
+difficulty: 1
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-05]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-05]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 5
 aliases: []
 concepts:
   - concept: MAT.C26.D.BILANGAN.PANGKAT_AKAR_DAN_NOTASI_ILMIAH
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Hasil dari √12 × √6 adalah …
+  prompt: Hasil dari √8 × √3 adalah ….
   options:
     - id: a
-      label: 3√2
-    - id: b
-      label: 6√3
-    - id: c
       label: 2√6
+    - id: b
+      label: 2√8
+    - id: c
+      label: 3√6
     - id: d
-      label: 6√2
+      label: 4√6
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: a
   acceptedForms:
-    - 6√2
+    - 2√6
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.BILANGAN.PANGKAT_AKAR_DAN_NOTASI_ILMIAH
   feedback:
-    correct: √12 × √6 = √72 = √(36 × 2) = 6√2.
-    incorrect: Jawabannya 6√2. √12 × √6 = √72 = √(36 × 2) = 6√2.
+    correct: √8 × √3 = √24 = √(4 × 6) = 2√6.
+    incorrect: Jawabannya 2√6. √8 × √3 = √24 = √(4 × 6) = 2√6.
 review:
   status: PROPOSED
   decision: D7

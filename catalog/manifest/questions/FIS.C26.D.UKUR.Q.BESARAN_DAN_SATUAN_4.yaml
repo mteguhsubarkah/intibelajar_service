@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-004]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-004]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: FIS.C26.D.UKUR.BESARAN_DAN_SATUAN
@@ -20,11 +20,11 @@ body:
   prompt: Kelompok berikut yang semuanya besaran pokok dengan satuan SI yang benar adalah …
   options:
     - id: a
-      label: massa (kg), waktu (s), suhu (K)
-    - id: b
       label: massa (kg), kecepatan (m/s), waktu (s)
-    - id: c
+    - id: b
       label: panjang (cm), suhu (°C), kuat arus (A)
+    - id: c
+      label: massa (kg), waktu (s), suhu (K)
     - id: d
       label: gaya (N), panjang (m), waktu (s)
   hints: []
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: a
+    optionId: c
   acceptedForms:
     - massa (kg), waktu (s), suhu (K)
   solutionPaths: []

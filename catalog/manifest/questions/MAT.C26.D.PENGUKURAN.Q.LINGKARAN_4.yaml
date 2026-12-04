@@ -8,8 +8,11 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Kumpulan Soal UN Matematika SMP 2010–2018 (Forum MGMP Matematika SMP, 2019) [UNMAT-220]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari Kumpulan Soal UN Matematika SMP 2010–2018 (Forum MGMP Matematika SMP, 2019) [UNMAT-220]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2017
 aliases: []
 concepts:
   - concept: MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN
@@ -17,32 +20,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Keliling sebuah lingkaran 44 cm. Luas lingkaran tersebut adalah … (π = 22/7)
+  prompt: Keliling sebuah lingkaran adalah 66 dm. Luas lingkaran tersebut adalah …. (π = 22/7)
   options:
     - id: a
-      label: 616 cm²
+      label: 314,0 dm²
     - id: b
-      label: 88 cm²
+      label: 346,5 dm²
     - id: c
-      label: 308 cm²
+      label: 628,0 dm²
     - id: d
-      label: 154 cm²
+      label: 693,0 dm²
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: b
   acceptedForms:
-    - 154 cm²
+    - 346,5 dm²
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN
   feedback:
-    correct: K = 2πr ⇒ 44 = 2 × 22/7 × r ⇒ r = 7 cm. L = 22/7 × 7² = 154 cm².
-    incorrect: Jawabannya 154 cm². K = 2πr ⇒ 44 = 2 × 22/7 × r ⇒ r = 7 cm. L = 22/7 × 7² = 154 cm².
+    correct: "K = 2πr: 66 = 2 × 22/7 × r, jadi r = 10,5 dm. L = πr² = 22/7 × 10,5 × 10,5 = 346,5 dm²."
+    incorrect: "Jawabannya 346,5 dm². K = 2πr: 66 = 2 × 22/7 × r, jadi r = 10,5 dm. L = πr² = 22/7 × 10,5 × 10,5 = 346,5 dm²."
 review:
   status: PROPOSED
   decision: D7

@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Tes Kemampuan Akademik (TKA) SMP; diadaptasi dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-03]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-03]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.RASIO.PERBANDINGAN_BERBALIK_NILAI
@@ -24,16 +24,16 @@ body:
     - id: b
       label: 16 tukang
     - id: c
-      label: 12 tukang
-    - id: d
       label: 4 tukang
+    - id: d
+      label: 12 tukang
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: d
   acceptedForms:
     - 12 tukang
   solutionPaths: []

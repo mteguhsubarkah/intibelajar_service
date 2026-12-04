@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-32]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-32]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 32
 aliases: []
 concepts:
   - concept: MAT.C26.D.PENGUKURAN.LUAS_VOLUME_DAN_SKALA
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Bola terbesar dimasukkan ke dalam kubus berusuk 12 cm. Volume bola tersebut adalah … (π = 3,14)
+  prompt: Volume bola terbesar yang dapat dimasukkan ke dalam dus berbentuk kubus dengan panjang rusuk 18 cm adalah …. cm³.
   options:
     - id: a
-      label: 7.234,56 cm³
+      label: 1296π
     - id: b
-      label: 452,16 cm³
+      label: 972π
     - id: c
-      label: 1.728 cm³
+      label: 468π
     - id: d
-      label: 904,32 cm³
+      label: 324π
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: b
   acceptedForms:
-    - 904,32 cm³
+    - 972π
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.PENGUKURAN.LUAS_VOLUME_DAN_SKALA
   feedback:
-    correct: Diameter bola terbesar sama dengan rusuk kubus, jadi r = 6 cm. V = 4/3 × 3,14 × 6³ = 904,32 cm³.
-    incorrect: Jawabannya 904,32 cm³. Diameter bola terbesar sama dengan rusuk kubus, jadi r = 6 cm. V = 4/3 × 3,14 × 6³ = 904,32 cm³.
+    correct: Diameter bola terbesar sama dengan rusuk kubus, jadi r = 9 cm. V = 4/3 × π × 9³ = 4/3 × 729π = 972π cm³.
+    incorrect: Jawabannya 972π. Diameter bola terbesar sama dengan rusuk kubus, jadi r = 9 cm. V = 4/3 × π × 9³ = 4/3 × 729π = 972π cm³.
 review:
   status: PROPOSED
   decision: D7

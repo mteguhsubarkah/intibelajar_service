@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-03]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-03]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 3
 aliases: []
 concepts:
   - concept: MAT.C26.D.RASIO.PERBANDINGAN_SENILAI
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: "Perbandingan kelereng Doni dan Edo 4 : 7. Selisih kelereng mereka 24 butir. Jumlah kelereng mereka adalah …"
+  prompt: "Uang adik berbanding uang kakak 3 : 5. Jika selisih uang keduanya Rp 180.000,00, maka jumlah uang kakak dan adik adalah …."
   options:
     - id: a
-      label: 88 butir
+      label: Rp 288.000,00
     - id: b
-      label: 56 butir
+      label: Rp 300.000,00
     - id: c
-      label: 32 butir
+      label: Rp 480.000,00
     - id: d
-      label: 96 butir
+      label: Rp 720.000,00
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: a
+    optionId: d
   acceptedForms:
-    - 88 butir
+    - Rp 720.000,00
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.RASIO.PERBANDINGAN_SENILAI
   feedback:
-    correct: Selisih 7 − 4 = 3 bagian = 24 butir, jadi 1 bagian = 8 butir. Jumlah = 11 bagian = 88 butir.
-    incorrect: Jawabannya 88 butir. Selisih 7 − 4 = 3 bagian = 24 butir, jadi 1 bagian = 8 butir. Jumlah = 11 bagian = 88 butir.
+    correct: Selisih 5 − 3 = 2 bagian = Rp180.000, jadi 1 bagian = Rp90.000. Jumlah uang = 3 + 5 = 8 bagian = Rp720.000.
+    incorrect: Jawabannya Rp 720.000,00. Selisih 5 − 3 = 2 bagian = Rp180.000, jadi 1 bagian = Rp90.000. Jumlah uang = 3 + 5 = 8 bagian = Rp720.000.
 review:
   status: PROPOSED
   decision: D7

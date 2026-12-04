@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-06]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-06]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 6
 aliases: []
 concepts:
   - concept: MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Andi menabung Rp2.000.000 di bank dengan bunga tunggal 12% per tahun. Tabungannya menjadi Rp2.160.000 setelah …
+  prompt: Rudi menabung di bank sebesar Rp 1.400.000,00. Bank memberi suku bunga tunggal sebesar 15%. Saat diambil, tabungan Rudi sebesar Rp 1.522.500,00, maka lama Rudi menabung adalah …. bulan.
   options:
     - id: a
-      label: 6 bulan
+      label: "6"
     - id: b
-      label: 9 bulan
+      label: "7"
     - id: c
-      label: 12 bulan
+      label: "8"
     - id: d
-      label: 8 bulan
+      label: "9"
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: b
   acceptedForms:
-    - 8 bulan
+    - "7"
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
   feedback:
-    correct: "Bunga sebulan = 12% × 2.000.000 : 12 = Rp20.000. Bunga yang diterima Rp160.000, jadi lamanya 160.000 : 20.000 = 8 bulan."
-    incorrect: "Jawabannya 8 bulan. Bunga sebulan = 12% × 2.000.000 : 12 = Rp20.000. Bunga yang diterima Rp160.000, jadi lamanya 160.000 : 20.000 = 8 bulan."
+    correct: "Bunga yang diterima 1.522.500 − 1.400.000 = Rp122.500. Bunga setahun 15% × 1.400.000 = Rp210.000, jadi sebulan Rp17.500. Lama menabung = 122.500 : 17.500 = 7 bulan."
+    incorrect: "Jawabannya 7. Bunga yang diterima 1.522.500 − 1.400.000 = Rp122.500. Bunga setahun 15% × 1.400.000 = Rp210.000, jadi sebulan Rp17.500. Lama menabung = 122.500 : 17.500 = 7 bulan."
 review:
   status: PROPOSED
   decision: D7

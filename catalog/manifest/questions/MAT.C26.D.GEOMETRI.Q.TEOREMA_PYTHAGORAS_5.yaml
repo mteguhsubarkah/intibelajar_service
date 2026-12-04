@@ -5,11 +5,15 @@ visibility: PUBLIC_PRACTICE
 origin: AUTHORED
 itemType: MULTIPLE_CHOICE
 contextTag: PILOT
-difficulty: 3
+difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-18]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-18]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 18
 aliases: []
 concepts:
   - concept: MAT.C26.D.GEOMETRI.TEOREMA_PYTHAGORAS
@@ -17,16 +21,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Sebuah belah ketupat memiliki keliling 52 cm dan panjang salah satu diagonalnya 24 cm. Luas belah ketupat itu adalah …
+  prompt: Diketahui keliling belahketupat 100 cm dan panjang salah satu diagonalnya 48 cm. Luas belahketupat tersebut adalah ….
   options:
     - id: a
-      label: 120 cm²
+      label: 336 cm²
     - id: b
-      label: 240 cm²
+      label: 600 cm²
     - id: c
-      label: 156 cm²
+      label: 672 cm²
     - id: d
-      label: 312 cm²
+      label: 1.008 cm²
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +39,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - 120 cm²
+    - 336 cm²
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.GEOMETRI.TEOREMA_PYTHAGORAS
   feedback:
-    correct: "Sisi = 52 : 4 = 13 cm. Setengah diagonal 12 cm, setengah diagonal lain = √(13² − 12²) = 5 cm, jadi diagonalnya 10 cm. Luas = 24 × 10 : 2 = 120 cm²."
-    incorrect: "Jawabannya 120 cm². Sisi = 52 : 4 = 13 cm. Setengah diagonal 12 cm, setengah diagonal lain = √(13² − 12²) = 5 cm, jadi diagonalnya 10 cm. Luas = 24 × 10 : 2 = 120 cm²."
+    correct: "Sisi = 100 : 4 = 25 cm. Setengah diagonal yang diketahui 24 cm, jadi setengah diagonal lainnya √(25² − 24²) = 7 cm dan diagonalnya 14 cm. Luas = ½ × 48 × 14 = 336 cm²."
+    incorrect: "Jawabannya 336 cm². Sisi = 100 : 4 = 25 cm. Setengah diagonal yang diketahui 24 cm, jadi setengah diagonal lainnya √(25² − 24²) = 7 cm dan diagonalnya 14 cm. Luas = ½ × 48 × 14 = 336 cm²."
 review:
   status: PROPOSED
   decision: D7

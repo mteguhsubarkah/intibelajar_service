@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-02]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-02]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 2
 aliases: []
 concepts:
   - concept: MAT.C26.D.BILANGAN.OPERASI_PECAHAN
@@ -17,32 +21,32 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: "Hasil dari 2½ : 1¼ + ⅓ adalah …"
+  prompt: "Hasil dari 1¾ : 2¼ + 1⅓ adalah …."
   options:
     - id: a
-      label: 1⅔
+      label: 2 1/18
     - id: b
-      label: 3⅓
+      label: 2 1/9
     - id: c
-      label: "2"
+      label: 2 2/3
     - id: d
-      label: 2⅓
+      label: 3 19/36
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: d
+    optionId: b
   acceptedForms:
-    - 2⅓
+    - 2 1/9
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.BILANGAN.OPERASI_PECAHAN
   feedback:
-    correct: "Kerjakan pembagian dulu: 2½ : 1¼ = 5/2 × 4/5 = 2. Lalu 2 + ⅓ = 2⅓."
-    incorrect: "Jawabannya 2⅓. Kerjakan pembagian dulu: 2½ : 1¼ = 5/2 × 4/5 = 2. Lalu 2 + ⅓ = 2⅓."
+    correct: "Kerjakan pembagian dulu: 1¾ : 2¼ = 7/4 × 4/9 = 7/9. Lalu 7/9 + 1⅓ = 7/9 + 12/9 = 19/9 = 2 1/9."
+    incorrect: "Jawabannya 2 1/9. Kerjakan pembagian dulu: 1¾ : 2¼ = 7/4 × 4/9 = 7/9. Lalu 7/9 + 1⅓ = 7/9 + 12/9 = 19/9 = 2 1/9."
 review:
   status: PROPOSED
   decision: D7

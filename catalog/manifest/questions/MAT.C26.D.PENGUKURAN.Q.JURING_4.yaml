@@ -8,8 +8,12 @@ contextTag: PILOT
 difficulty: 2
 estimatedMinutes: 2
 provenance:
-  source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-23]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  source: exam:pilot
+  note: Soal asli dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-23]; teks dan opsi apa adanya, hanya salah ketik dirapikan.
+  exam:
+    name: UN Matematika SMP
+    year: 2012
+    number: 23
 aliases: []
 concepts:
   - concept: MAT.C26.D.PENGUKURAN.BUSUR_DAN_JURING_LINGKARAN
@@ -17,16 +21,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pada lingkaran berpusat O, ∠AOB = 80° dan ∠BOC = 120°. Jika luas juring AOB 48 cm², luas juring BOC adalah …
+  prompt: Diketahui ∠AOB = 120°, ∠BOC = 150° dan luas juring AOB = 84 cm². Luas juring BOC adalah ….
   options:
     - id: a
-      label: 32 cm²
+      label: 110 cm²
     - id: b
-      label: 72 cm²
+      label: 105 cm²
     - id: c
-      label: 96 cm²
+      label: 100 cm²
     - id: d
-      label: 60 cm²
+      label: 95 cm²
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +39,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - 72 cm²
+    - 105 cm²
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.PENGUKURAN.BUSUR_DAN_JURING_LINGKARAN
   feedback:
-    correct: "Luas juring sebanding dengan sudut pusat: luas BOC = 120/80 × 48 = 72 cm²."
-    incorrect: "Jawabannya 72 cm². Luas juring sebanding dengan sudut pusat: luas BOC = 120/80 × 48 = 72 cm²."
+    correct: "Luas juring sebanding dengan sudut pusatnya: luas juring BOC = 150°/120° × 84 = 105 cm²."
+    incorrect: "Jawabannya 105 cm². Luas juring sebanding dengan sudut pusatnya: luas juring BOC = 150°/120° × 84 = 105 cm²."
 review:
   status: PROPOSED
   decision: D7

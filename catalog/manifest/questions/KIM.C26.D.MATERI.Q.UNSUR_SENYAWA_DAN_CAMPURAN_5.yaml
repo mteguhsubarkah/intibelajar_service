@@ -9,7 +9,7 @@ difficulty: 1
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024); diadaptasi dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-054]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari BKS IPA Kelas VII Semester Ganjil 2021/2022 [BKS-054]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: KIM.C26.D.MATERI.UNSUR_SENYAWA_DAN_CAMPURAN
@@ -22,9 +22,9 @@ body:
     - id: a
       label: larutan gula
     - id: b
-      label: campuran pasir dan air
-    - id: c
       label: udara bersih
+    - id: c
+      label: campuran pasir dan air
     - id: d
       label: air garam
   hints: []
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: c
   acceptedForms:
     - campuran pasir dan air
   solutionPaths: []

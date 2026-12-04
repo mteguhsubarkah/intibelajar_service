@@ -9,7 +9,7 @@ difficulty: 2
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari Bank Soal Matematika SMP (Matematika UN SMP 2008) [BANK-085]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari Bank Soal Matematika SMP "Matematika UN SMP 2008" (SSC, soalmatematikasaya.blogspot.com) [BANK-085]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.GEOMETRI.KONGRUEN_DAN_SEBANGUN
@@ -24,16 +24,16 @@ body:
     - id: b
       label: 12 cm
     - id: c
-      label: 15 cm
-    - id: d
       label: 5,4 cm
+    - id: d
+      label: 15 cm
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: d
   acceptedForms:
     - 15 cm
   solutionPaths: []

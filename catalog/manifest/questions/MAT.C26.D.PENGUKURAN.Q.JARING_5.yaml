@@ -9,7 +9,7 @@ difficulty: 3
 estimatedMinutes: 2
 provenance:
   source: authored:pilot
-  note: Gaya soal Ujian Nasional SMP (kisi-kisi UN 2008–2019); diadaptasi dari UN Matematika SMP 2012 paket A35 [UN12-34]; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.
+  note: Disusun ulang untuk IntiBelajar dari naskah UN Matematika SMP/MTs 2012 paket A35 (Pusat Penilaian Pendidikan, Kemendikbud) [UN12-34]; bukan salinan soal sumber.
 aliases: []
 concepts:
   - concept: MAT.C26.D.PENGUKURAN.JARING_JARING_DAN_LUAS_PERMUKAAN
@@ -20,9 +20,9 @@ body:
   prompt: Sebuah bola berjari-jari 6 cm tepat masuk ke dalam tabung (menyinggung alas, tutup, dan selimut). Luas permukaan tabung adalah … (π = 3,14)
   options:
     - id: a
-      label: 452,16 cm²
-    - id: b
       label: 678,24 cm²
+    - id: b
+      label: 452,16 cm²
     - id: c
       label: 565,2 cm²
     - id: d
@@ -33,7 +33,7 @@ rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: a
   acceptedForms:
     - 678,24 cm²
   solutionPaths: []
