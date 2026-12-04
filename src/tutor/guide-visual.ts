@@ -13,7 +13,7 @@ export type GuideVisual =
   | { type: 'pola'; suku: (number | '?')[]; antara?: string; noktah?: 'segitiga' | 'persegi'; caption?: string }
   | { type: 'grafik'; fungsi: { jenis: 'linear' | 'kuadrat' | 'eksponen' | 'sin' | 'cos'; a: number; b: number; c: number }; x: [number, number]; titik?: { x: number; label?: string }[]; caption?: string };
 
-export const VISUAL_PROMPT = `9. Boleh SATU visual bila gambar benar-benar membantu memahami intiAktif di soal ini (sisi segitiga, pola suku, bentuk grafik). Bila tidak perlu, "visual": null. Pilih salah satu bentuk:
+export const VISUAL_PROMPT = `9. Boleh SATU visual bila gambar benar-benar membantu memahami intiAktif di soal ini (sisi segitiga, pola suku, bentuk grafik). Ketiga gambar ini HANYA untuk inti tentang segitiga siku-siku/trigonometri, pola bilangan/barisan, atau grafik fungsi. Inti lain (misalnya bilangan bulat, garis bilangan, pecahan, satuan): "visual": null. Bila tidak perlu, "visual": null. Pilih salah satu bentuk:
    {"type":"segitiga-siku","sudut":30,"label":{"depan":"?","samping":"10 m","miring":"?"},"sorot":"depan","caption":"Sisi depan berhadapan dengan sudut 30°"}
      sudut = sudut lancip θ (derajat, 5-85) di kiri bawah; hapus sudut bila soal/inti belum memakai besar sudut (gambar memakai θ); sorot "siku" untuk menyorot sudut siku-siku 90°; label tiap sisi maks 24 huruf, boleh nama benda dari soal ("tinggi menara ?"), nilai yang dicari ditulis "?"; sorot = sisi yang sedang dibahas (boleh dihapus).
    {"type":"pola","suku":[1,3,6,10,"?"],"antara":"+2, +3, +4","noktah":"segitiga","caption":"Tiap pola menambah satu baris noktah"}
@@ -92,4 +92,20 @@ export function readVisual(input: unknown, clean: (s: string) => string = (s) =>
     return withCaption({ type: 'grafik' as const, fungsi: { jenis, a, b, c }, x: [x[0]!, x[1]!] as [number, number], ...(titik.length ? { titik } : {}) });
   }
   return v.type === undefined && Object.keys(v).length === 0 ? null : dropped(v.type, 'type');
+}
+
+/*
+ * Gambar hanya untuk inti yang memang membahas bentuknya. Model kadang mengirim segitiga untuk inti lain (mis. latihan
+ * "Bilangan bulat dan garis bilangan", masukan pengguna 4 Des 2026) karena contoh pertama di prompt adalah segitiga.
+ * topik = judul/deskripsi inti aktif dan teks soal. false = gambar dibuang (balasan teks tetap terkirim).
+ */
+const FITS: Record<GuideVisual['type'], RegExp> = {
+  'segitiga-siku': /segitiga|siku|pythagoras|phytagoras|trigonometri|menara|tiang|\bsudut\b|\b(?:sin|cos|tan|sinus|kosinus|tangen)\b|elevasi|depresi|sisi miring|sudut lancip/i,
+  pola: /\bpola\b|barisan|\bderet\b|\bsuku\b|aritmetika|geometri/i,
+  grafik: /grafik|fungsi|gradien|persamaan garis|kuadrat|eksponen|parabola|koordinat|\b(?:sin|cos)\b/i,
+};
+export function visualFits(v: GuideVisual, topic: string): boolean {
+  if (FITS[v.type].test(topic)) return true;
+  dropped(v.type, 'off-topic');
+  return false;
 }

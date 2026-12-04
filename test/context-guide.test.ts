@@ -85,10 +85,20 @@ test('a visual with long but sensible labels is kept: only what does not fit is 
  assert.deepEqual(v.label,{depan:'tinggi menara ?',samping:'jarak mendatar 50 m'});
  assert.ok(v.caption.length<=90&&v.caption.endsWith('…'));
  validateResponse('/v1/guide/messages','POST',200,menara);
- const asString=await guideReply(null as any,config,{questionText:'q',messages:[{from:'me',text:'?'}]},http(JSON.stringify({type:'pola',suku:[1,2,'?'],noktah:'lingkaran'})));
+ const asString=await guideReply(null as any,config,{questionText:'pola 1, 2, ...',messages:[{from:'me',text:'?'}]},http(JSON.stringify({type:'pola',suku:[1,2,'?'],noktah:'lingkaran'})));
  assert.deepEqual(asString.visual,{type:'pola',suku:[1,2,'?']});
- const clamped=await guideReply(null as any,config,{questionText:'q',messages:[{from:'me',text:'?'}]},http({type:'segitiga-siku',sudut:88,label:{}}));
+ const clamped=await guideReply(null as any,config,{questionText:'segitiga siku-siku',messages:[{from:'me',text:'?'}]},http({type:'segitiga-siku',sudut:88,label:{}}));
  assert.equal((clamped.visual as any).sudut,85);
+});
+test('a picture that does not belong to the active inti is dropped: no triangle in Bilangan bulat practice (masukan 4 Des 2026)',async()=>{
+ const tri={type:'segitiga-siku',sudut:30,label:{depan:'?'}};
+ const http=(visual:unknown)=>(async()=>envelope({reply:'Ayo lihat garis bilangannya.',intiAktifSelesai:false,visual})) as typeof fetch;
+ const bulat=await guideReply(null as any,config,{questionText:'Suhu mula-mula -3 °C lalu naik 5 °C. Berapa suhu sekarang?',cores:[{id:'mat-d-bulat-garis',title:'Bilangan bulat dan garis bilangan'}],messages:[{from:'me',text:'bingung'}]},http(tri));
+ assert.equal(bulat.text,'Ayo lihat garis bilangannya.');assert.equal(bulat.visual,undefined);
+ const pola=await guideReply(null as any,config,{questionText:'Hitung 12 × (−4)',cores:[{id:'mat-d-bulat-kali',title:'Perkalian dan pembagian bilangan bulat'}],messages:[{from:'me',text:'?'}]},http({type:'pola',suku:[1,2,'?']}));
+ assert.equal(pola.visual,undefined);
+ const trig=await guideReply(null as any,config,{questionText:'Tangga bersandar membentuk sudut 60° dengan tanah',cores:[{id:'tri-d',title:'Perbandingan trigonometri'}],messages:[{from:'me',text:'?'}]},http(tri));
+ assert.ok(trig.visual,'kept for a trigonometry inti');
 });
 test('a visual written INSIDE the reply text is pulled out: no raw JSON for the student, the picture still shows',async()=>{
  const raw='Oke, aku bantu gambar. Lihat segitiga di bawah, ya.\n\nSisi miring 13, salah satu sisi tegak 5.\n\n{"type":"segitiga-siku","sudut":30,"label":{"depan":"5","samping":"?","miring":"13"},"sorot":"samping","caption":"Cari sisi tegak lainnya dengan Pythagoras"}\n\nJadi berapa hasil √(169 − 25)?';
@@ -98,7 +108,7 @@ test('a visual written INSIDE the reply text is pulled out: no raw JSON for the 
   assert.match(r.text,/Jadi berapa hasil/);
   assert.deepEqual(r.visual,{type:'segitiga-siku',sudut:30,label:{depan:'5',samping:'?',miring:'13'},sorot:'samping',caption:'Cari sisi tegak lainnya dengan Pythagoras'});
  }
- const wrapped=await guideReply(null as any,config,{questionText:'q',messages:[{from:'me',text:'?'}]},(async()=>envelope({reply:'Lihat ini.\n\nvisual: ```json\n{"type":"pola","suku":[1,3,"?"]}\n```\n\nBerapa suku ketiga?'})) as typeof fetch);
+ const wrapped=await guideReply(null as any,config,{questionText:'pola bilangan',messages:[{from:'me',text:'?'}]},(async()=>envelope({reply:'Lihat ini.\n\nvisual: ```json\n{"type":"pola","suku":[1,3,"?"]}\n```\n\nBerapa suku ketiga?'})) as typeof fetch);
  assert.equal(wrapped.text,'Lihat ini.\n\nBerapa suku ketiga?');assert.deepEqual(wrapped.visual,{type:'pola',suku:[1,3,'?']});
 });
 test('grading the mini question: the model checks first (cek) and sees its earlier picture in the history',async()=>{
@@ -115,7 +125,7 @@ test('grading the mini question: the model checks first (cek) and sees its earli
 });
 test('the right angle itself: sudut 90 or no angle gives a generic triangle with the right angle highlighted',async()=>{
  const http=(visual:unknown)=>(async()=>envelope({reply:'Siap, aku kasih gambar biar kebayang.',visual})) as typeof fetch;
- const ask=(v:unknown)=>guideReply(null as any,config,{questionText:'q',messages:[{from:'me',text:'Aduh ga kebayang visualnya'}]},http(v));
+ const ask=(v:unknown)=>guideReply(null as any,config,{questionText:'segitiga siku-siku',messages:[{from:'me',text:'Aduh ga kebayang visualnya'}]},http(v));
  assert.deepEqual((await ask({type:'segitiga-siku',sudut:90,label:{miring:'paling panjang'}})).visual,{type:'segitiga-siku',label:{miring:'paling panjang'},sorot:'siku'});
  assert.deepEqual((await ask({type:'segitiga',label:{},sorot:'siku',caption:'Pojok siku-siku'})).visual,{type:'segitiga-siku',label:{},sorot:'siku',caption:'Pojok siku-siku'});
  const r=await ask({type:'segitiga-siku',label:{depan:'?'}});assert.deepEqual(r.visual,{type:'segitiga-siku',label:{depan:'?'}});validateResponse('/v1/guide/messages','POST',200,r);

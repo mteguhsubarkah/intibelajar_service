@@ -2,7 +2,7 @@ import {guideCore} from '../catalog/intake-interface.js';
 import type {Connection} from '../db.js';
 import type {Config} from '../config.js';
 import {fail} from '../platform/errors.js';
-import {readVisual,VISUAL_PROMPT,type GuideVisual} from './guide-visual.js';
+import {readVisual,visualFits,VISUAL_PROMPT,type GuideVisual} from './guide-visual.js';
 /** step: langkah soal ini yang memakai inti itu (dari kunci soal), null bila tidak ada langkah yang boleh dikirim;
  * tidak ada sama sekali = daftar inti tanpa kunci soal (aturan lama). final: inti itu memegang langkah jawaban akhir. */
 export interface GuideCoreRef {id:string;title:string;step?:string|null;final?:boolean}
@@ -220,7 +220,9 @@ export async function guideTurn(db:Connection,config:Config['guide'],body:GuideI
   if(!again)rewrite='gagal';
   else{const d=decide(again);turn=again;decision=d;rewrite=d.jumped?'tetap':'diperbaiki';}
  }
- const {read,text,visual,rawVisual,mode}=turn,{finished,nowDone,next,byModel,byTitle}=decision;
+ const {read,text,rawVisual,mode}=turn,{finished,nowDone,next,byModel,byTitle}=decision;
+ // gambar yang tidak sesuai inti aktif dan soal ini dibuang (mis. segitiga di latihan bilangan bulat)
+ const visual=turn.visual&&visualFits(turn.visual,[core,active?.title,body.questionText].filter(Boolean).join(' '))?turn.visual:null;
  if(!visual&&rawVisual==null&&/\bgambar/i.test(text))console.warn(JSON.stringify({event:'intiguide_visual_missing'}));
  const extra=visual?{visual}:{};
  /* Satu baris per balasan IntiGuide, tanpa isi percakapan: jalur, apa yang diisi model, dan keputusan server. */
