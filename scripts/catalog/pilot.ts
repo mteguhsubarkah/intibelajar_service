@@ -14,6 +14,7 @@ import { BIO_TOPICS, BIO_RELATIONS } from './pilot/bio.js';
 import { PLANNED_TOPICS, PLANNED_RELATIONS } from './pilot/planned.js';
 import { gradeOf, staleOverrides } from './pilot/grades.js';
 import { AUDIT } from './pilot/fis-audit.js';
+import { LESSON_ANIM_KEYS, lessonAnim, withLessonAnim } from './pilot/anim/index.js';
 
 // Usage: npm run catalog:pilot [-- --manifest catalog/manifest]
 // Menulis konten pilot (topik, inti, soal pilihan ganda, materi dua slide) ke manifest katalog.
@@ -99,7 +100,7 @@ function lesson(topic: string, concept: string, key: string, title: string, minu
     review: review(['items'], ['semua soal inti ini'])};
   return [{
     schemaVersion: 1, code: `${topic}.L.${key}`, title, estimatedMinutes: minutes, aliases: [], concepts: [concept],
-    blocks: blocks(slides),
+    blocks: blocks(withLessonAnim(`${topic}.L.${key}`, slides)),
     checks: questions.length ? [{ question: questions[0]!.code, ordinal: 0, slideIndex: 1, required: true }] : [],
     practiceSet: set.code,
     review: review(['blocks', 'concepts'], ['materi dua slide pilot; isi perlu dicek guru mata pelajaran']),
@@ -213,6 +214,19 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     ...(stale.length ? [`Pengecualian kelas untuk inti yang tidak ada: ${stale.join(', ')}`] : [])].join('\n'));
   for (const q of questions) write('questions', q.code, q);
   for (const l of lessons) write('lessons', l.code, l);
+  // Animasi SMA untuk materi lama di luar konten pilot (mis. MAT.TRI D6): blok "Animasi kode" disisipkan ke file-nya
+  // sesudah paragraf slide itu, sama dengan urutan blok materi pilot. Blok kode lama di file itu diganti.
+  for (const code of LESSON_ANIM_KEYS.filter(k => !lessons.some(l => l.code === k))) {
+    const file = join(dir, 'lessons', `${code}.yaml`);
+    if (!existsSync(file) || isPilot(file)) throw new Error(`animasi ${code}: materinya tidak ada`);
+    const before = readFileSync(file, 'utf8'), l = parse(before) as Lesson, a = lessonAnim(code)!;
+    const rest = l.blocks.filter(b => b.type !== 'code');
+    if (!rest.some(b => b.slide === a.slide)) throw new Error(`animasi ${code}: slide ${a.slide} tidak ada`);
+    const at = rest.reduce((n, b, i) => b.slide === a.slide && (b.type === 'heading' || b.type === 'text') ? i + 1 : n, rest.findIndex(b => b.slide === a.slide));
+    const { label, height, css, js } = a.anim;
+    l.blocks = [...rest.slice(0, at), { type: 'code', slide: a.slide, label, height, ...(css ? { css } : {}), js }, ...rest.slice(at)];
+    if (dump(l) !== before) writeFileSync(file, dump(l));
+  }
 
   const setsFile = join(dir, 'sets.yaml'), setsDoc = parse(readFileSync(setsFile, 'utf8')) as { schemaVersion: 1; sets: PracticeSet[] };
   setsDoc.sets = [...setsDoc.sets.filter(s => s.review?.decision !== PILOT_DECISION), ...sets];

@@ -53,3 +53,38 @@ document.querySelector('.pv').onclick=function(){auto=false;go(k-1,false)};
 document.querySelector('.re').onclick=function(){auto=true;go(0,true)};
 window.SCENE=function(list){steps=list;dots.innerHTML=list.map(function(){return '<i></i>'}).join('');go(0,true)};
 })();`.trim();
+
+// Alat tambahan untuk adegan SMA (grafik fungsi, sudut, busur). Dibungkus EXT() di sekitar daftar langkah, jadi
+// mesin dan adegan SMP di atas tidak berubah. EXT menambahkan fungsi ke S sekali, sebelum langkah pertama digambar:
+// S.frame({x0,x1,y0,y1,L,R,T,B,dx,dy,lx,ly}) bidang koordinat dengan skala x dan y sendiri → {X,Y,o,clip};
+// S.fn(F, f, a, b, attr) grafik y = f(x); S.dot(F, x, y, warna, label); S.seg(F, x1, y1, x2, y2); S.area(F, f, g, a, b);
+// S.arc(cx, cy, r, a0, a1, {stroke, head}) busur bersudut derajat (berlawanan jarum jam positif);
+// S.vang(P, Q, R, r, warna, label) tanda sudut di Q; S.sq(Q, P, R) tanda siku-siku; S.tri(P, Q, R) segitiga;
+// S.num(n, d) angka gaya Indonesia (koma desimal, tanda minus asli); S.m(x, y, '2^{x+1} = N_{0}', attr) teks dengan
+// pangkat ^{…} dan indeks _{…} sebagai superskrip/subskrip sungguhan.
+export const ANIM_EXT = String.raw`
+function EXT(list){
+function ext(S){if(S.frame)return;var C=S.C,R=Math.PI/180,NS='http://www.w3.org/2000/svg';
+S.num=function(n,d){var p=Math.pow(10,d==null?2:d),s=String(Math.round(Math.abs(n)*p)/p).replace('.',',');return (n<0&&s!=='0'?'−':'')+s};
+S.pt=function(cx,cy,r,a){return [cx+r*Math.cos(a*R),cy-r*Math.sin(a*R)]};
+S.arc=function(cx,cy,r,a0,a1,a){a=a||{};var col=a.stroke||C.orange,w=a['stroke-width']||2,r2=a.r2==null?r:a.r2,n=Math.max(2,Math.ceil(Math.abs(a1-a0)/4)),d='',end=a.head?a1-(a1>a0?8:-8):a1,rad=function(t){return r+(r2-r)*t};for(var i=0;i<=n;i++){var t=i/n,p=S.pt(cx,cy,rad(t*(end-a0)/(a1-a0||1)),a0+(end-a0)*t);d+=(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)}var e=S.path(d,{stroke:col,'stroke-width':w});if(a.head){var q=S.pt(cx,cy,rad((end-a0)/(a1-a0||1)),end),z=S.pt(cx,cy,r2,a1);S.arrow(q[0],q[1],z[0],z[1],{stroke:col,'stroke-width':w})}return e};
+S.vang=function(P,Q,P2,r,col,lab,lr){var a=Math.atan2(Q[1]-P[1],P[0]-Q[0])/R,b=Math.atan2(Q[1]-P2[1],P2[0]-Q[0])/R;if(b-a>180)b-=360;if(a-b>180)b+=360;S.arc(Q[0],Q[1],r,a,b,{stroke:col||C.orange});if(lab){var m=S.pt(Q[0],Q[1],lr||r+11,(a+b)/2);S.t(m[0],m[1]+4,lab,{'font-size':11,'font-weight':700,fill:col||C.orange,halo:1})}};
+S.sq=function(Q,P,P2,s){s=s||9;var u=[P[0]-Q[0],P[1]-Q[1]],w=[P2[0]-Q[0],P2[1]-Q[1]],lu=Math.hypot(u[0],u[1]),lw=Math.hypot(w[0],w[1]);u=[u[0]/lu*s,u[1]/lu*s];w=[w[0]/lw*s,w[1]/lw*s];return S.path('M'+(Q[0]+u[0])+' '+(Q[1]+u[1])+'L'+(Q[0]+u[0]+w[0])+' '+(Q[1]+u[1]+w[1])+'L'+(Q[0]+w[0])+' '+(Q[1]+w[1]),{stroke:C.mut,'stroke-width':1.5})};
+S.tri=function(P,Q,P2,a){return S.path('M'+P[0]+' '+P[1]+'L'+Q[0]+' '+Q[1]+'L'+P2[0]+' '+P2[1]+'Z',Object.assign({fill:C.soft,stroke:C.ink,'stroke-width':2},a||{}))};
+S.frame=function(o){var X=function(x){return o.L+(x-o.x0)*(o.R-o.L)/(o.x1-o.x0)},Y=function(y){return o.B-(y-o.y0)*(o.B-o.T)/(o.y1-o.y0)},i,g={stroke:'#e2e8f0','stroke-width':1,still:1},dx=o.dx||1,dy=o.dy||1;
+ if(!o.nogrid){for(i=Math.ceil(o.x0/dx-1e-9)*dx;i<=o.x1+1e-9;i+=dx)S.line(X(i),o.T,X(i),o.B,g);for(i=Math.ceil(o.y0/dy-1e-9)*dy;i<=o.y1+1e-9;i+=dy)S.line(o.L,Y(i),o.R,Y(i),g)}
+ var ax=o.y0<=0&&o.y1>=0?Y(0):o.B,ay=o.x0<=0&&o.x1>=0?X(0):o.L,m={stroke:C.mut,'stroke-width':1.5,still:1};
+ S.arrow(o.L,ax,o.R+7,ax,m);S.arrow(ay,o.B,ay,o.T-7,m);S.t(o.R+9,ax-6,o.xl||'x',{fill:C.mut,'font-size':10,still:1});S.t(ay+9,o.T-2,o.yl||'y',{fill:C.mut,'font-size':10,still:1});
+ if(o.lx)for(i=Math.ceil(o.x0/o.lx-1e-9)*o.lx;i<=o.x1+1e-9;i+=o.lx)if(Math.abs(i)>1e-9)S.t(X(i),ax+12,(o.fx||S.num)(i),{fill:C.mut,'font-size':9,still:1});
+ if(o.ly)for(i=Math.ceil(o.y0/o.ly-1e-9)*o.ly;i<=o.y1+1e-9;i+=o.ly)if(Math.abs(i)>1e-9)S.t(ay-4,Y(i)+3,(o.fy||S.num)(i),{fill:C.mut,'font-size':9,'text-anchor':'end',still:1});
+ var id='k'+[o.L,o.T,o.R,o.B].join('_').replace(/[.-]/g,'d');if(!document.getElementById(id)){var cp=document.createElementNS(NS,'clipPath'),r=document.createElementNS(NS,'rect');cp.setAttribute('id',id);r.setAttribute('x',o.L-2);r.setAttribute('y',o.T-2);r.setAttribute('width',o.R-o.L+4);r.setAttribute('height',o.B-o.T+4);cp.appendChild(r);document.querySelector('defs').appendChild(cp)}
+ return {X:X,Y:Y,o:o,clip:'url(#'+id+')'}};
+S.fn=function(F,f,a,b,attr,ms){var o=F.o,span=o.y1-o.y0,d='',pen=false,prev=null,n=160;for(var i=0;i<=n;i++){var x=a+(b-a)*i/n,y=f(x);if(!isFinite(y)||y<o.y0-span*2||y>o.y1+span*2||(prev!==null&&Math.abs(y-prev)>span)){pen=false;prev=isFinite(y)?y:null;continue}d+=(pen?'L':'M')+F.X(x).toFixed(1)+' '+F.Y(y).toFixed(1);pen=true;prev=y}
+ var g=S.el('g',{'clip-path':F.clip,still:1});return S.draw(S.el('path',Object.assign({d:d,fill:'none',stroke:C.blue,'stroke-width':2.5,'stroke-linecap':'round','stroke-linejoin':'round'},attr||{}),g),ms||900)};
+S.dot=function(F,x,y,col,lab,dx,dy,anchor){var c=S.circ(F.X(x),F.Y(y),4,{fill:col||C.ink});if(lab)S.t(F.X(x)+(dx==null?0:dx),F.Y(y)+(dy==null?-9:dy),lab,{'font-size':10,'font-weight':700,fill:col||C.ink,halo:1,'text-anchor':anchor||'middle'});return c};
+S.seg=function(F,x1,y1,x2,y2,a){return S.line(F.X(x1),F.Y(y1),F.X(x2),F.Y(y2),a)};
+S.m=function(x,y,s,a){a=a||{};var fs=parseFloat(a['font-size']||12),e=S.t(x,y,'',a),re=/\^\{([^}]*)\}|_\{([^}]*)\}|[^^_]+|[\^_]/g,m,cur=0;while((m=re.exec(s))){var sp=document.createElementNS(NS,'tspan'),tg=m[1]!=null?-0.4*fs:m[2]!=null?0.25*fs:0;sp.textContent=m[1]!=null?m[1]:m[2]!=null?m[2]:m[0];if(tg)sp.setAttribute('font-size',(0.72*fs).toFixed(1));if(tg!==cur)sp.setAttribute('dy',(tg-cur).toFixed(1));cur=tg;e.appendChild(sp)}return e};
+S.area=function(F,f,g2,a,b,attr){var n=80,d='',i,x;for(i=0;i<=n;i++){x=a+(b-a)*i/n;d+=(i?'L':'M')+F.X(x).toFixed(1)+' '+F.Y(f(x)).toFixed(1)}for(i=n;i>=0;i--){x=a+(b-a)*i/n;d+='L'+F.X(x).toFixed(1)+' '+F.Y(g2(x)).toFixed(1)}return S.el('path',Object.assign({d:d+'Z',fill:C.soft,stroke:'none','clip-path':F.clip},attr||{}))};
+}
+return list.map(function(st){return {say:st.say,ms:st.ms,go:function(S,v){ext(S);st.go(S,v)}}});
+}`.trim();
