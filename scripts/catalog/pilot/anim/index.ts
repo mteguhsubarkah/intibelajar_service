@@ -1,8 +1,9 @@
-// Menempelkan animasi materi ke slide inti katalog pilot. Adegan ditulis per mapel (mat-smp.ts, …);
+// Menempelkan animasi materi ke slide inti katalog pilot. Adegan ditulis per mapel (mat-smp.ts, mat-sma-*.ts);
 // mesin dan gayanya (runtime.ts) ikut di setiap blok karena iframe sandbox tidak bisa memuat berkas dari luar.
 import type { PilotSlide } from '../types.js';
-import { ANIM_CSS, ANIM_RUNTIME } from './runtime.js';
+import { ANIM_CSS, ANIM_EXT, ANIM_RUNTIME } from './runtime.js';
 import { MAT_SMP_SCENES, type SceneDef } from './mat-smp.js';
+import { MAT_SMA_SCENES } from './mat-sma.js';
 
 const SCENES: Record<string, SceneDef> = { ...MAT_SMP_SCENES };
 /** Tinggi iframe: panggung (≤ 210 px) + keterangan (sampai empat baris di layar 320 px) + tombol. */
@@ -18,3 +19,19 @@ export function withAnim<T extends PilotSlide[]>(key: string, slides: T | undefi
 }
 
 export const ANIM_KEYS = Object.keys(SCENES);
+
+/** Blok animasi adegan SMA (kunci = kode materi, mis. "MAT.TRI.L.RADIAN"); alat grafiknya dibungkus EXT (runtime.ts). */
+export function lessonAnim(code: string): { slide: 0 | 1; anim: NonNullable<PilotSlide['anim']> } | undefined {
+  const s = MAT_SMA_SCENES[code];
+  return s && { slide: s.slide, anim: { label: s.label, height: s.height ?? HEIGHT, css: ANIM_CSS, js: `${ANIM_RUNTIME}\n${ANIM_EXT}\nSCENE(EXT(${s.js.trim()}));` } };
+}
+
+/** Slide materi dengan animasi SMA-nya (kalau ada). */
+export function withLessonAnim(code: string, slides: PilotSlide[]): PilotSlide[] {
+  const a = lessonAnim(code);
+  if (!a) return slides;
+  if (!slides[a.slide]) throw new Error(`animasi ${code}: slide ${a.slide} tidak ada`);
+  return slides.map((sl, i) => i !== a.slide ? sl : { ...sl, anim: a.anim });
+}
+
+export const LESSON_ANIM_KEYS = Object.keys(MAT_SMA_SCENES);
