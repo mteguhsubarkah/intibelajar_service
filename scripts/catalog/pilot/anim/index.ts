@@ -1,11 +1,15 @@
-// Menempelkan animasi materi ke slide inti katalog pilot. Adegan ditulis per mapel (mat-smp.ts, mat-sma-*.ts);
+// Menempelkan animasi materi ke slide inti katalog pilot. Adegan ditulis per mapel (mat-smp.ts, mat-sma-*.ts, ipa-smp-*.ts);
 // mesin dan gayanya (runtime.ts) ikut di setiap blok karena iframe sandbox tidak bisa memuat berkas dari luar.
 import type { PilotSlide } from '../types.js';
 import { ANIM_CSS, ANIM_EXT, ANIM_RUNTIME } from './runtime.js';
 import { MAT_SMP_SCENES, type SceneDef } from './mat-smp.js';
 import { MAT_SMA_SCENES } from './mat-sma.js';
+import { IPA_SMP_FIS_SCENES } from './ipa-smp-fis.js';
+import { IPA_SMP_KIM_SCENES } from './ipa-smp-kim.js';
+import { IPA_SMP_BIO_SCENES } from './ipa-smp-bio.js';
 
-const SCENES: Record<string, SceneDef> = { ...MAT_SMP_SCENES };
+/** Adegan per "KODE_TOPIK:ID_INTI" (inti di planned.ts): Matematika SMP dan IPA SMP (Fisika, Kimia, Biologi kelas 7–9). */
+const SCENES: Record<string, SceneDef> = { ...MAT_SMP_SCENES, ...IPA_SMP_FIS_SCENES, ...IPA_SMP_KIM_SCENES, ...IPA_SMP_BIO_SCENES };
 /** Tinggi iframe: panggung (≤ 210 px) + keterangan (sampai empat baris di layar 320 px) + tombol. */
 const HEIGHT = 310;
 
