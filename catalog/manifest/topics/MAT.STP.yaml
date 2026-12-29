@@ -86,6 +86,9 @@ prerequisites:
   - concept: MAT.STP.MENGEVALUASI_LAPORAN_DATA
     requires: MAT.STP.DIAGRAM_PENCAR
     kind: SOFT
+  - concept: MAT.STP.MENGEVALUASI_LAPORAN_DATA
+    requires: MAT.STP.MEMBACA_BOX_PLOT
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D7

@@ -102,6 +102,9 @@ prerequisites:
   - concept: BIO.C26.D.ORGAN.SISTEM_PEREDARAN_DARAH
     requires: BIO.C26.D.ORGAN.SEL_SAMPAI_ORGANISME
     kind: SOFT
+  - concept: BIO.C26.D.ORGAN.FUNGSI_DAN_GANGGUAN_SISTEM
+    requires: BIO.C26.D.ORGAN.SEL_SAMPAI_ORGANISME
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D9

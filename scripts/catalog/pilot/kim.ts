@@ -32,7 +32,7 @@ const ATOM: PilotTopic = {
       Q('Klorin di alam terdiri atas 75% ³⁵Cl dan 25% ³⁷Cl. Massa atom relatif klorin adalah …', ['35,0', '35,5', '36,0', '36,5'], 1, 'Ar = 0,75 × 35 + 0,25 × 37 = 26,25 + 9,25 = 35,5.', 3),
     ], { capstone: true, min: 5 }),
   ],
-  edges: [['C1', 'ISOTOP', 'S']],
+  edges: [['C1', 'ISOTOP', 'S'], ['C1', 'C2', 'S']],
 };
 
 const STOIK: PilotTopic = {

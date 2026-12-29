@@ -52,6 +52,9 @@ prerequisites:
   - concept: KIM.C26.D.MATERI.METODE_PEMISAHAN_CAMPURAN
     requires: KIM.C26.D.MATERI.UNSUR_SENYAWA_DAN_CAMPURAN
     kind: SOFT
+  - concept: KIM.C26.D.MATERI.PERUBAHAN_DAN_PEMISAHAN
+    requires: KIM.C26.D.MATERI.UNSUR_SENYAWA_DAN_CAMPURAN
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D9

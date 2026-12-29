@@ -98,6 +98,15 @@ prerequisites:
   - concept: FIS.C26.F.MODERN.PELURUHAN_DAN_WAKTU_PARUH
     requires: FIS.C26.F.MODERN.INTI_ATOM_DAN_ENERGI_IKAT
     kind: SOFT
+  - concept: FIS.C26.F.MODERN.INTI_ATOM_DAN_ENERGI_IKAT
+    requires: FIS.C26.F.MODERN.RELATIVITAS_KHUSUS
+    kind: SOFT
+  - concept: FIS.C26.F.MODERN.INTI_ATOM_DAN_ENERGI_IKAT
+    requires: FIS.C26.F.MODERN.KUANTUM_DAN_INTI_ATOM
+    kind: SOFT
+  - concept: FIS.C26.F.MODERN.SEMIKONDUKTOR
+    requires: FIS.C26.F.MODERN.KUANTUM_DAN_INTI_ATOM
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D7

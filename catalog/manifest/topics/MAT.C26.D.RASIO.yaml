@@ -121,6 +121,9 @@ prerequisites:
   - concept: MAT.C26.D.RASIO.ARITMETIKA_SOSIAL
     requires: MAT.C26.D.RASIO.PERBANDINGAN_SENILAI
     kind: SOFT
+  - concept: MAT.C26.D.RASIO.SKALA_DAN_LAJU
+    requires: MAT.C26.D.RASIO.PERBANDINGAN_SENILAI
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D9

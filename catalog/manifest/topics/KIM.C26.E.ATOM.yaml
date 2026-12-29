@@ -55,6 +55,9 @@ prerequisites:
   - concept: KIM.C26.E.ATOM.NOMOR_ATOM_DAN_ISOTOP
     requires: KIM.C26.E.ATOM.ATOM_ION_DAN_MOLEKUL
     kind: SOFT
+  - concept: KIM.C26.E.ATOM.RUMUS_KIMIA
+    requires: KIM.C26.E.ATOM.ATOM_ION_DAN_MOLEKUL
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D7

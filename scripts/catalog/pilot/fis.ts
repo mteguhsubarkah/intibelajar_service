@@ -31,7 +31,7 @@ const UKUR: PilotTopic = {
       Q('Panjang dan lebar pelat diukur 12,5 cm dan 4,2 cm. Luas pelat menurut aturan angka penting adalah …', ['52,5 cm²', '52,50 cm²', '53 cm²', '52 cm²'], 2, '12,5 × 4,2 = 52,5. Angka penting paling sedikit adalah 2 (dari 4,2), jadi dibulatkan menjadi 53 cm².', 3),
     ], { capstone: true, min: 5 }),
   ],
-  edges: [['C1', 'SIGNIFIKAN', 'S']],
+  edges: [['C1', 'SIGNIFIKAN', 'S'], ['C1', 'C2', 'S']],
 };
 
 const GERAK2D: PilotTopic = {
@@ -278,7 +278,7 @@ const ELEKTRO: PilotTopic = {
       Q('Gelombang elektromagnetik yang dimanfaatkan untuk memotret struktur tulang adalah …', ['inframerah', 'sinar-X', 'gelombang mikro', 'ultraviolet'], 1, 'Sinar-X menembus jaringan lunak tetapi diserap tulang, sehingga bayangan tulang tampak pada foto rontgen.', 1),
     ], { capstone: true, min: 6 }),
   ],
-  edges: [['C1', 'KIRCHHOFF', 'S'], ['C2', 'AC', 'S'], ['C2', 'EM', 'S']],
+  edges: [['C1', 'KIRCHHOFF', 'S'], ['C2', 'AC', 'S'], ['C2', 'EM', 'S'], ['KIRCHHOFF', 'AC', 'S']],
 };
 
 const MODERN: PilotTopic = {
@@ -330,7 +330,7 @@ const MODERN: PilotTopic = {
       Q('Sampel radioaktif 64 g meluruh menjadi 4 g dalam 20 hari. Waktu paruh unsur tersebut adalah …', ['4 hari', '5 hari', '10 hari', '16 hari'], 1, '64 → 4 g berarti 4 kali paruh. T = 20 / 4 = 5 hari.'),
     ], { capstone: true, min: 5 }),
   ],
-  edges: [['SEMI', 'C2', 'S'], ['INTI_ATOM', 'INTI', 'S']],
+  edges: [['SEMI', 'C2', 'S'], ['INTI_ATOM', 'INTI', 'S'], ['RELATIVITAS', 'INTI_ATOM', 'S'], ['C1', 'INTI_ATOM', 'S'], ['C1', 'SEMI', 'S']],
 };
 
 export const FIS_TOPICS: PilotTopic[] = [UKUR, GERAK2D, ENERGI, MEKANIKA, FLUIDA, TERMAL, GELOMBANG, ELEKTRO, MODERN];

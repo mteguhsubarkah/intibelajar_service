@@ -69,6 +69,9 @@ prerequisites:
   - concept: MAT.C26.D.GEOMETRI.SUDUT_DAN_KESEBANGUNAN
     requires: MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT
     kind: SOFT
+  - concept: MAT.C26.D.GEOMETRI.TEOREMA_PYTHAGORAS
+    requires: MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D9

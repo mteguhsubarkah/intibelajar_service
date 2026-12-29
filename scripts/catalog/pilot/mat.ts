@@ -126,7 +126,7 @@ const STP: PilotTopic = {
       Q('Gaji lima karyawan (juta rupiah): 4, 4, 5, 5, 32. Ukuran pemusatan yang paling mewakili gaji karyawan adalah …', ['rata-rata, 10 juta', 'median, 5 juta', 'modus, 4 dan 5 juta', 'jangkauan, 28 juta'], 1, 'Gaji 32 juta adalah pencilan yang menarik rata-rata ke 10 juta. Median 5 juta lebih mewakili.', 2, 'SNBT'),
     ], { capstone: true, min: 5 }),
   ],
-  edges: [['KUARTIL', 'BOXPLOT', 'S'], ['HISTOGRAM', 'KRITIS', 'S'], ['PENCAR', 'KRITIS', 'S']],
+  edges: [['KUARTIL', 'BOXPLOT', 'S'], ['HISTOGRAM', 'KRITIS', 'S'], ['PENCAR', 'KRITIS', 'S'], ['BOXPLOT', 'KRITIS', 'S']],
 };
 
 const BNG: PilotTopic = {

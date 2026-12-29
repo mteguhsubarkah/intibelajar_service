@@ -86,6 +86,9 @@ prerequisites:
   - concept: MAT.C26.D.DATA.UKURAN_PENYEBARAN_DATA
     requires: MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN
     kind: SOFT
+  - concept: MAT.C26.D.DATA.PELUANG_DAN_FREKUENSI_RELATIF
+    requires: MAT.C26.D.DATA.PENYAJIAN_DATA_DENGAN_DIAGRAM
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D9

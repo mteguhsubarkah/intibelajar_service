@@ -88,6 +88,9 @@ prerequisites:
   - concept: FIS.C26.F.ELEKTRO.GELOMBANG_ELEKTROMAGNETIK
     requires: FIS.C26.F.ELEKTRO.INDUKSI_ELEKTROMAGNETIK
     kind: SOFT
+  - concept: FIS.C26.F.ELEKTRO.ARUS_BOLAK_BALIK
+    requires: FIS.C26.F.ELEKTRO.HUKUM_KIRCHHOFF
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D7

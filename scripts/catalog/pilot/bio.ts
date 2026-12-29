@@ -34,7 +34,7 @@ const BIODIVERSITAS: PilotTopic = {
       Q('Perhatikan kunci dikotom: 1a bersayap → 2; 1b tidak bersayap → laba-laba; 2a sayap bersisik → kupu-kupu; 2b sayap tidak bersisik → lalat. Hewan bersayap yang sayapnya tidak bersisik adalah …', ['laba-laba', 'kupu-kupu', 'lalat', 'tidak dapat ditentukan'], 2, 'Bersayap ⇒ ke nomor 2. Sayap tidak bersisik ⇒ 2b, yaitu lalat.', 2, 'SNBT'),
     ], { capstone: true, min: 5 }),
   ],
-  edges: [['C1', 'IDENTIFIKASI', 'S']],
+  edges: [['C1', 'IDENTIFIKASI', 'S'], ['C1', 'C2', 'S']],
 };
 
 const MIKROBA: PilotTopic = {
@@ -71,7 +71,7 @@ const MIKROBA: PilotTopic = {
       Q('Jamur bersifat heterotrof, artinya jamur …', ['dapat berfotosintesis', 'tidak dapat membuat makanan sendiri', 'hidup di tempat kering', 'berkembang biak secara seksual saja'], 1, 'Jamur tidak memiliki klorofil sehingga memperoleh makanan dari organisme lain atau sisa organik.', 1),
     ], { capstone: true, min: 5 }),
   ],
-  edges: [['C1', 'VIRUS', 'S'], ['C1', 'JAMUR', 'S']],
+  edges: [['C1', 'VIRUS', 'S'], ['C1', 'JAMUR', 'S'], ['C1', 'C2', 'S'], ['JAMUR', 'C2', 'S']],
 };
 
 const EKOSISTEM: PilotTopic = {
@@ -100,7 +100,7 @@ const EKOSISTEM: PilotTopic = {
       Q('Pada rantai makanan padi → tikus → ular → elang, elang diburu hingga habis. Dampak yang paling cepat terjadi adalah populasi ular …', ['meningkat', 'menurun', 'tetap', 'punah'], 0, 'Elang adalah pemangsa ular. Tanpa elang, ular tidak lagi dimangsa sehingga populasinya meningkat.', 2, 'SNBT'),
     ], { capstone: true, min: 5 }),
   ],
-  edges: [['C1', 'DAYA_DUKUNG', 'S']],
+  edges: [['C1', 'DAYA_DUKUNG', 'S'], ['C1', 'C2', 'S']],
 };
 
 const SEL: PilotTopic = {

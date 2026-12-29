@@ -120,6 +120,9 @@ prerequisites:
   - concept: MAT.C26.D.FUNGSI.SISTEM_PERSAMAAN_LINEAR
     requires: MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS
     kind: SOFT
+  - concept: MAT.C26.D.FUNGSI.FUNGSI_DAN_GRAFIK
+    requires: MAT.C26.D.FUNGSI.KOORDINAT_KARTESIUS
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D9

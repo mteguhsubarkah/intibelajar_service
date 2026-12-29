@@ -56,6 +56,9 @@ prerequisites:
   - concept: FIS.C26.E.UKUR.ANGKA_PENTING_DAN_PELAPORAN
     requires: FIS.C26.E.UKUR.KETIDAKPASTIAN_PENGUKURAN
     kind: SOFT
+  - concept: FIS.C26.E.UKUR.GRAFIK_DAN_MODEL
+    requires: FIS.C26.E.UKUR.KETIDAKPASTIAN_PENGUKURAN
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D7

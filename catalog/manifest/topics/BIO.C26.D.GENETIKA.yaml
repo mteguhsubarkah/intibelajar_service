@@ -52,6 +52,9 @@ prerequisites:
   - concept: BIO.C26.D.GENETIKA.GENOTIPE_DAN_FENOTIPE
     requires: BIO.C26.D.GENETIKA.GEN_DAN_VARIASI
     kind: SOFT
+  - concept: BIO.C26.D.GENETIKA.FERMENTASI
+    requires: BIO.C26.D.GENETIKA.GEN_DAN_VARIASI
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D9

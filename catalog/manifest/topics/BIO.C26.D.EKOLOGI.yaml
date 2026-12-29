@@ -52,6 +52,9 @@ prerequisites:
   - concept: BIO.C26.D.EKOLOGI.RANTAI_DAN_JARING_MAKANAN
     requires: BIO.C26.D.EKOLOGI.INTERAKSI_DAN_ALIRAN_ENERGI
     kind: SOFT
+  - concept: BIO.C26.D.EKOLOGI.PERUBAHAN_LINGKUNGAN
+    requires: BIO.C26.D.EKOLOGI.INTERAKSI_DAN_ALIRAN_ENERGI
+    kind: SOFT
 review:
   status: PROPOSED
   decision: D9

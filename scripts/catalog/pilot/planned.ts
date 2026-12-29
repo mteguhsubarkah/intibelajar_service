@@ -210,7 +210,7 @@ const STRUCTURE: PilotTopic[] = [
     { id: "PECAHAN", title: "Operasi pecahan" },
     { id: "ILMIAH", title: "Notasi ilmiah", capstone: true },
     ],
-    edges: [["C1", "PECAHAN", "S"], ["C1", "ILMIAH", "S"], ["BULAT", "C1", "S"], ["GARIS", "BULAT", "S"], ["BULAT", "KALIBAGI", "S"]],
+    edges: [["C1", "PECAHAN", "S"], ["C1", "ILMIAH", "S"], ["BULAT", "C1", "S"], ["GARIS", "BULAT", "S"], ["BULAT", "KALIBAGI", "S"], ["KALIBAGI", "C2", "S"]],
   },
   {
     code: "MAT.C26.D.RASIO", subject: "MAT", phase: "D", decision: 'D9', evidence: EV_FE,
@@ -227,7 +227,7 @@ const STRUCTURE: PilotTopic[] = [
     { id: "SOSIAL", title: "Aritmetika sosial", sub: "Untung, rugi, diskon, dan bunga tunggal" },
     { id: "BERBALIK", title: "Perbandingan berbalik nilai", capstone: true },
     ],
-    edges: [["C1", "BERBALIK", "S"], ["WAKTU", "LAJU", "S"], ["C2", "LAJU", "S"], ["PANJANG", "C2", "S"], ["C1", "SOSIAL", "S"]],
+    edges: [["C1", "BERBALIK", "S"], ["WAKTU", "LAJU", "S"], ["C2", "LAJU", "S"], ["PANJANG", "C2", "S"], ["C1", "SOSIAL", "S"], ["C1", "C2", "S"]],
   },
   {
     code: "MAT.C26.D.ALJABAR", subject: "MAT", phase: "D", decision: 'D9', evidence: EV_FE,
@@ -237,7 +237,7 @@ const STRUCTURE: PilotTopic[] = [
     { id: "C2", title: "Persamaan & pertidaksamaan" },
     { id: "LINEAR", title: "Persamaan linear satu variabel", capstone: true },
     ],
-    edges: [["C1", "LINEAR", "S"]],
+    edges: [["C1", "LINEAR", "S"], ["C1", "C2", "S"]],
   },
   {
     code: "MAT.C26.D.FUNGSI", subject: "MAT", phase: "D", decision: 'D9', evidence: EV_FE,
@@ -253,7 +253,7 @@ const STRUCTURE: PilotTopic[] = [
     { id: "C2", title: "Sistem persamaan linear" },
     { id: "ELIMINASI", title: "Eliminasi & substitusi SPLDV", capstone: true },
     ],
-    edges: [["C1", "ELIMINASI", "S"], ["HIMPUNAN", "C1", "S"], ["KARTESIUS", "GRADIEN", "H"], ["GRADIEN", "PGL", "H"], ["PGL", "C2", "S"]],
+    edges: [["C1", "ELIMINASI", "S"], ["HIMPUNAN", "C1", "S"], ["KARTESIUS", "GRADIEN", "H"], ["GRADIEN", "PGL", "H"], ["PGL", "C2", "S"], ["KARTESIUS", "C1", "S"]],
   },
   {
     code: "MAT.C26.D.GEOMETRI", subject: "MAT", phase: "D", decision: 'D9', evidence: EV_FE,
@@ -265,7 +265,7 @@ const STRUCTURE: PilotTopic[] = [
     { id: "C2", title: "Teorema Pythagoras" },
     { id: "KONGRUEN", title: "Kongruen dan sebangun", capstone: true },
     ],
-    edges: [["C1", "KONGRUEN", "S"], ["ANTARSUDUT", "C1", "S"]],
+    edges: [["C1", "KONGRUEN", "S"], ["ANTARSUDUT", "C1", "S"], ["ANTARSUDUT", "C2", "S"]],
   },
   {
     code: "MAT.C26.D.PENGUKURAN", subject: "MAT", phase: "D", decision: 'D9', evidence: EV_FE,
@@ -278,7 +278,7 @@ const STRUCTURE: PilotTopic[] = [
     { id: "JARING", title: "Jaring-jaring & luas permukaan" },
     { id: "JURING", title: "Busur dan juring lingkaran", capstone: true },
     ],
-    edges: [["C1", "JARING", "S"], ["C1", "JURING", "S"], ["LINGKARAN", "JURING", "H"], ["LINGKARAN", "JARING", "S"]],
+    edges: [["C1", "JARING", "S"], ["C1", "JURING", "S"], ["LINGKARAN", "JURING", "H"], ["LINGKARAN", "JARING", "S"], ["C1", "C2", "S"]],
   },
   {
     code: "MAT.C26.D.DATA", subject: "MAT", phase: "D", decision: 'D9', evidence: EV_FE,
@@ -291,7 +291,7 @@ const STRUCTURE: PilotTopic[] = [
     { id: "C2", title: "Peluang & frekuensi relatif" },
     { id: "SAMPEL", title: "Sampel representatif", capstone: true },
     ],
-    edges: [["C1", "SAMPEL", "S"], ["PENYAJIAN", "C1", "S"], ["C1", "SEBARAN", "S"]],
+    edges: [["C1", "SAMPEL", "S"], ["PENYAJIAN", "C1", "S"], ["C1", "SEBARAN", "S"], ["PENYAJIAN", "C2", "S"]],
   },
   {
     code: "MAT.C26.FPLUS.DISTRIBUSI", subject: "MAT", phase: "F+", decision: 'D9', evidence: EV_FE,
@@ -390,7 +390,7 @@ const STRUCTURE: PilotTopic[] = [
     { id: "C2", title: "Perubahan dan pemisahan" },
     { id: "PEMISAHAN", title: "Metode pemisahan campuran", capstone: true },
     ],
-    edges: [["C1", "PEMISAHAN", "S"]],
+    edges: [["C1", "PEMISAHAN", "S"], ["C1", "C2", "S"]],
   },
   {
     code: "KIM.C26.D.ZAT", subject: "KIM", phase: "D", decision: 'D9', evidence: EV_FE,
@@ -421,7 +421,7 @@ const STRUCTURE: PilotTopic[] = [
     { id: "PEREDARAN", title: "Sistem peredaran darah", sub: "Jantung, pembuluh, darah, dan gangguannya" },
     { id: "EKSKRESI", title: "Ekskresi & keseimbangan cairan", capstone: true },
     ],
-    edges: [["C1", "PENCERNAAN", "S"], ["C1", "EKSKRESI", "S"], ["C1", "PERNAPASAN", "S"], ["C1", "PEREDARAN", "S"]],
+    edges: [["C1", "PENCERNAAN", "S"], ["C1", "EKSKRESI", "S"], ["C1", "PERNAPASAN", "S"], ["C1", "PEREDARAN", "S"], ["C1", "C2", "S"]],
   },
   {
     code: "BIO.C26.D.EKOLOGI", subject: "BIO", phase: "D", decision: 'D9', evidence: EV_FE,
@@ -431,7 +431,7 @@ const STRUCTURE: PilotTopic[] = [
     { id: "C2", title: "Perubahan lingkungan" },
     { id: "JEJARING", title: "Rantai dan jaring makanan", capstone: true },
     ],
-    edges: [["C1", "JEJARING", "S"]],
+    edges: [["C1", "JEJARING", "S"], ["C1", "C2", "S"]],
   },
   {
     code: "BIO.C26.D.GENETIKA", subject: "BIO", phase: "D", decision: 'D9', evidence: EV_FE,
@@ -441,7 +441,7 @@ const STRUCTURE: PilotTopic[] = [
     { id: "C2", title: "Fermentasi" },
     { id: "FENOTIPE", title: "Genotipe dan fenotipe", capstone: true },
     ],
-    edges: [["C1", "FENOTIPE", "S"]],
+    edges: [["C1", "FENOTIPE", "S"], ["C1", "C2", "S"]],
   },
   {
     code: "FIS.C26.D.ANTARIKSA", subject: "FIS", phase: "D", decision: 'D9', evidence: EV_NEW,
