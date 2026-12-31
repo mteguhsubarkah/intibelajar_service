@@ -41,14 +41,18 @@ async function load(db: Connection, release: { id: string; version: number; snap
     from question q join question_revision r on r.question_id = q.id and r.status = 'PUBLISHED'
     where q.visibility <> 'PRIVATE' and q.code in (${codes('$.questions[*].code')})`.execute(db)).rows
     .sort((a, b) => a.code < b.code ? -1 : a.code > b.code ? 1 : 0); // keyset order must match the cursor's plain string comparison, not the DB collation
-  const lessons = (await sql<LessonRow>`select l.id, l.code, l.route_slug,
-      (select x ->> 'practiceSet' from curriculum_release c, jsonb_array_elements(c.snapshot -> 'lessons') x where c.id = ${release.id} and x ->> 'code' = l.code) as practice_set,
+  // The snapshot is expanded once (materialised CTE), not once per lesson: re-reading a multi-MB snapshot for every
+  // lesson exceeded the 5 s statement timeout once lessons carried animation code.
+  const lessons = (await sql<LessonRow>`with member as materialized (
+        select x ->> 'code' as code, x ->> 'practiceSet' as practice_set from curriculum_release c, jsonb_array_elements(c.snapshot -> 'lessons') x
+        where c.id = ${release.id})
+      select l.id, l.code, l.route_slug, m.practice_set,
       r.revision, r.title, r.estimated_minutes, r.blocks,
       coalesce((select jsonb_agg(lc.concept_id order by c.ordinal, c.code) from lesson_concept lc join concept c on c.id = lc.concept_id where lc.lesson_id = l.id), '[]') as "conceptIds",
       coalesce((select jsonb_agg(jsonb_build_object('id', a.id, 'ordinal', a.ordinal, 'slide_index', a.slide_index, 'required', a.required, 'question_id', a.question_id))
         from micro_assessment a where a.lesson_revision_id = r.id), '[]') as checks
-    from micro_lesson l join micro_lesson_revision r on r.lesson_id = l.id and r.status = 'PUBLISHED'
-    where l.code in (${codes('$.lessons[*].code')}) order by l.code`.execute(db)).rows;
+    from micro_lesson l join member m on m.code = l.code join micro_lesson_revision r on r.lesson_id = l.id and r.status = 'PUBLISHED'
+    order by l.code`.execute(db)).rows;
   const edges = (await sql<Catalog['edges'][number]>`select concept_id as "conceptId", prerequisite_id as "prerequisiteId", kind from concept_prerequisite order by concept_id, prerequisite_id`.execute(db)).rows;
   const relations = (await sql<Catalog['relations'][number]>`select from_topic_id as "fromTopicId", to_topic_id as "toTopicId", kind, label from topic_relation order by from_topic_id, to_topic_id`.execute(db)).rows;
   const aliases = (await sql<{ alias: string; concept_id: string }>`select alias, concept_id from catalog_alias where release_id = ${release.id} and namespace = 'MAP'`.execute(db)).rows;
