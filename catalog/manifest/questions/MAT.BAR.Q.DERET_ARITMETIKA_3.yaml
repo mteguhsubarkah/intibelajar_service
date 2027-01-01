@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.BAR.Q.DERET_ARITMETIKA_3
+familyCode: MAT.BAR.F.DERET_ARITMETIKA_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Algebra and Trigonometry 2e, modul m49447, soal fs-id1165135613235. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Algebra and Trigonometry 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m49447/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.BAR.DERET_ARITMETIKA
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Hasil penjumlahan 19 + 25 + 31 + … + 73 adalah …
+  options:
+    - id: a
+      label: "414"
+    - id: b
+      label: "506"
+    - id: c
+      label: "920"
+    - id: d
+      label: "460"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - "460"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.BAR.DERET_ARITMETIKA
+  feedback:
+    correct: "Beda = 6. Banyak suku = (73 − 19) : 6 + 1 = 10. Jumlah = 10/2 × (19 + 73) = 5 × 92 = 460."
+    incorrect: "Jawabannya 460. Beda = 6. Banyak suku = (73 − 19) : 6 + 1 = 10. Jumlah = 10/2 × (19 + 73) = 5 × 92 = 460."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

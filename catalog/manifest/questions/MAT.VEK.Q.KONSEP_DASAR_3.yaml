@@ -1,0 +1,56 @@
+schemaVersion: 1
+code: MAT.VEK.Q.KONSEP_DASAR_3
+familyCode: MAT.VEK.F.KONSEP_DASAR_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax College Physics 2e, modul m42124, soal fs-id1548043. Kunci dihitung ulang.
+  credit:
+    title: OpenStax College Physics 2e
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-physics-bundle/blob/f98d7a792138a6133fe7267d17e70aa04e9ccbed/modules/m42124/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.VEK.KONSEP_DASAR_VEKTOR
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Prakiraan cuaca menyebut suhu besok −5 °C. Walau nilainya negatif, suhu termasuk besaran …
+  options:
+    - id: a
+      label: skalar
+    - id: b
+      label: vektor
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - skalar
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.VEK.KONSEP_DASAR_VEKTOR
+  feedback:
+    correct: Suhu hanya punya nilai. Tanda minus berarti di bawah 0 °C pada skala suhu, bukan arah di ruang.
+    incorrect: Jawabannya skalar. Suhu hanya punya nilai. Tanda minus berarti di bawah 0 °C pada skala suhu, bukan arah di ruang.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

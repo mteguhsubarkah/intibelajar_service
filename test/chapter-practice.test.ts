@@ -38,6 +38,9 @@ test("question source: real exams by name and year, team questions as Soal IntiB
   // catatan gaya (internal) tidak lagi menjadi label untuk siswa
   for (const note of ["Gaya soal UTBK-SNBT (Tes Skolastik); disusun ulang", "Gaya soal Ujian Nasional SMA (kisi-kisi UN 2015–2019)", "Gaya asesmen Kurikulum Merdeka (Capaian Pembelajaran 2022/2024)", "Disusun ulang untuk IntiBelajar dari 30 Soal Variasi TKA Matematika SMP/MTs [TKA-03]; bukan salinan soal sumber."])
     assert.deepEqual(questionSource({ source: "authored:pilot", note }), { kind: "AUTHORED", label: "Soal IntiBelajar" });
+  // sumber terbuka (CC BY): buku, lisensi, dan tautannya wajib sampai ke siswa
+  const credit = { title: "OpenStax Physics", authors: "Paul Peter Urone, Roger Hinrichs", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/", url: "https://github.com/openstax/osbooks-physics" };
+  assert.deepEqual(questionSource({ source: "open:pilot", note: "internal", credit }), { kind: "OPEN", label: "OpenStax Physics · CC BY 4.0", credit });
   assert.deepEqual(questionSource(null), { kind: "AUTHORED", label: "Soal IntiBelajar" });
 });
 

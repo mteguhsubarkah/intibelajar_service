@@ -4,7 +4,7 @@ Dibuat oleh `npm run catalog:pilot`. Centang setelah kunci, pembahasan, dan baha
 
 ## Persamaan & Fungsi Kuadrat (MAT.KUA)
 
-Materi: 5 · Soal: 13
+Materi: 5 · Soal: 14
 
 - [ ] **MAT.KUA.Q.KOEFISIEN_1** — Pada fungsi f(x) = 3 − 2x + 5x², nilai a, b, dan c berturut-turut adalah …
   A. a = 3, b = −2, c = 5 · B. a = 5, b = −2, c = 3 · C. a = 5, b = 2, c = 3 · D. a = −2, b = 5, c = 3
@@ -12,6 +12,9 @@ Materi: 5 · Soal: 13
 - [ ] **MAT.KUA.Q.KOEFISIEN_2** — Grafik f(x) = −x² + 4x + 5 terbuka ke … dan memotong sumbu y di titik …
   A. atas, (0, 5) · B. bawah, (0, 5) · C. bawah, (5, 0) · D. atas, (0, −5)
   Kunci: **B** · a = −1 < 0 sehingga terbuka ke bawah; c = 5 sehingga memotong sumbu y di (0, 5).
+- [ ] **MAT.KUA.Q.KOEFISIEN_3** — Di antara y = −2x² − 2x − 3, y = 5x² − 2x − 1, dan y = 7 − 4x − 3x², yang grafiknya terbuka ke atas adalah …
+  A. y = −2x² − 2x − 3 · B. y = 7 − 4x − 3x² · C. y = 5x² − 2x − 1
+  Kunci: **C** · Parabola terbuka ke atas jika koefisien x² positif. Koefisien x² ketiganya berturut-turut −2, 5, dan −3, jadi jawabannya y = 5x² − 2x − 1.
 - [ ] **MAT.KUA.Q.FAKTOR_1** — Akar-akar persamaan x² − 5x + 6 = 0 adalah …
   A. 2 dan 3 · B. −2 dan −3 · C. 1 dan 6 · D. −1 dan 6
   Kunci: **A** · x² − 5x + 6 = (x − 2)(x − 3), jadi x = 2 atau x = 3.
@@ -48,7 +51,7 @@ Materi: 5 · Soal: 13
 
 ## Sistem Persamaan & Pertidaksamaan (MAT.SPL)
 
-Materi: 4 · Soal: 9
+Materi: 4 · Soal: 12
 
 - [ ] **MAT.SPL.Q.GARIS_1** — Persamaan garis yang melalui titik (4, 0) dan (0, 3) adalah …
   A. 3x + 4y = 12 · B. 4x + 3y = 12 · C. 3x − 4y = 12 · D. x + y = 7
@@ -56,6 +59,9 @@ Materi: 4 · Soal: 9
 - [ ] **MAT.SPL.Q.GARIS_2** — Persamaan garis yang melalui titik (0, 2) dan (5, 0) adalah …
   A. 5x + 2y = 10 · B. 2x + 5y = 10 · C. 2x − 5y = 10 · D. x + y = 7
   Kunci: **B** · a = 5 dan b = 2: 2x + 5y = 10. Cek: (5, 0) ⇒ 10 ✓, (0, 2) ⇒ 10 ✓.
+- [ ] **MAT.SPL.Q.GARIS_3** — Hana bekerja di restoran dengan upah Rp10.000 per jam dan mengajar les dengan upah Rp15.000 per jam. Ia ingin mendapat paling sedikit Rp240.000 per minggu. Jika ia bekerja x jam di restoran dan y jam mengajar les, persamaan garis batasnya dalam bentuk paling sederhana adalah …
+  A. 3x + 2y = 48 · B. 2x + 3y = 24 · C. 2x + 3y = 48 · D. x + y = 48
+  Kunci: **C** · Syaratnya 10.000x + 15.000y ≥ 240.000. Garis batasnya 10.000x + 15.000y = 240.000, dan dibagi 5.000 menjadi 2x + 3y = 48.
 - [ ] **MAT.SPL.Q.IRISAN_1** — Titik manakah yang memenuhi sistem x + y ≤ 6, x − y ≥ 0, x ≥ 0, y ≥ 0?
   A. (4, 1) · B. (1, 4) · C. (5, 3) · D. (0, 7)
   Kunci: **A** · (4, 1): 4 + 1 = 5 ≤ 6 dan 4 − 1 = 3 ≥ 0. Titik lain melanggar salah satu kendala.
@@ -68,6 +74,12 @@ Materi: 4 · Soal: 9
 - [ ] **MAT.SPL.Q.BATAS_2** — Daerah penyelesaian 3x + 2y ≥ 12 adalah daerah …
   A. yang memuat titik O(0, 0) · B. yang tidak memuat titik O(0, 0) · C. pada garisnya saja · D. seluruh bidang
   Kunci: **B** · Uji O: 3 · 0 + 2 · 0 = 0 ≥ 12 salah, jadi daerahnya tidak memuat O.
+- [ ] **MAT.SPL.Q.BATAS_3** — Titik (3, 4) terletak tepat pada garis batas y = x + 1. Apakah titik itu termasuk penyelesaian y < x + 1?
+  A. tidak · B. ya
+  Kunci: **A** · Untuk (3, 4), pertidaksamaannya menjadi 4 < 4, dan itu salah. Tanda < berarti batasnya terbuka: titik pada garis batas bukan penyelesaian.
+- [ ] **MAT.SPL.Q.BATAS_4** — Diketahui titik A(0, 0), B(4, 9), C(−2, 1), D(−5, −3), dan E(5, 1). Satu titik yang bukan penyelesaian y > x − 3 adalah titik …
+  A. A · B. B · C. C · D. E · E. D
+  Kunci: **D** · Untuk E(5, 1): 1 > 5 − 3 berarti 1 > 2, salah. Empat titik lainnya memenuhi, misalnya A(0, 0): 0 > −3 benar.
 - [ ] **MAT.SPL.Q.MODEL_1** — Pedagang menjual paling banyak 40 roti sehari: roti A paling banyak 30 dan roti B paling banyak 25. Laba roti A Rp2.000 dan roti B Rp3.000 per buah. Laba maksimum per hari adalah …
   A. Rp90.000 · B. Rp105.000 · C. Rp120.000 · D. Rp75.000
   Kunci: **B** · Titik pojok: (30, 0), (30, 10), (15, 25), (0, 25). Laba di (15, 25) = 30.000 + 75.000 = Rp105.000, terbesar.
@@ -80,7 +92,7 @@ Materi: 4 · Soal: 9
 
 ## Statistika & Peluang (MAT.STP)
 
-Materi: 5 · Soal: 11
+Materi: 5 · Soal: 14
 
 - [ ] **MAT.STP.Q.KUARTIL_1** — Jangkauan antarkuartil dari data 3, 5, 6, 7, 8, 9, 10, 12 adalah …
   A. 3 · B. 4 · C. 5 · D. 9
@@ -100,12 +112,21 @@ Materi: 5 · Soal: 11
 - [ ] **MAT.STP.Q.HISTOGRAM_2** — Histogram pendapatan warga menceng ke kanan (ekor panjang di sebelah kanan). Pernyataan yang paling tepat adalah …
   A. rata-rata lebih kecil dari median · B. rata-rata lebih besar dari median · C. rata-rata sama dengan median · D. modus lebih besar dari rata-rata
   Kunci: **B** · Beberapa nilai sangat besar di ekor kanan menarik rata-rata ke atas, sehingga rata-rata > median.
+- [ ] **MAT.STP.Q.HISTOGRAM_3** — Dari 50 atlet, 20 atlet menekuni 1 cabang olahraga, 22 atlet menekuni 2 cabang, dan 8 atlet menekuni 3 cabang. Pada histogram frekuensi relatif, tinggi batang untuk 2 cabang adalah …
+  A. 0,22 · B. 0,44 · C. 0,56 · D. 22
+  Kunci: **B** · Frekuensi relatif = frekuensi : banyak data = 22 : 50 = 0,44.
+- [ ] **MAT.STP.Q.HISTOGRAM_4** — Diagram titik memuat data 11, 11, 12, 12, 12, 12, 13, 15, 17, 22, 22, 22. Di antara modus, median, dan rata-ratanya, yang paling besar adalah …
+  A. median · B. rata-rata · C. modus
+  Kunci: **B** · Modus = 12. Median = (12 + 13) : 2 = 12,5. Rata-rata = 181 : 12 ≈ 15,1. Nilai 22 yang jauh di kanan menarik rata-rata menjadi paling besar.
 - [ ] **MAT.STP.Q.PENCAR_1** — Diagram pencar jam belajar dan nilai ujian menunjukkan titik-titik naik dari kiri bawah ke kanan atas. Hubungan keduanya adalah …
   A. korelasi negatif · B. korelasi positif · C. tidak ada korelasi · D. sebab-akibat pasti
   Kunci: **B** · Pola naik berarti nilai cenderung lebih tinggi saat jam belajar lebih banyak: korelasi positif.
 - [ ] **MAT.STP.Q.PENCAR_2** — Data menunjukkan penjualan es krim dan kasus tenggelam naik bersamaan. Penjelasan yang paling masuk akal adalah …
   A. es krim menyebabkan tenggelam · B. tenggelam menyebabkan orang membeli es krim · C. keduanya dipengaruhi cuaca panas · D. data pasti salah
   Kunci: **C** · Korelasi tidak sama dengan sebab-akibat. Cuaca panas membuat orang membeli es krim dan berenang.
+- [ ] **MAT.STP.Q.PENCAR_3** — Nilai UTS dan UAS lima siswa (UTS, UAS): (68, 73), (71, 80), (75, 77), (88, 84), (94, 95). Jika digambar sebagai diagram pencar, jenis korelasi UTS dan UAS adalah korelasi …
+  A. positif · B. negatif · C. nol
+  Kunci: **A** · Siswa dengan nilai UTS lebih tinggi cenderung mendapat nilai UAS lebih tinggi. Titiknya naik dari kiri bawah ke kanan atas walau tidak persis segaris.
 - [ ] **MAT.STP.Q.KRITIS_1** — Sebuah survei kepuasan restoran hanya dilakukan pada pelanggan yang datang kembali. Kelemahan utama survei ini adalah …
   A. jumlah responden terlalu banyak · B. sampelnya bias karena hanya pelanggan yang puas cenderung kembali · C. pertanyaannya terlalu sedikit · D. tidak memakai diagram
   Kunci: **B** · Pelanggan yang tidak puas jarang kembali, sehingga sampel tidak mewakili semua pelanggan.
@@ -118,7 +139,7 @@ Materi: 5 · Soal: 11
 
 ## Bunga Majemuk & Anuitas (MAT.BNG)
 
-Materi: 5 · Soal: 11
+Materi: 5 · Soal: 16
 
 - [ ] **MAT.BNG.Q.TUNGGAL_1** — Tabungan Rp2.000.000 mendapat bunga tunggal 6% per tahun. Besar tabungan setelah 3 tahun adalah …
   A. Rp2.120.000 · B. Rp2.360.000 · C. Rp2.382.032 · D. Rp2.600.000
@@ -126,6 +147,12 @@ Materi: 5 · Soal: 11
 - [ ] **MAT.BNG.Q.TUNGGAL_2** — Pinjaman Rp5.000.000 dikenai bunga tunggal 1% per bulan. Total bunga selama 8 bulan adalah …
   A. Rp40.000 · B. Rp400.000 · C. Rp500.000 · D. Rp4.000.000
   Kunci: **B** · B = 5.000.000 × 0,01 × 8 = 400.000.
+- [ ] **MAT.BNG.Q.TUNGGAL_3** — Pemilik pusat kebugaran meminjam Rp20.000.000 selama 4 bulan dengan bunga tunggal 6,75% per tahun. Uang yang harus dikembalikan adalah …
+  A. Rp20.112.500 · B. Rp21.350.000 · C. Rp25.400.000 · D. Rp20.450.000
+  Kunci: **D** · Waktu 4 bulan = 1/3 tahun. Bunga = 20.000.000 × 6,75% × 1/3 = Rp450.000, jadi totalnya Rp20.450.000.
+- [ ] **MAT.BNG.Q.TUNGGAL_4** — Sebuah simpanan mendapat bunga tunggal 6% per tahun. Setelah 3 tahun, bunganya Rp495.000. Modal awalnya adalah …
+  A. Rp1.650.000 · B. Rp2.750.000 · C. Rp8.250.000 · D. Rp2.255.000
+  Kunci: **B** · Bunga = modal × 6% × 3 = 18% modal. Modal = 495.000 : 0,18 = Rp2.750.000.
 - [ ] **MAT.BNG.Q.MAJEMUK_1** — Modal Rp10.000.000 dibungakan dengan bunga majemuk 10% per tahun. Besar modal setelah 2 tahun adalah …
   A. Rp12.000.000 · B. Rp12.100.000 · C. Rp12.210.000 · D. Rp11.000.000
   Kunci: **B** · 10.000.000 × (1,1)² = 10.000.000 × 1,21 = Rp12.100.000.
@@ -141,22 +168,31 @@ Materi: 5 · Soal: 11
 - [ ] **MAT.BNG.Q.NILAI_KINI_2** — Nilai mendatang uang Rp4.000.000 dengan bunga majemuk 5% per tahun selama 2 tahun adalah …
   A. Rp4.400.000 · B. Rp4.410.000 · C. Rp4.200.000 · D. Rp4.420.000
   Kunci: **B** · 4.000.000 × 1,05² = 4.000.000 × 1,1025 = Rp4.410.000.
+- [ ] **MAT.BNG.Q.NILAI_KINI_3** — Uang Rp10.000.000 disimpan selama 3 tahun dengan bunga 4% per tahun. Selisih nilai akhirnya antara bunga majemuk dan bunga tunggal adalah …
+  A. Rp16.000 · B. Rp48.640 · C. Rp400.000 · D. Rp1.248.640
+  Kunci: **B** · Majemuk: 10.000.000 × 1,04³ = Rp11.248.640. Tunggal: 10.000.000 × (1 + 3 × 0,04) = Rp11.200.000. Selisihnya Rp48.640.
 - [ ] **MAT.BNG.Q.ANUITAS_1** — Besar anuitas sebuah pinjaman Rp500.000 per bulan. Bunga pada bulan pertama Rp200.000. Besar angsuran pertama adalah …
   A. Rp200.000 · B. Rp300.000 · C. Rp500.000 · D. Rp700.000
   Kunci: **B** · Angsuran = anuitas − bunga = 500.000 − 200.000 = Rp300.000.
 - [ ] **MAT.BNG.Q.ANUITAS_2** — Pinjaman Rp10.000.000 dilunasi dengan anuitas Rp1.000.000 per bulan dan bunga 2% per bulan. Besar angsuran pertama adalah …
   A. Rp200.000 · B. Rp800.000 · C. Rp1.000.000 · D. Rp1.200.000
   Kunci: **B** · Bunga pertama = 2% × 10.000.000 = 200.000; angsuran = 1.000.000 − 200.000 = Rp800.000.
+- [ ] **MAT.BNG.Q.ANUITAS_3** — Sisa pokok pinjaman Rp12.000.000 dengan bunga 6% per tahun. Cicilan bulanannya tetap (anuitas) Rp500.000. Bagian cicilan berikutnya yang mengurangi pokok pinjaman adalah …
+  A. Rp60.000 · B. Rp220.000 · C. Rp500.000 · D. Rp440.000
+  Kunci: **D** · Bunga sebulan = 12.000.000 × 6% : 12 = Rp60.000. Yang mengurangi pokok = 500.000 − 60.000 = Rp440.000.
 - [ ] **MAT.BNG.Q.SALDO_1** — Pinjaman Rp10.000.000 dengan bunga 2% per bulan dilunasi dengan anuitas Rp1.000.000. Sisa pinjaman setelah pembayaran pertama adalah …
   A. Rp9.000.000 · B. Rp9.200.000 · C. Rp9.800.000 · D. Rp9.180.000
   Kunci: **B** · Angsuran pertama 800.000 (karena bunga 200.000), jadi sisa = 10.000.000 − 800.000 = Rp9.200.000.
 - [ ] **MAT.BNG.Q.SALDO_2** — Angsuran pertama sebuah anuitas Rp800.000 dengan bunga 2% per bulan. Besar angsuran kedua adalah …
   A. Rp800.000 · B. Rp816.000 · C. Rp832.000 · D. Rp784.000
   Kunci: **B** · a₂ = a₁ × (1 + i) = 800.000 × 1,02 = Rp816.000.
+- [ ] **MAT.BNG.Q.SALDO_3** — Pinjaman dicicil tiap bulan dengan jumlah tetap. Pada tabel cicilannya, bagian yang dipakai membayar bunga dari bulan ke bulan …
+  A. makin kecil · B. makin besar · C. tetap
+  Kunci: **A** · Bunga dihitung dari saldo pinjaman yang tersisa. Karena saldo terus turun, bunganya mengecil dan bagian untuk pokok membesar.
 
 ## Fungsi Invers & Komposisi (MAT.INV)
 
-Materi: 5 · Soal: 12
+Materi: 5 · Soal: 18
 
 - [ ] **MAT.INV.Q.DOMAIN_1** — Domain fungsi f(x) = √(2x − 6) adalah …
   A. x ≥ 3 · B. x > 3 · C. x ≥ −3 · D. x ≤ 3
@@ -164,6 +200,12 @@ Materi: 5 · Soal: 12
 - [ ] **MAT.INV.Q.DOMAIN_2** — Range fungsi f(x) = x² + 1 untuk x bilangan real adalah …
   A. y ≥ 0 · B. y ≥ 1 · C. y ≤ 1 · D. semua bilangan real
   Kunci: **B** · x² paling kecil 0, jadi f(x) paling kecil 1: range y ≥ 1.
+- [ ] **MAT.INV.Q.DOMAIN_3** — Fungsi f adalah himpunan pasangan berurutan {(−5, 4), (0, 0), (5, −4), (10, −8), (15, −12)}. Domain f adalah …
+  A. {−12, −8, −4, 0, 4} · B. {−5, 4} · C. semua bilangan real · D. {−5, 0, 5, 10, 15}
+  Kunci: **D** · Domain adalah himpunan nilai pertama (x) pada tiap pasangan: −5, 0, 5, 10, dan 15. Nilai keduanya membentuk range.
+- [ ] **MAT.INV.Q.DOMAIN_4** — Domain fungsi f(x) = (1 + 4x)/(2x − 1) adalah semua bilangan real kecuali x = …
+  A. −1/4 · B. 1/2 · C. 1 · D. 2
+  Kunci: **B** · Penyebut tidak boleh nol: 2x − 1 ≠ 0, jadi x ≠ 1/2. Nilai x = −1/4 hanya membuat pembilangnya nol, dan itu boleh.
 - [ ] **MAT.INV.Q.KOMPOSISI_1** — Diketahui f(x) = 2x + 1 dan g(x) = x² − 3. Fungsi (f ∘ g)(x) adalah …
   A. 2x² − 5 · B. 2x² − 2 · C. 4x² + 4x − 2 · D. 2x² + 1
   Kunci: **A** · f(g(x)) = 2(x² − 3) + 1 = 2x² − 5.
@@ -176,6 +218,12 @@ Materi: 5 · Soal: 12
 - [ ] **MAT.INV.Q.SATU_SATU_2** — Fungsi f(x) = x² dengan domain x ≥ 0 …
   A. satu-satu, karena setiap y berasal dari satu x · B. bukan satu-satu, karena f(2) = f(−2) · C. bukan fungsi · D. satu-satu hanya untuk x bulat
   Kunci: **A** · Dengan domain x ≥ 0, nilai negatif tidak termasuk, sehingga setiap y ≥ 0 berasal dari satu x saja.
+- [ ] **MAT.INV.Q.SATU_SATU_3** — Sebuah garis mendatar memotong grafik fungsi f di dua titik. Apakah f termasuk fungsi satu-satu?
+  A. ya · B. tidak
+  Kunci: **B** · Semua titik pada garis mendatar punya nilai y yang sama. Dua titik potong berarti dua nilai x berbeda menghasilkan y yang sama, jadi f bukan fungsi satu-satu.
+- [ ] **MAT.INV.Q.SATU_SATU_4** — Diketahui f(x) = −2(x − 1)² + 3, sehingga f(0) = 1. Nilai x lain yang juga menghasilkan 1, dan membuktikan f bukan fungsi satu-satu, adalah …
+  A. −1 · B. 1 · C. 3 · D. 2
+  Kunci: **D** · −2(x − 1)² + 3 = 1 berarti (x − 1)² = 1, jadi x = 0 atau x = 2. Dua nilai x berbeda memberi hasil yang sama, jadi f bukan satu-satu.
 - [ ] **MAT.INV.Q.INVERS_1** — Invers dari f(x) = 3x − 6 adalah …
   A. (x + 6)/3 · B. (x − 6)/3 · C. 3x + 6 · D. (x + 3)/6
   Kunci: **A** · y = 3x − 6 ⇒ x = (y + 6)/3, jadi f⁻¹(x) = (x + 6)/3.
@@ -194,10 +242,16 @@ Materi: 5 · Soal: 12
 - [ ] **MAT.INV.Q.TRANSFORMASI_2** — Hasil pencerminan grafik y = f(x) terhadap sumbu x adalah …
   A. y = f(−x) · B. y = −f(x) · C. y = f(x) − 1 · D. y = −f(−x)
   Kunci: **B** · Cermin terhadap sumbu x membalik tanda setiap nilai y: y = −f(x).
+- [ ] **MAT.INV.Q.TRANSFORMASI_3** — Grafik f(x) = 1/x digeser 1 satuan ke kanan dan 1 satuan ke atas. Rumus fungsi hasilnya adalah g(x) = …
+  A. 1/(x − 1) + 1 · B. 1/(x + 1) + 1 · C. 1/(x − 1) − 1 · D. 1/(x + 1) − 1
+  Kunci: **A** · Geser ke kanan 1: x diganti x − 1. Geser ke atas 1: hasilnya ditambah 1. Jadi g(x) = 1/(x − 1) + 1.
+- [ ] **MAT.INV.Q.TRANSFORMASI_4** — Tinggi bola yang dilempar dari tanah adalah h(t) = −4,9t² + 30t meter. Jika bola dilempar dengan cara yang sama dari atap gedung setinggi 10 m, tingginya dari tanah dinyatakan dengan h(t) adalah b(t) = …
+  A. h(t + 10) · B. h(t) − 10 · C. h(t) + 10 · D. 10 · h(t)
+  Kunci: **C** · Setiap saat bola 10 m lebih tinggi, jadi nilai keluarannya ditambah 10: b(t) = h(t) + 10. h(t + 10) menggeser waktunya, bukan tingginya.
 
 ## Hubungan Unsur Lingkaran (MAT.CP25.F.LINGKARAN)
 
-Materi: 3 · Soal: 7
+Materi: 3 · Soal: 8
 
 - [ ] **MAT.CP25.F.LINGKARAN.Q.UNSUR_1** — Ruas garis yang menghubungkan dua titik pada lingkaran tetapi tidak melalui pusat disebut …
   A. jari-jari · B. diameter · C. tali busur · D. apotema
@@ -211,6 +265,9 @@ Materi: 3 · Soal: 7
 - [ ] **MAT.CP25.F.LINGKARAN.Q.HUBUNGAN_2** — ABCD adalah segiempat tali busur dengan ∠A = 75°. Besar ∠C adalah …
   A. 75° · B. 95° · C. 105° · D. 115°
   Kunci: **C** · Sudut berhadapan pada segiempat tali busur berjumlah 180°: ∠C = 180° − 75° = 105°.
+- [ ] **MAT.CP25.F.LINGKARAN.Q.HUBUNGAN_3** — Pada lingkaran berjari-jari 10 cm, sudut keliling 25° menghadap busur AB. Panjang busur AB adalah …
+  A. 25π/18 cm · B. 50π/9 cm · C. 25π/9 cm · D. 5π/9 cm
+  Kunci: **C** · Sudut pusatnya 2 × 25° = 50°. Panjang busur = 50/360 × 2π × 10 = 1.000π/360 = 25π/9 cm.
 - [ ] **MAT.CP25.F.LINGKARAN.Q.MASALAH_1** — Titik P berjarak 13 cm dari pusat lingkaran yang jari-jarinya 5 cm. Panjang garis singgung dari P ke lingkaran adalah …
   A. 8 cm · B. 12 cm · C. 18 cm · D. √194 cm
   Kunci: **B** · Jari-jari tegak lurus garis singgung: √(13² − 5²) = √144 = 12 cm.
@@ -223,7 +280,7 @@ Materi: 3 · Soal: 7
 
 ## Peluang Majemuk & Bersyarat (MAT.CP25.F.PELUANG)
 
-Materi: 3 · Soal: 8
+Materi: 3 · Soal: 10
 
 - [ ] **MAT.CP25.F.PELUANG.Q.CACAH_1** — Dari 5 siswa akan dipilih ketua, sekretaris, dan bendahara. Banyak susunan yang mungkin adalah …
   A. 10 · B. 15 · C. 60 · D. 125
@@ -249,10 +306,16 @@ Materi: 3 · Soal: 8
 - [ ] **MAT.CP25.F.PELUANG.Q.BERSYARAT_2** — Dari 40 siswa, 25 suka matematika, 15 suka fisika, dan 10 suka keduanya. Seorang siswa yang suka fisika dipilih secara acak. Peluang ia juga suka matematika adalah …
   A. 1/4 · B. 2/5 · C. 2/3 · D. 3/8
   Kunci: **C** · Ruang sampelnya 15 siswa yang suka fisika, 10 di antaranya suka matematika: 10/15 = 2/3.
+- [ ] **MAT.CP25.F.PELUANG.Q.BERSYARAT_3** — Seratus pendaki ditanya tempat favoritnya. Perempuan: 18 pesisir, 16 danau, 11 puncak gunung. Laki-laki: 16 pesisir, 25 danau, 14 puncak gunung. Jika dipilih acak seorang pendaki yang menyukai danau, peluang ia laki-laki adalah …
+  A. 25/55 · B. 25/100 · C. 25/41 · D. 16/41
+  Kunci: **C** · Yang menyukai danau ada 16 + 25 = 41 orang, dan 25 di antaranya laki-laki. Peluangnya 25/41.
+- [ ] **MAT.CP25.F.PELUANG.Q.BERSYARAT_4** — Dari 800 atlet, 350 melakukan peregangan dan 295 di antaranya tidak cedera. Dari 450 atlet yang tidak melakukan peregangan, 219 tidak cedera. Jika dipilih acak seorang atlet yang tidak cedera, peluang ia melakukan peregangan adalah …
+  A. 295/514 · B. 295/350 · C. 295/800 · D. 350/800
+  Kunci: **A** · Yang tidak cedera ada 295 + 219 = 514 atlet, dan 295 di antaranya melakukan peregangan. Peluangnya 295/514.
 
 ## Kalkulus Dasar (MAT.KAL)
 
-Materi: 6 · Soal: 13
+Materi: 6 · Soal: 19
 
 - [ ] **MAT.KAL.Q.RATA_RATA_1** — Laju perubahan rata-rata f(x) = x² dari x = 1 sampai x = 3 adalah …
   A. 2 · B. 4 · C. 8 · D. 9
@@ -260,18 +323,36 @@ Materi: 6 · Soal: 13
 - [ ] **MAT.KAL.Q.RATA_RATA_2** — Posisi benda s(t) = t² + 2t meter. Kecepatan rata-ratanya dari t = 0 sampai t = 2 detik adalah …
   A. 2 m/s · B. 4 m/s · C. 6 m/s · D. 8 m/s
   Kunci: **B** · s(2) = 8 dan s(0) = 0, jadi (8 − 0)/2 = 4 m/s.
+- [ ] **MAT.KAL.Q.RATA_RATA_3** — Laju perubahan rata-rata antara titik (−5; 1,5) dan (−2,5; 9) adalah …
+  A. −3 · B. 3 · C. 1/3 · D. 7,5
+  Kunci: **B** · Laju = selisih y : selisih x = (9 − 1,5) : (−2,5 − (−5)) = 7,5 : 2,5 = 3.
+- [ ] **MAT.KAL.Q.RATA_RATA_4** — Laju perubahan rata-rata f(x) = x − 2√x pada selang 1 ≤ x ≤ 9 adalah …
+  A. −1/2 · B. 1/2 · C. 2 · D. 4
+  Kunci: **B** · f(1) = 1 − 2 = −1 dan f(9) = 9 − 6 = 3. Laju = (3 − (−1)) : (9 − 1) = 4 : 8 = 1/2.
 - [ ] **MAT.KAL.Q.TURUNAN_1** — Nilai lim (h→0) [(2 + h)² − 4] / h adalah …
   A. 0 · B. 2 · C. 4 · D. tidak ada
   Kunci: **C** · (4 + 4h + h² − 4)/h = 4 + h, yang menuju 4 saat h → 0.
 - [ ] **MAT.KAL.Q.TURUNAN_2** — Posisi benda s(t) = 5t² meter. Kecepatan benda pada t = 3 detik adalah …
   A. 15 m/s · B. 30 m/s · C. 45 m/s · D. 10 m/s
   Kunci: **B** · v(t) = s′(t) = 10t, jadi v(3) = 30 m/s.
+- [ ] **MAT.KAL.Q.TURUNAN_3** — Tinggi bola yang dilempar ke atas adalah s(t) = −5t² + 20t + 2 meter. Kecepatan bola pada t = 2 detik adalah …
+  A. 10 m/s · B. 20 m/s · C. −20 m/s · D. 0 m/s
+  Kunci: **D** · s′(t) = −10t + 20, jadi s′(2) = −20 + 20 = 0. Saat itu bola berada di titik tertingginya.
+- [ ] **MAT.KAL.Q.TURUNAN_4** — Jarak mobil dari persimpangan setelah t jam adalah f(t) kilometer, dengan f(1) = 70 dan f′(1) = 60. Kecepatan mobil tepat pada t = 1 jam adalah …
+  A. 60 km/jam · B. 10 km/jam · C. 70 km/jam · D. 130 km/jam
+  Kunci: **A** · Turunan f′(1) adalah laju sesaat tepat pada t = 1, jadi kecepatannya 60 km/jam. f(1) = 70 adalah jaraknya dari persimpangan.
 - [ ] **MAT.KAL.Q.ATURAN_1** — Turunan pertama f(x) = 3x⁴ − 2x² + 5x − 7 adalah …
   A. 12x³ − 4x + 5 · B. 12x³ − 4x − 7 · C. 3x³ − 2x + 5 · D. 12x⁴ − 4x² + 5x
   Kunci: **A** · Turunkan per suku: 12x³ − 4x + 5. Konstanta −7 hilang.
 - [ ] **MAT.KAL.Q.ATURAN_2** — Jika f(x) = (2x − 1)², nilai f′(2) adalah …
   A. 6 · B. 9 · C. 12 · D. 16
   Kunci: **C** · f(x) = 4x² − 4x + 1, f′(x) = 8x − 4, jadi f′(2) = 12.
+- [ ] **MAT.KAL.Q.ATURAN_3** — Turunan dari f(x) = 3x³ − x² + 2x + 5 adalah …
+  A. 9x² − 2x + 5 · B. 3x² − x + 2 · C. 9x² − 2x + 2 · D. 9x³ − 2x² + 2x
+  Kunci: **C** · Turunkan tiap suku: 3x³ menjadi 9x², −x² menjadi −2x, 2x menjadi 2, dan konstanta 5 menjadi 0.
+- [ ] **MAT.KAL.Q.ATURAN_4** — Jika f(x) = 9√x, nilai f′(9) adalah …
+  A. 3 · B. 9/2 · C. 3/2 · D. 27
+  Kunci: **C** · √x = x^(1/2), jadi f′(x) = 9 × 1/2 × x^(−1/2) = 9/(2√x). Maka f′(9) = 9/(2 × 3) = 3/2.
 - [ ] **MAT.KAL.Q.OPTIMASI_1** — Persamaan garis singgung kurva y = x² − 3x di titik (2, −2) adalah …
   A. y = x − 4 · B. y = x + 4 · C. y = −x · D. y = 2x − 6
   Kunci: **A** · y′ = 2x − 3, di x = 2 gradiennya 1. y + 2 = 1(x − 2) ⇒ y = x − 4.
@@ -296,7 +377,7 @@ Materi: 6 · Soal: 13
 
 ## Matriks (MAT.MTX)
 
-Materi: 7 · Soal: 17
+Materi: 7 · Soal: 20
 
 - [ ] **MAT.MTX.Q.ORDO_1** — Matriks [1 2 3; 4 5 6] berordo …
   A. 3 × 2 · B. 2 × 3 · C. 6 × 1 · D. 2 × 2
@@ -304,6 +385,9 @@ Materi: 7 · Soal: 17
 - [ ] **MAT.MTX.Q.ORDO_2** — Diketahui [x + 1  4; 2  y] = [3  4; 2  5]. Nilai x + y adalah …
   A. 5 · B. 6 · C. 7 · D. 8
   Kunci: **C** · x + 1 = 3 ⇒ x = 2 dan y = 5, jadi x + y = 7.
+- [ ] **MAT.MTX.Q.ORDO_3** — Diketahui A = [2 1 0; 2 4 7; 3 1 −2]. Nilai a₃₁ dan a₂₂ berturut-turut adalah …
+  A. 0 dan 4 · B. 3 dan 7 · C. 3 dan 4 · D. 7 dan 3
+  Kunci: **C** · a₃₁ adalah elemen baris 3 kolom 1, yaitu 3. a₂₂ adalah elemen baris 2 kolom 2, yaitu 4.
 - [ ] **MAT.MTX.Q.TRANSPOSE_1** — Transpose dari A = [1 2; 3 4] adalah …
   A. [1 3; 2 4] · B. [4 3; 2 1] · C. [2 1; 4 3] · D. [1 2; 3 4]
   Kunci: **A** · Baris pertama (1, 2) menjadi kolom pertama, baris kedua (3, 4) menjadi kolom kedua.
@@ -316,6 +400,12 @@ Materi: 7 · Soal: 17
 - [ ] **MAT.MTX.Q.OPERASI_2** — Hasil dari 3 · [1 −2; 0 4] adalah …
   A. [3 −6; 0 12] · B. [3 −2; 0 4] · C. [4 1; 3 7] · D. [3 6; 0 12]
   Kunci: **A** · Setiap elemen dikali 3: [3 −6; 0 12].
+- [ ] **MAT.MTX.Q.OPERASI_3** — Diketahui A = [−2 3; 0 1] dan B = [8 1; 5 4]. Hasil A − B adalah …
+  A. [−10 2; −5 −3] · B. [10 −2; 5 3] · C. [6 4; 5 5] · D. [−10 2; 5 −3]
+  Kunci: **A** · Kurangkan elemen yang seletak: −2 − 8 = −10, 3 − 1 = 2, 0 − 5 = −5, dan 1 − 4 = −3.
+- [ ] **MAT.MTX.Q.OPERASI_4** — Diketahui B = [4 1; 3 2]. Hasil −2B adalah …
+  A. [8 2; 6 4] · B. [2 −1; 1 0] · C. [−8 1; −6 2] · D. [−8 −2; −6 −4]
+  Kunci: **D** · Kalikan setiap elemen dengan −2: −8, −2, −6, dan −4.
 - [ ] **MAT.MTX.Q.KALI_1** — Hasil dari [1 2; 3 4] · [2; 1] adalah …
   A. [4; 10] · B. [2; 6] · C. [5; 7] · D. [4 10]
   Kunci: **A** · Baris 1: 1·2 + 2·1 = 4. Baris 2: 3·2 + 4·1 = 10.
@@ -352,7 +442,7 @@ Materi: 7 · Soal: 17
 
 ## Pengukuran ilmiah & analisis data (FIS.C26.E.UKUR)
 
-Materi: 3 · Soal: 7
+Materi: 3 · Soal: 9
 
 - [ ] **FIS.C26.E.UKUR.Q.KETIDAKPASTIAN_PENGUKURAN_1** — Pada pengukuran dengan jangka sorong, skala utama menunjukkan 2,3 cm dan garis nonius ke-6 berimpit dengan skala utama. Hasil pengukurannya adalah …
   A. 2,36 cm · B. 2,30 cm · C. 2,96 cm · D. 2,306 cm
@@ -366,6 +456,12 @@ Materi: 3 · Soal: 7
 - [ ] **FIS.C26.E.UKUR.Q.GRAFIK_DAN_MODEL_2** — Kecepatan benda naik beraturan dari 0 menjadi 10 m/s dalam 5 s. Perpindahan benda selama 5 s itu adalah …
   A. 2 m · B. 10 m · C. 25 m · D. 50 m
   Kunci: **C** · Perpindahan = luas segitiga di bawah grafik v–t = ½ × 5 × 10 = 25 m.
+- [ ] **FIS.C26.E.UKUR.Q.GRAFIK_DAN_MODEL_3** — Kemiringan garis lurus pada grafik posisi terhadap waktu menyatakan …
+  A. kecepatan · B. perpindahan · C. jarak tempuh · D. percepatan
+  Kunci: **A** · Kemiringan = perubahan posisi : perubahan waktu, dan itu adalah kecepatan.
+- [ ] **FIS.C26.E.UKUR.Q.GRAFIK_DAN_MODEL_4** — Kamu mencatat posisi sebuah benda pada beberapa waktu. Paling sedikit berapa titik data yang diperlukan untuk memperkirakan percepatan rata-ratanya?
+  A. 1 titik · B. 2 titik · C. 3 titik · D. 5 titik
+  Kunci: **C** · Dua titik posisi memberi satu nilai kecepatan rata-rata. Percepatan memerlukan dua nilai kecepatan, jadi perlu paling sedikit tiga titik.
 - [ ] **FIS.C26.E.UKUR.Q.SIGNIFIKAN_1** — Banyak angka penting pada hasil pengukuran 0,005020 kg adalah …
   A. 3 · B. 4 · C. 6 · D. 7
   Kunci: **B** · Nol di depan tidak penting; 5, 0, 2, dan 0 di belakang penting. Jadi 4 angka penting.
@@ -378,7 +474,7 @@ Materi: 3 · Soal: 7
 
 ## Gerak dua dimensi (FIS.C26.E.GERAK2D)
 
-Materi: 4 · Soal: 13
+Materi: 4 · Soal: 15
 
 - [ ] **FIS.C26.E.GERAK2D.Q.GLBB_1** — Sebuah mobil bergerak dari keadaan diam dengan percepatan tetap 3 m/s² selama 4 s. Jarak yang ditempuh mobil adalah …
   A. 12 m · B. 24 m · C. 36 m · D. 48 m
@@ -395,6 +491,12 @@ Materi: 4 · Soal: 13
 - [ ] **FIS.C26.E.GERAK2D.Q.KOMPONEN_GERAK_2** — Pada keadaan yang sama (lebar 60 m, perahu 3 m/s, arus 4 m/s), perahu hanyut searah arus sejauh …
   A. 45 m · B. 60 m · C. 80 m · D. 100 m
   Kunci: **C** · Waktu menyeberang 20 s, jadi hanyut 4 × 20 = 80 m.
+- [ ] **FIS.C26.E.GERAK2D.Q.KOMPONEN_GERAK_3** — Sebuah perpindahan memiliki komponen mendatar 4 cm dan komponen tegak 3 cm. Besar perpindahan itu adalah …
+  A. 1 cm · B. 5 cm · C. 7 cm · D. 25 cm
+  Kunci: **B** · Kedua komponen saling tegak lurus, jadi besarnya √(4² + 3²) = √25 = 5 cm.
+- [ ] **FIS.C26.E.GERAK2D.Q.KOMPONEN_GERAK_4** — Kecepatan sebuah bola membentuk sudut 30° terhadap arah mendatar. Komponen mendatarnya 3,00 m/s. Besar kecepatan bola itu adalah …
+  A. 2,60 m/s · B. 3,00 m/s · C. 6,00 m/s · D. 3,46 m/s
+  Kunci: **D** · vₓ = v cos 30°, jadi v = 3,00 : 0,866 = 3,46 m/s. Besar vektor selalu lebih besar daripada atau sama dengan komponennya.
 - [ ] **FIS.C26.E.GERAK2D.Q.VEKTOR_1** — Sebuah benda bergerak dengan kecepatan 20 m/s membentuk sudut 30° terhadap horizontal. Komponen kecepatan horizontalnya adalah …
   A. 10 m/s · B. 10√3 m/s · C. 20 m/s · D. 10√2 m/s
   Kunci: **B** · vₓ = 20 cos 30° = 20 × ½√3 = 10√3 m/s.
@@ -422,7 +524,7 @@ Materi: 4 · Soal: 13
 
 ## Energi, daya, dan efisiensi (FIS.C26.E.ENERGI)
 
-Materi: 3 · Soal: 7
+Materi: 3 · Soal: 8
 
 - [ ] **FIS.C26.E.ENERGI.Q.DAYA_DAN_EFISIENSI_1** — Sebuah motor listrik mengangkat beban 50 kg setinggi 10 m dalam waktu 20 s (g = 10 m/s²). Daya motor adalah …
   A. 25 W · B. 100 W · C. 250 W · D. 5.000 W
@@ -445,10 +547,13 @@ Materi: 3 · Soal: 7
 - [ ] **FIS.C26.E.ENERGI.Q.EVALUASI_PILIHAN_ENERGI_2** — Sebuah desa terpencil di pegunungan memiliki sungai berarus deras sepanjang tahun dan belum terjangkau jaringan listrik. Pembangkit yang paling tepat adalah …
   A. PLTU batu bara · B. PLTMH (mikrohidro) · C. PLTD solar · D. PLTN
   Kunci: **B** · Aliran sungai yang deras dan tetap cocok untuk mikrohidro: terbarukan, murah dioperasikan, dan sesuai skala desa.
+- [ ] **FIS.C26.E.ENERGI.Q.EVALUASI_PILIHAN_ENERGI_3** — Efisiensi sebuah PLTU batu bara 35%. Energi bersifat kekal, jadi 65% energi lainnya tidak hilang. Sebagian besar energi itu berubah menjadi …
+  A. energi kimia · B. kalor · C. energi nuklir · D. energi cahaya
+  Kunci: **B** · Dari 100 bagian energi batu bara, 35 bagian menjadi listrik. Sisanya terutama menjadi kalor yang terbuang ke lingkungan.
 
 ## Dinamika, momentum & keseimbangan (FIS.C26.F.MEKANIKA)
 
-Materi: 4 · Soal: 9
+Materi: 4 · Soal: 12
 
 - [ ] **FIS.C26.F.MEKANIKA.Q.HUKUM_NEWTON_DAN_MOMENTUM_1** — Gaya 20 N bekerja pada benda bermassa 4 kg di atas lantai licin. Percepatan benda adalah …
   A. 0,2 m/s² · B. 5 m/s² · C. 16 m/s² · D. 80 m/s²
@@ -471,16 +576,25 @@ Materi: 4 · Soal: 9
 - [ ] **FIS.C26.F.MEKANIKA.Q.TORSI_DAN_KESEIMBANGAN_2** — Seorang anak bermassa 30 kg duduk 2 m dari poros jungkat-jungkit. Agar seimbang, anak bermassa 40 kg harus duduk pada jarak … dari poros di sisi lain.
   A. 1 m · B. 1,5 m · C. 2 m · D. 2,67 m
   Kunci: **B** · Στ = 0: 30 × 2 = 40 × x, jadi x = 1,5 m.
+- [ ] **FIS.C26.F.MEKANIKA.Q.TORSI_DAN_KESEIMBANGAN_3** — Dua anak mendorong sebuah pintu dari sisi yang berlawanan, sama-sama tegak lurus pintu. Anak pertama mendorong 17,5 N pada jarak 0,60 m dari engsel. Anak kedua mendorong pada jarak 0,45 m. Agar pintu tetap diam, gaya anak kedua harus …
+  A. 17,5 N · B. 23,3 N · C. 13,1 N · D. 10,5 N
+  Kunci: **B** · Agar diam, kedua torsi sama besar: 17,5 × 0,60 = F × 0,45, jadi F = 10,5 : 0,45 = 23,3 N.
 - [ ] **FIS.C26.F.MEKANIKA.Q.ROTASI_1** — Seorang penari berputar dengan kecepatan sudut 2 putaran/s. Ia merapatkan lengan sehingga momen inersianya menjadi setengah semula. Kecepatan sudutnya menjadi …
   A. 1 putaran/s · B. 2 putaran/s · C. 4 putaran/s · D. 8 putaran/s
   Kunci: **C** · I₁ω₁ = I₂ω₂: I × 2 = ½I × ω₂, jadi ω₂ = 4 putaran/s.
 - [ ] **FIS.C26.F.MEKANIKA.Q.ROTASI_2** — Silinder pejal bermassa 4 kg dan berjari-jari 0,5 m (I = ½mR²) diberi torsi 2 N·m. Percepatan sudutnya adalah …
   A. 1 rad/s² · B. 2 rad/s² · C. 4 rad/s² · D. 8 rad/s²
   Kunci: **C** · I = ½ × 4 × 0,25 = 0,5 kg·m². α = τ / I = 2 / 0,5 = 4 rad/s².
+- [ ] **FIS.C26.F.MEKANIKA.Q.ROTASI_3** — Seekor hamster duduk 0,10 m dari pusat piringan putar yang massanya diabaikan. Piringan berputar 1,0 putaran/s. Hamster lalu berjalan ke jarak 0,30 m dari pusat. Tanpa gesekan dan torsi luar, laju putarannya menjadi …
+  A. 0,33 putaran/s · B. 3,0 putaran/s · C. 9,0 putaran/s · D. 0,11 putaran/s
+  Kunci: **D** · Momentum sudut tetap. I = mr², jadi saat r menjadi 3 kali, I menjadi 9 kali dan laju putarannya menjadi 1/9 kali: sekitar 0,11 putaran/s.
+- [ ] **FIS.C26.F.MEKANIKA.Q.ROTASI_4** — Sebuah piringan yang mula-mula diam diberi torsi tetap selama 3,5 s. Momentum sudutnya menjadi 25 kg·m²/s. Besar torsinya sekitar …
+  A. 7,1 N·m · B. 0,14 N·m · C. 21,5 N·m · D. 87,5 N·m
+  Kunci: **A** · Torsi = perubahan momentum sudut : waktu = 25 : 3,5 ≈ 7,1 N·m.
 
 ## Fluida statis dan dinamis (FIS.C26.F.FLUIDA)
 
-Materi: 3 · Soal: 8
+Materi: 3 · Soal: 10
 
 - [ ] **FIS.C26.F.FLUIDA.Q.TEKANAN_DAN_GAYA_APUNG_1** — Tekanan hidrostatis pada kedalaman 5 m di bawah permukaan air (ρ = 1.000 kg/m³, g = 10 m/s²) adalah …
   A. 500 Pa · B. 5.000 Pa · C. 50.000 Pa · D. 500.000 Pa
@@ -497,6 +611,12 @@ Materi: 3 · Soal: 8
 - [ ] **FIS.C26.F.FLUIDA.Q.PASCAL_2** — Prinsip kerja rem hidrolik pada kendaraan berdasarkan hukum …
   A. Archimedes · B. Pascal · C. Bernoulli · D. Boyle
   Kunci: **B** · Tekanan dari pedal diteruskan oleh minyak rem ke semua roda: Hukum Pascal.
+- [ ] **FIS.C26.F.FLUIDA.Q.PASCAL_3** — Sebuah sistem hidrolik dirancang agar gaya keluarannya 100 kali gaya masukannya. Perbandingan diameter pengisap besar dan pengisap kecil adalah …
+  A. 100 : 1 · B. 50 : 1 · C. 1.000 : 1 · D. 10 : 1
+  Kunci: **D** · Perbandingan gaya = perbandingan luas = 100 : 1. Luas sebanding dengan kuadrat diameter, jadi perbandingan diameternya √100 = 10 : 1.
+- [ ] **FIS.C26.F.FLUIDA.Q.PASCAL_4** — Mobil 2.000 kg bertumpu pada pengisap besar dongkrak hidrolik yang berdiameter 24 cm. Pengisap kecilnya berdiameter 2 cm. Dengan g = 10 m/s², gaya pada pengisap kecil agar mobil terangkat sekitar …
+  A. 278 N · B. 139 N · C. 1.667 N · D. 20.000 N
+  Kunci: **B** · Perbandingan luas = (24 : 2)² = 144. Gaya pada pengisap kecil = 20.000 : 144 ≈ 139 N.
 - [ ] **FIS.C26.F.FLUIDA.Q.KONTINUITAS_DAN_BERNOULLI_1** — Air mengalir dalam pipa berpenampang 20 cm² dengan kecepatan 2 m/s, lalu masuk ke bagian yang penampangnya 5 cm². Kecepatan air di bagian sempit adalah …
   A. 0,5 m/s · B. 4 m/s · C. 8 m/s · D. 10 m/s
   Kunci: **C** · A₁v₁ = A₂v₂: 20 × 2 = 5 × v₂, jadi v₂ = 8 m/s.
@@ -509,7 +629,7 @@ Materi: 3 · Soal: 8
 
 ## Kalor dan termodinamika (FIS.C26.F.TERMAL)
 
-Materi: 3 · Soal: 7
+Materi: 3 · Soal: 9
 
 - [ ] **FIS.C26.F.TERMAL.Q.KALOR_DAN_PERUBAHAN_WUJUD_1** — Kalor yang diperlukan untuk memanaskan 2 kg air dari 20°C menjadi 70°C (c air = 4.200 J/kg°C) adalah …
   A. 42.000 J · B. 210.000 J · C. 420.000 J · D. 840.000 J
@@ -517,6 +637,12 @@ Materi: 3 · Soal: 7
 - [ ] **FIS.C26.F.TERMAL.Q.KALOR_DAN_PERUBAHAN_WUJUD_2** — Sebanyak 200 g air bersuhu 80°C dicampur dengan 300 g air bersuhu 20°C. Jika tidak ada kalor yang hilang, suhu akhir campuran adalah …
   A. 44°C · B. 50°C · C. 56°C · D. 40°C
   Kunci: **A** · Asas Black: 200(80 − T) = 300(T − 20) ⇒ 16.000 + 6.000 = 500T ⇒ T = 44°C.
+- [ ] **FIS.C26.F.TERMAL.Q.KALOR_DAN_PERUBAHAN_WUJUD_3** — Es 1,0 kg bersuhu 0 °C menyerap kalor 300 kJ. Kalor lebur es 334 kJ/kg. Suhu akhirnya adalah …
+  A. 0 °C · B. 5 °C · C. 10 °C · D. 20 °C
+  Kunci: **A** · Untuk melebur seluruhnya, es 1,0 kg perlu 334 kJ. Kalor 300 kJ belum cukup, jadi masih ada es dan suhunya tetap 0 °C.
+- [ ] **FIS.C26.F.TERMAL.Q.KALOR_DAN_PERUBAHAN_WUJUD_4** — Kalor yang diperlukan untuk mengubah 1,00 kg es bersuhu 0 °C menjadi air bersuhu 15 °C adalah … (kalor lebur 334 kJ/kg, c air = 4,19 kJ/kg·°C)
+  A. 334 kJ · B. 271 kJ · C. 397 kJ · D. 62,9 kJ
+  Kunci: **C** · Melebur: 1,00 × 334 = 334 kJ. Memanaskan air: 1,00 × 4,19 × 15 ≈ 62,9 kJ. Totalnya sekitar 397 kJ.
 - [ ] **FIS.C26.F.TERMAL.Q.HUKUM_I_TERMODINAMIKA_1** — Suatu gas menyerap kalor 500 J dan melakukan usaha 200 J. Perubahan energi dalam gas adalah …
   A. 200 J · B. 300 J · C. 500 J · D. 700 J
   Kunci: **B** · ΔU = Q − W = 500 − 200 = 300 J.
@@ -573,7 +699,7 @@ Materi: 4 · Soal: 11
 
 ## Rangkaian & elektromagnetisme (FIS.C26.F.ELEKTRO)
 
-Materi: 5 · Soal: 13
+Materi: 5 · Soal: 15
 
 - [ ] **FIS.C26.F.ELEKTRO.Q.HUKUM_RANGKAIAN_1** — Dua resistor 4 Ω dan 12 Ω disusun paralel. Hambatan penggantinya adalah …
   A. 3 Ω · B. 8 Ω · C. 16 Ω · D. 48 Ω
@@ -596,6 +722,12 @@ Materi: 5 · Soal: 13
 - [ ] **FIS.C26.F.ELEKTRO.Q.INDUKSI_ELEKTROMAGNETIK_2** — Transformator ideal memiliki 1.000 lilitan primer dan 200 lilitan sekunder. Jika tegangan primer 220 V, tegangan sekundernya adalah …
   A. 22 V · B. 44 V · C. 440 V · D. 1.100 V
   Kunci: **B** · Vₛ = Vₚ × Nₛ/Nₚ = 220 × 200/1.000 = 44 V.
+- [ ] **FIS.C26.F.ELEKTRO.Q.INDUKSI_ELEKTROMAGNETIK_3** — Fluks magnet yang menembus sebuah kawat satu lilitan berubah dari 3,5 Wb menjadi 1,5 Wb dalam 2,0 s. Besar GGL induksinya adalah …
+  A. 0,5 V · B. 2,0 V · C. 1,0 V · D. 4,0 V
+  Kunci: **C** · Perubahan fluks = 3,5 − 1,5 = 2,0 Wb. Besar GGL = N · ΔΦ/Δt = 1 × 2,0/2,0 = 1,0 V.
+- [ ] **FIS.C26.F.ELEKTRO.Q.INDUKSI_ELEKTROMAGNETIK_4** — Fluks magnet yang menembus sebuah kawat satu lilitan berhambatan 10 Ω berubah dari nol menjadi 10 Wb dalam 1,0 s. Besar arus induksinya adalah …
+  A. 1,0 A · B. 0,1 A · C. 10 A · D. 100 A
+  Kunci: **A** · GGL = 10 Wb : 1,0 s = 10 V. Arus = GGL : R = 10 : 10 = 1,0 A.
 - [ ] **FIS.C26.F.ELEKTRO.Q.AC_1** — Tegangan listrik PLN di rumah 220 V (nilai efektif). Tegangan maksimumnya kira-kira …
   A. 156 V · B. 220 V · C. 311 V · D. 440 V
   Kunci: **C** · Vₘ = V_ef × √2 = 220 × 1,41 ≈ 311 V.
@@ -617,7 +749,7 @@ Materi: 5 · Soal: 13
 
 ## Fisika modern & teknologi digital (FIS.C26.F.MODERN)
 
-Materi: 6 · Soal: 14
+Materi: 6 · Soal: 21
 
 - [ ] **FIS.C26.F.MODERN.Q.SEMI_1** — Silikon didoping dengan fosfor yang bervalensi 5. Jenis semikonduktor dan pembawa muatan mayoritasnya adalah …
   A. tipe-p, hole · B. tipe-n, elektron · C. tipe-n, hole · D. tipe-p, elektron
@@ -634,18 +766,36 @@ Materi: 6 · Soal: 14
 - [ ] **FIS.C26.F.MODERN.Q.REPRESENTASI_BINER_DAN_LOGIKA_2** — Gerbang logika AND diberi masukan A = 1 dan B = 0. Keluarannya adalah …
   A. 0 · B. 1 · C. 10 · D. tidak tentu
   Kunci: **A** · AND hanya menghasilkan 1 jika semua masukan bernilai 1. Karena B = 0, keluarannya 0.
+- [ ] **FIS.C26.F.MODERN.Q.REPRESENTASI_BINER_DAN_LOGIKA_3** — Bilangan biner 10101 sama dengan bilangan desimal …
+  A. 11 · B. 20 · C. 21 · D. 42
+  Kunci: **C** · 10101 = 1×16 + 0×8 + 1×4 + 0×2 + 1×1 = 21.
+- [ ] **FIS.C26.F.MODERN.Q.REPRESENTASI_BINER_DAN_LOGIKA_4** — Bilangan desimal 12 jika ditulis dalam biner adalah …
+  A. 1010 · B. 1001 · C. 1100 · D. 1110
+  Kunci: **C** · 12 = 8 + 4 = 1×8 + 1×4 + 0×2 + 0×1, jadi binernya 1100.
 - [ ] **FIS.C26.F.MODERN.Q.RELATIVITAS_1** — Sebuah pesawat bergerak dengan kecepatan 0,6c. Menurut awak pesawat, perjalanan berlangsung 8 tahun. Menurut pengamat di bumi, perjalanan itu berlangsung …
   A. 6,4 tahun · B. 8 tahun · C. 10 tahun · D. 12,5 tahun
   Kunci: **C** · γ = 1/√(1 − 0,36) = 1,25. Δt = 1,25 × 8 = 10 tahun.
 - [ ] **FIS.C26.F.MODERN.Q.RELATIVITAS_2** — Sebuah batang yang panjangnya 5 m bergerak searah panjangnya dengan kecepatan 0,8c. Panjang batang menurut pengamat diam adalah …
   A. 3 m · B. 4 m · C. 5 m · D. 8,3 m
   Kunci: **A** · √(1 − 0,64) = 0,6, jadi L = 5 × 0,6 = 3 m.
+- [ ] **FIS.C26.F.MODERN.Q.RELATIVITAS_3** — Partikel π-meson bergerak dengan kelajuan 0,90c. Menurut kerangka diam partikel, umurnya 26,0 ns. Menurut pengamat di laboratorium, umurnya sekitar …
+  A. 59,6 ns · B. 26,0 ns · C. 11,3 ns · D. 137 ns
+  Kunci: **A** · γ = 1/√(1 − 0,90²) = 1/√0,19 ≈ 2,294. Umur di laboratorium = 2,294 × 26,0 ≈ 59,6 ns.
+- [ ] **FIS.C26.F.MODERN.Q.RELATIVITAS_4** — Jarak dua titik adalah 1,00 km menurut pengamat yang diam terhadap kedua titik itu. Pengamat lain yang bergerak mengukurnya 0,800 km. Kelajuan pengamat kedua, dinyatakan dalam c, adalah …
+  A. 0,2c · B. 0,36c · C. 0,8c · D. 0,6c
+  Kunci: **D** · L = L₀√(1 − v²/c²), jadi 0,8 = √(1 − v²/c²). Maka v²/c² = 1 − 0,64 = 0,36 dan v = 0,6c, yaitu 1,80 × 10⁸ m/s.
 - [ ] **FIS.C26.F.MODERN.Q.KUANTUM_DAN_INTI_ATOM_1** — Energi sebuah foton sebanding dengan …
   A. panjang gelombangnya · B. frekuensinya · C. intensitas cahaya · D. kecepatan cahaya saja
   Kunci: **B** · E = h · f: energi foton sebanding dengan frekuensi (dan berbanding terbalik dengan panjang gelombang).
 - [ ] **FIS.C26.F.MODERN.Q.KUANTUM_DAN_INTI_ATOM_2** — Foton berenergi 5 eV mengenai logam yang fungsi kerjanya 2 eV. Energi kinetik maksimum elektron yang terlepas adalah …
   A. 2 eV · B. 3 eV · C. 5 eV · D. 7 eV
   Kunci: **B** · Ekₘₐₖₛ = 5 − 2 = 3 eV.
+- [ ] **FIS.C26.F.MODERN.Q.KUANTUM_DAN_INTI_ATOM_3** — Logam natrium dengan energi ikat 2,28 eV disinari cahaya berpanjang gelombang 450 nm. Energi kinetik maksimum elektron yang terlepas sekitar … (hc = 1.240 eV·nm)
+  A. 2,28 eV · B. 0,48 eV · C. 2,76 eV · D. 5,04 eV
+  Kunci: **B** · Energi foton = 1.240 : 450 ≈ 2,76 eV. Energi kinetik maksimum = 2,76 − 2,28 = 0,48 eV.
+- [ ] **FIS.C26.F.MODERN.Q.KUANTUM_DAN_INTI_ATOM_4** — Energi ikat elektron pada perak 4,73 eV. Panjang gelombang terbesar yang masih dapat melepaskan elektron dari perak sekitar … (hc = 1.240 eV·nm)
+  A. 124 nm · B. 262 nm · C. 473 nm · D. 587 nm
+  Kunci: **B** · Energi foton minimal sama dengan energi ikat: λ = 1.240 : 4,73 ≈ 262 nm. Cahaya tampak kira-kira 400–700 nm, jadi radiasi ini ultraviolet.
 - [ ] **FIS.C26.F.MODERN.Q.INTI_ATOM_1** — Inti uranium-235 memiliki nomor atom 92. Jumlah neutron dalam inti tersebut adalah …
   A. 92 · B. 143 · C. 235 · D. 327
   Kunci: **B** · N = A − Z = 235 − 92 = 143.
@@ -661,6 +811,9 @@ Materi: 6 · Soal: 14
 - [ ] **FIS.C26.F.MODERN.Q.INTI_2** — Sampel radioaktif 64 g meluruh menjadi 4 g dalam 20 hari. Waktu paruh unsur tersebut adalah …
   A. 4 hari · B. 5 hari · C. 10 hari · D. 16 hari
   Kunci: **B** · 64 → 4 g berarti 4 kali paruh. T = 20 / 4 = 5 hari.
+- [ ] **FIS.C26.F.MODERN.Q.INTI_3** — Konstanta peluruhan suatu bahan radioaktif 0,05 per sekon. Bahan itu tidak habis dalam 20 sekon. Bagian inti yang masih tersisa setelah 20 sekon sekitar … (e ≈ 2,72)
+  A. 0 · B. 0,05 · C. 0,63 · D. 0,37
+  Kunci: **D** · Sisa = e^(−λt) = e^(−0,05 × 20) = e⁻¹ = 1 : 2,72 ≈ 0,37. Tiap sekon yang meluruh adalah 5% dari inti yang tersisa saat itu, bukan 5% dari jumlah awal.
 
 ## Partikel penyusun materi (KIM.C26.E.ATOM)
 
@@ -731,7 +884,7 @@ Materi: 4 · Soal: 11
 
 ## Struktur atom, periodisitas & ikatan (KIM.C26.F.STRUKTUR)
 
-Materi: 4 · Soal: 11
+Materi: 4 · Soal: 13
 
 - [ ] **KIM.C26.F.STRUKTUR.Q.STRUKTUR_ELEKTRON_DAN_PERIODIK_1** — Konfigurasi elektron atom ₁₂Mg adalah …
   A. 1s² 2s² 2p⁶ 3s² · B. 1s² 2s² 2p⁸ · C. 1s² 2s² 2p⁶ 3p² · D. 1s² 2s⁶ 2p⁴
@@ -745,6 +898,12 @@ Materi: 4 · Soal: 11
 - [ ] **KIM.C26.F.STRUKTUR.Q.PERIODIK_2** — Di antara unsur berikut, yang memiliki keelektronegatifan paling besar adalah …
   A. Na · B. Cl · C. F · D. I
   Kunci: **C** · Keelektronegatifan makin besar ke kanan dan ke atas; F berada di kanan atas (tanpa gas mulia).
+- [ ] **KIM.C26.F.STRUKTUR.Q.PERIODIK_3** — Di antara unsur Mg, Sr, Si, Cl, dan I, yang jari-jari atomnya paling kecil adalah …
+  A. Mg · B. Si · C. Cl · D. Sr · E. I
+  Kunci: **C** · Jari-jari atom mengecil ke kanan dan membesar ke bawah. Mg, Si, dan Cl ada di periode 3, dan Cl paling kanan. Sr dan I ada di periode 5, jadi lebih besar.
+- [ ] **KIM.C26.F.STRUKTUR.Q.PERIODIK_4** — Urutan ion K⁺, Ca²⁺, Al³⁺, dan Si⁴⁺ dari jari-jari terkecil ke terbesar adalah …
+  A. Si⁴⁺ < Al³⁺ < Ca²⁺ < K⁺ · B. K⁺ < Ca²⁺ < Al³⁺ < Si⁴⁺ · C. Al³⁺ < Si⁴⁺ < K⁺ < Ca²⁺ · D. Si⁴⁺ < Al³⁺ < K⁺ < Ca²⁺
+  Kunci: **A** · Si⁴⁺ dan Al³⁺ punya 10 elektron, sedangkan Ca²⁺ dan K⁺ punya 18 elektron sehingga lebih besar. Pada jumlah elektron yang sama, ion dengan proton lebih banyak lebih kecil.
 - [ ] **KIM.C26.F.STRUKTUR.Q.IKATAN_DAN_GAYA_ANTARMOLEKUL_1** — Pasangan unsur yang membentuk ikatan ion adalah …
   A. ₁H dan ₁₇Cl · B. ₁₁Na dan ₁₇Cl · C. ₆C dan ₈O · D. ₇N dan ₁H
   Kunci: **B** · Na adalah logam yang mudah melepas elektron, Cl nonlogam yang mudah menerima elektron: ikatan ion.
@@ -769,7 +928,7 @@ Materi: 4 · Soal: 11
 
 ## Termokimia dan laju reaksi (KIM.C26.F.TERMOKIMIA)
 
-Materi: 4 · Soal: 9
+Materi: 4 · Soal: 14
 
 - [ ] **KIM.C26.F.TERMOKIMIA.Q.ENTALPI_REAKSI_1** — Saat dua larutan dicampur, suhu campuran naik. Reaksi tersebut termasuk …
   A. eksoterm, ΔH negatif · B. eksoterm, ΔH positif · C. endoterm, ΔH negatif · D. endoterm, ΔH positif
@@ -786,22 +945,37 @@ Materi: 4 · Soal: 9
 - [ ] **KIM.C26.F.TERMOKIMIA.Q.HESS_2** — Diketahui ΔHf° CO₂ = −394 kJ/mol, H₂O = −286 kJ/mol, dan CH₄ = −75 kJ/mol. ΔH pembakaran CH₄ + 2O₂ → CO₂ + 2H₂O adalah …
   A. −891 kJ · B. −605 kJ · C. −1.041 kJ · D. +891 kJ
   Kunci: **A** · (−394 + 2 × (−286)) − (−75) = −966 + 75 = −891 kJ.
+- [ ] **KIM.C26.F.TERMOKIMIA.Q.HESS_3** — Diketahui N₂ + 2O₂ → 2NO₂ dengan ΔH = +66,4 kJ dan 2NO + O₂ → 2NO₂ dengan ΔH = −114,1 kJ. Perubahan entalpi pembentukan NO adalah …
+  A. 180,5 kJ/mol · B. −23,9 kJ/mol · C. −90,3 kJ/mol · D. 90,3 kJ/mol
+  Kunci: **D** · Balik reaksi kedua (+114,1 kJ) lalu jumlahkan dengan reaksi pertama: N₂ + O₂ → 2NO, ΔH = 66,4 + 114,1 = 180,5 kJ. Untuk 1 mol NO, ΔH = 180,5 : 2 ≈ 90,3 kJ/mol.
 - [ ] **KIM.C26.F.TERMOKIMIA.Q.LAJU_DAN_ENERGI_AKTIVASI_1** — Katalis mempercepat laju reaksi dengan cara …
   A. menaikkan energi aktivasi · B. menurunkan energi aktivasi · C. mengubah nilai ΔH · D. menambah jumlah pereaksi
   Kunci: **B** · Katalis menyediakan jalur reaksi dengan energi aktivasi lebih rendah.
 - [ ] **KIM.C26.F.TERMOKIMIA.Q.LAJU_DAN_ENERGI_AKTIVASI_2** — Serbuk CaCO₃ bereaksi lebih cepat dengan HCl dibandingkan bongkahan CaCO₃ yang massanya sama karena …
   A. suhunya lebih tinggi · B. luas permukaan bidang sentuhnya lebih besar · C. konsentrasinya lebih besar · D. energi aktivasinya lebih tinggi
   Kunci: **B** · Serbuk memiliki luas permukaan lebih besar sehingga tumbukan dengan HCl lebih sering.
+- [ ] **KIM.C26.F.TERMOKIMIA.Q.LAJU_DAN_ENERGI_AKTIVASI_3** — Molekul pereaksi sudah bertumbukan dengan arah yang tepat, tetapi tidak bereaksi. Artinya, energi tumbukannya lebih kecil daripada …
+  A. entalpi reaksi · B. energi aktivasi · C. energi hasil reaksi
+  Kunci: **B** · Tumbukan menghasilkan reaksi hanya jika arahnya tepat dan energinya cukup untuk melewati energi aktivasi.
+- [ ] **KIM.C26.F.TERMOKIMIA.Q.LAJU_DAN_ENERGI_AKTIVASI_4** — Laju suatu reaksi menjadi dua kali lipat setiap kenaikan suhu 10 °C. Dibandingkan pada 25 °C, laju reaksi pada 45 °C adalah …
+  A. 2 kali · B. 4 kali · C. 8 kali · D. 20 kali
+  Kunci: **B** · Kenaikan 20 °C berarti dua kali penggandaan: 2 × 2 = 4 kali.
 - [ ] **KIM.C26.F.TERMOKIMIA.Q.LAJU_1** — Pada suatu reaksi, ketika konsentrasi A dinaikkan dua kali (konsentrasi lain tetap), laju reaksi menjadi empat kali. Orde reaksi terhadap A adalah …
   A. 0 · B. 1 · C. 2 · D. 4
   Kunci: **C** · 2ᵐ = 4, jadi m = 2.
 - [ ] **KIM.C26.F.TERMOKIMIA.Q.LAJU_2** — Data reaksi A + B → C: (1) [A] = 0,1, [B] = 0,1, v = 4; (2) [A] = 0,2, [B] = 0,1, v = 8; (3) [A] = 0,1, [B] = 0,2, v = 16. Persamaan laju reaksinya adalah …
   A. v = k[A][B] · B. v = k[A]²[B] · C. v = k[A][B]² · D. v = k[A]²[B]²
   Kunci: **C** · Dari (1) ke (2): [A] × 2, v × 2 ⇒ orde A = 1. Dari (1) ke (3): [B] × 2, v × 4 ⇒ orde B = 2.
+- [ ] **KIM.C26.F.TERMOKIMIA.Q.LAJU_3** — Reaksi CO(g) + NO₂(g) → CO₂(g) + NO(g) memiliki hukum laju v = k[NO₂]². Jika konsentrasi CO dinaikkan tiga kali dan konsentrasi NO₂ tetap, lajunya menjadi …
+  A. 3 kali · B. 6 kali · C. 9 kali · D. tetap
+  Kunci: **D** · CO tidak ada di hukum laju (ordenya nol), jadi perubahan konsentrasinya tidak memengaruhi laju.
+- [ ] **KIM.C26.F.TERMOKIMIA.Q.LAJU_4** — Data reaksi 2NO + Cl₂ → 2NOCl: (1) [NO] = 0,50, [Cl₂] = 0,50, v = 1,14; (2) [NO] = 1,00, [Cl₂] = 0,50, v = 4,56; (3) [NO] = 1,00, [Cl₂] = 1,00, v = 9,12. Hukum lajunya adalah …
+  A. v = k[NO]²[Cl₂] · B. v = k[NO][Cl₂]² · C. v = k[NO][Cl₂] · D. v = k[NO]²[Cl₂]²
+  Kunci: **A** · Data 1 ke 2: [NO] dua kali, laju 4 kali, jadi orde NO = 2. Data 2 ke 3: [Cl₂] dua kali, laju 2 kali, jadi orde Cl₂ = 1.
 
 ## Kesetimbangan & asam-basa (KIM.C26.F.SETIMBANG)
 
-Materi: 4 · Soal: 12
+Materi: 4 · Soal: 16
 
 - [ ] **KIM.C26.F.SETIMBANG.Q.KESETIMBANGAN_DINAMIS_1** — Pada kesetimbangan N₂(g) + 3H₂(g) ⇌ 2NH₃(g), jika tekanan diperbesar, kesetimbangan bergeser ke …
   A. kiri, NH₃ berkurang · B. kanan, NH₃ bertambah · C. tidak bergeser · D. kiri, N₂ berkurang
@@ -809,12 +983,24 @@ Materi: 4 · Soal: 12
 - [ ] **KIM.C26.F.SETIMBANG.Q.KESETIMBANGAN_DINAMIS_2** — Pada kesetimbangan N₂ + 3H₂ ⇌ 2NH₃ dengan ΔH = −92 kJ, jika suhu dinaikkan, kesetimbangan bergeser ke …
   A. kanan · B. kiri · C. tidak bergeser · D. kanan lalu kiri
   Kunci: **B** · Reaksi maju eksoterm, sehingga reaksi balik endoterm. Suhu naik menggeser ke arah endoterm, yaitu kiri.
+- [ ] **KIM.C26.F.SETIMBANG.Q.KESETIMBANGAN_DINAMIS_3** — Pada keadaan setimbang, laju reaksi maju dibandingkan dengan laju reaksi balik adalah …
+  A. lebih besar · B. sama · C. lebih kecil
+  Kunci: **B** · Pada kesetimbangan, kedua reaksi tetap berjalan dengan laju yang sama, sehingga konsentrasi setiap zat tetap. Konsentrasi pereaksi dan hasil reaksi tidak harus sama besar.
+- [ ] **KIM.C26.F.SETIMBANG.Q.KESETIMBANGAN_DINAMIS_4** — Hidrazina dibuat lewat kesetimbangan N₂(g) + 2H₂(g) ⇌ N₂H₄(g). Jika volume wadah diperbesar pada suhu tetap, kesetimbangan bergeser ke …
+  A. kiri · B. kanan · C. tidak bergeser
+  Kunci: **A** · Volume yang lebih besar menurunkan tekanan, jadi kesetimbangan bergeser ke sisi dengan mol gas lebih banyak, yaitu kiri (3 mol gas). Agar hidrazina bertambah, volumenya harus diperkecil.
 - [ ] **KIM.C26.F.SETIMBANG.Q.KONSTANTA_1** — Rumus Kc untuk reaksi 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) adalah …
   A. [SO₃]² / ([SO₂]²[O₂]) · B. [SO₂]²[O₂] / [SO₃]² · C. [SO₃] / ([SO₂][O₂]) · D. 2[SO₃] / (2[SO₂] + [O₂])
   Kunci: **A** · Produk di pembilang, pereaksi di penyebut, masing-masing dipangkatkan koefisiennya.
 - [ ] **KIM.C26.F.SETIMBANG.Q.KONSTANTA_2** — Dalam wadah 1 liter, kesetimbangan H₂ + I₂ ⇌ 2HI mengandung 0,1 mol H₂, 0,1 mol I₂, dan 0,8 mol HI. Nilai Kc adalah …
   A. 8 · B. 16 · C. 64 · D. 80
   Kunci: **C** · Kc = (0,8)² / (0,1 × 0,1) = 0,64 / 0,01 = 64.
+- [ ] **KIM.C26.F.SETIMBANG.Q.KONSTANTA_3** — Pada kesetimbangan SO₂(g) + NO₂(g) ⇌ NO(g) + SO₃(g) terdapat [SO₂] = 0,2 M, [NO₂] = 0,1 M, [NO] = 0,4 M, dan [SO₃] = 0,2 M. Nilai Kc adalah …
+  A. 4 · B. 0,25 · C. 2 · D. 40
+  Kunci: **A** · Kc = [NO][SO₃] : ([SO₂][NO₂]) = (0,4 × 0,2) : (0,2 × 0,1) = 0,08 : 0,02 = 4.
+- [ ] **KIM.C26.F.SETIMBANG.Q.KONSTANTA_4** — Sebanyak 0,72 mol PCl₅ dipanaskan dalam wadah 1,00 L. Pada kesetimbangan PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) terdapat 0,40 mol PCl₃ dan 0,40 mol Cl₂. Nilai Kc adalah …
+  A. 0,22 · B. 1,25 · C. 0,50 · D. 2,0
+  Kunci: **C** · PCl₅ yang tersisa = 0,72 − 0,40 = 0,32 M. Kc = (0,40 × 0,40) : 0,32 = 0,50.
 - [ ] **KIM.C26.F.SETIMBANG.Q.ASAM_BASA_DAN_PH_1** — pH larutan HCl 0,01 M adalah …
   A. 1 · B. 2 · C. 12 · D. 0,01
   Kunci: **B** · [H⁺] = 0,01 = 10⁻² M, jadi pH = 2.
@@ -842,7 +1028,7 @@ Materi: 4 · Soal: 12
 
 ## Senyawa karbon & makromolekul (KIM.C26.F.KARBON)
 
-Materi: 4 · Soal: 10
+Materi: 4 · Soal: 14
 
 - [ ] **KIM.C26.F.KARBON.Q.STRUKTUR_DAN_GUGUS_FUNGSI_1** — Senyawa CH₃–CH₂–OH termasuk golongan …
   A. alkana · B. alkohol · C. aldehida · D. eter
@@ -859,6 +1045,12 @@ Materi: 4 · Soal: 10
 - [ ] **KIM.C26.F.KARBON.Q.BIOMOLEKUL_2** — Monomer penyusun protein adalah …
   A. glukosa · B. asam amino · C. asam lemak · D. nukleotida
   Kunci: **B** · Protein adalah polimer asam amino yang dihubungkan ikatan peptida.
+- [ ] **KIM.C26.F.KARBON.Q.BIOMOLEKUL_3** — Saat amilum dicerna menjadi glukosa, polimer dipecah menjadi monomernya. Jenis reaksinya adalah …
+  A. kondensasi · B. dehidrasi · C. hidrolisis · D. adisi
+  Kunci: **C** · Pada hidrolisis, molekul air memutus ikatan antarmonomer. Kondensasi (dehidrasi) adalah kebalikannya: monomer bergabung dan melepas air.
+- [ ] **KIM.C26.F.KARBON.Q.BIOMOLEKUL_4** — Selulosa dan amilum tersusun atas banyak unit glukosa. Keduanya termasuk golongan karbohidrat yang disebut …
+  A. polisakarida · B. monosakarida · C. disakarida
+  Kunci: **A** · Poli berarti banyak: polisakarida tersusun atas banyak monosakarida yang saling berikatan.
 - [ ] **KIM.C26.F.KARBON.Q.ISOMER_1** — Isomer fungsi dari 1-propanol (C₃H₈O) adalah …
   A. propanal · B. propanon · C. metoksietana · D. asam propanoat
   Kunci: **C** · Alkohol berisomer fungsi dengan eter. Metoksietana (CH₃–O–C₂H₅) juga C₃H₈O.
@@ -874,6 +1066,12 @@ Materi: 4 · Soal: 10
 - [ ] **KIM.C26.F.KARBON.Q.POLIMER_2** — Ciri polimerisasi kondensasi adalah …
   A. monomer memiliki ikatan rangkap · B. terlepas molekul kecil seperti H₂O · C. tidak ada zat lain yang terbentuk · D. hanya terjadi pada plastik
   Kunci: **B** · Pada kondensasi, setiap ikatan baru melepas molekul kecil seperti air.
+- [ ] **KIM.C26.F.KARBON.Q.POLIMER_3** — Teflon dibuat lewat polimerisasi tetrafluoroetena, CF₂=CF₂. Unit ulang pada polimernya adalah …
+  A. –CF₂=CF₂– · B. –CHF–CHF– · C. –CF=CF– · D. –CF₂–CF₂–
+  Kunci: **D** · Ikatan rangkap dua C=C terbuka dan tiap atom C menyambung ke unit di sebelahnya, jadi unit ulangnya –CF₂–CF₂– dengan ikatan tunggal.
+- [ ] **KIM.C26.F.KARBON.Q.POLIMER_4** — Saat etena menjadi polietilena, hibridisasi atom karbonnya berubah dari sp² menjadi …
+  A. sp · B. sp³ · C. sp³d
+  Kunci: **B** · Karbon pada etena berikatan rangkap dua (sp²). Setelah ikatan rangkap terbuka, tiap karbon punya empat ikatan tunggal (sp³).
 
 ## Keanekaragaman dan konservasi (BIO.C26.E.BIODIVERSITAS)
 
@@ -909,7 +1107,7 @@ Materi: 3 · Soal: 9
 
 ## Virus, bakteri, dan jamur (BIO.C26.E.MIKROBA)
 
-Materi: 4 · Soal: 10
+Materi: 4 · Soal: 12
 
 - [ ] **BIO.C26.E.MIKROBA.Q.BAKTERI_STRUKTUR_DAN_REPRODUKSI_1** — Ciri khas bakteri yang membedakannya dari jamur adalah …
   A. memiliki dinding sel · B. tidak memiliki membran inti · C. berkembang biak · D. bersifat heterotrof
@@ -923,6 +1121,12 @@ Materi: 4 · Soal: 10
 - [ ] **BIO.C26.E.MIKROBA.Q.PERAN_MIKROORGANISME_2** — Bakteri yang bersimbiosis dengan akar kacang-kacangan dan mengikat nitrogen dari udara adalah …
   A. Rhizobium · B. Salmonella · C. Streptococcus · D. Clostridium
   Kunci: **A** · Rhizobium membentuk bintil akar dan mengikat N₂ sehingga tanah lebih subur.
+- [ ] **BIO.C26.E.MIKROBA.Q.PERAN_MIKROORGANISME_3** — Pemanfaatan mikroorganisme untuk membersihkan zat pencemar dari lingkungan, misalnya tumpahan minyak, disebut …
+  A. bioremediasi · B. fermentasi · C. fiksasi nitrogen · D. pasteurisasi
+  Kunci: **A** · Dalam bioremediasi, mikroorganisme menguraikan zat pencemar menjadi zat yang lebih aman.
+- [ ] **BIO.C26.E.MIKROBA.Q.PERAN_MIKROORGANISME_4** — Bakteri asam laktat membuat bakteri patogen sulit tumbuh di yoghurt karena bakteri ini menurunkan … susu.
+  A. suhu · B. kadar protein · C. massa jenis · D. pH
+  Kunci: **D** · Bakteri asam laktat menghasilkan asam laktat. Asam ini menurunkan pH, dan sebagian besar bakteri patogen sulit tumbuh pada suasana asam.
 - [ ] **BIO.C26.E.MIKROBA.Q.VIRUS_1** — Virus disebut aseluler karena …
   A. berukuran sangat kecil · B. tidak memiliki struktur sel · C. dapat dikristalkan · D. hanya memiliki DNA
   Kunci: **B** · Virus hanya terdiri dari asam nukleat dan selubung protein, tanpa membran sel, sitoplasma, atau organel.
@@ -944,7 +1148,7 @@ Materi: 4 · Soal: 10
 
 ## Keseimbangan ekosistem dan iklim (BIO.C26.E.EKOSISTEM)
 
-Materi: 3 · Soal: 7
+Materi: 3 · Soal: 8
 
 - [ ] **BIO.C26.E.EKOSISTEM.Q.JARING_MAKANAN_DAN_POPULASI_1** — Pada rantai makanan padi → tikus → ular → elang, yang berperan sebagai konsumen tingkat II adalah …
   A. padi · B. tikus · C. ular · D. elang
@@ -958,6 +1162,9 @@ Materi: 3 · Soal: 7
 - [ ] **BIO.C26.E.EKOSISTEM.Q.SIKLUS_KARBON_DAN_LINGKUNGAN_2** — Penebangan hutan secara besar-besaran meningkatkan kadar CO₂ di atmosfer karena …
   A. hutan menghasilkan CO₂ saat tumbuh · B. fotosintesis berkurang dan karbon dari kayu dilepaskan saat dibakar atau membusuk · C. tanah menyerap lebih banyak CO₂ · D. hewan hutan berhenti bernapas
   Kunci: **B** · Penyerap CO₂ berkurang, sementara karbon yang tersimpan di kayu kembali ke udara.
+- [ ] **BIO.C26.E.EKOSISTEM.Q.SIKLUS_KARBON_DAN_LINGKUNGAN_3** — Di atmosfer, karbon terutama terdapat sebagai gas dengan rumus kimia …
+  A. CO · B. CH₄ · C. CO₂ · D. CO₃²⁻
+  Kunci: **C** · Karbon di atmosfer terutama berupa gas karbon dioksida (CO₂). Tumbuhan mengambilnya lewat fotosintesis, lalu respirasi dan pembakaran mengembalikannya ke udara.
 - [ ] **BIO.C26.E.EKOSISTEM.Q.DAYA_DUKUNG_1** — Populasi rusa di sebuah pulau meningkat pesat lalu stabil pada jumlah tertentu. Jumlah maksimum yang dapat didukung lingkungan itu disebut …
   A. densitas · B. daya dukung · C. natalitas · D. mortalitas
   Kunci: **B** · Daya dukung adalah jumlah populasi maksimum yang dapat dipertahankan oleh sumber daya lingkungan.
@@ -970,7 +1177,7 @@ Materi: 3 · Soal: 7
 
 ## Struktur sel dan bioproses (BIO.C26.F.SEL)
 
-Materi: 5 · Soal: 13
+Materi: 5 · Soal: 17
 
 - [ ] **BIO.C26.F.SEL.Q.ORGANEL_SEL_1** — Organel tempat berlangsungnya respirasi sel untuk menghasilkan ATP adalah …
   A. ribosom · B. mitokondria · C. badan Golgi · D. lisosom
@@ -984,12 +1191,24 @@ Materi: 5 · Soal: 13
 - [ ] **BIO.C26.F.SEL.Q.ENZIM_DAN_METABOLISME_2** — Amilase dapat menguraikan amilum tetapi tidak dapat menguraikan protein. Hal ini menunjukkan sifat enzim yang …
   A. bekerja bolak-balik · B. bekerja secara spesifik · C. tidak tahan panas · D. diperlukan dalam jumlah sedikit
   Kunci: **B** · Enzim hanya bekerja pada substrat yang bentuknya cocok dengan sisi aktifnya: spesifik.
+- [ ] **BIO.C26.F.SEL.Q.ENZIM_DAN_METABOLISME_3** — Sisi aktif enzim sedikit berubah bentuk saat substrat menempel, seperti dua orang yang saling menyesuaikan saat berpelukan. Model ikatan enzim dan substrat ini disebut …
+  A. lock and key · B. mosaik fluida · C. induced fit · D. umpan balik
+  Kunci: **C** · Pada model induced fit (kecocokan terinduksi), sisi aktif menyesuaikan bentuknya dengan substrat. Pada model lock and key (gembok dan kunci), bentuknya sudah pas sejak awal.
+- [ ] **BIO.C26.F.SEL.Q.ENZIM_DAN_METABOLISME_4** — Sebuah enzim sudah mengatalisis satu reaksi sampai selesai. Jumlah enzim itu sekarang dibandingkan sebelum reaksi adalah …
+  A. berkurang · B. bertambah · C. tetap
+  Kunci: **C** · Enzim adalah katalis, jadi tidak habis dalam reaksi. Setelah melepas hasil reaksi, enzim yang sama dapat dipakai lagi.
 - [ ] **BIO.C26.F.SEL.Q.TRANSPORT_1** — Sel darah merah dimasukkan ke dalam air murni. Yang akan terjadi adalah sel …
   A. mengerut karena air keluar · B. menggembung lalu pecah karena air masuk · C. tetap karena tidak ada perpindahan · D. membelah diri
   Kunci: **B** · Air murni hipotonis terhadap sel, sehingga air masuk secara osmosis sampai sel pecah (lisis).
 - [ ] **BIO.C26.F.SEL.Q.TRANSPORT_2** — Perbedaan transpor aktif dengan difusi adalah transpor aktif …
   A. tidak memerlukan energi · B. memerlukan ATP dan dapat melawan gradien konsentrasi · C. hanya memindahkan air · D. hanya terjadi pada tumbuhan
   Kunci: **B** · Transpor aktif memakai energi ATP untuk memindahkan zat dari konsentrasi rendah ke tinggi.
+- [ ] **BIO.C26.F.SEL.Q.TRANSPORT_3** — Cairan tubuh ikan air tawar lebih pekat daripada air di sekitarnya. Lewat osmosis, air cenderung …
+  A. masuk ke tubuh ikan · B. keluar dari tubuh ikan · C. tidak berpindah
+  Kunci: **A** · Air bergerak dari larutan yang encer ke larutan yang lebih pekat, yaitu masuk ke tubuh ikan. Karena itu ikan air tawar mengeluarkan banyak urine yang encer.
+- [ ] **BIO.C26.F.SEL.Q.TRANSPORT_4** — Setiap siklus, pompa natrium-kalium mengeluarkan 3 Na⁺ dan memasukkan 2 K⁺. Akibatnya, muatan bagian dalam sel menjadi lebih …
+  A. negatif · B. positif · C. netral
+  Kunci: **A** · Setiap siklus, sel kehilangan 3 muatan positif tetapi hanya mendapat 2. Selisih satu muatan itu membuat bagian dalam sel lebih negatif.
 - [ ] **BIO.C26.F.SEL.Q.RESPIRASI_1** — Tahap respirasi aerob yang menghasilkan ATP paling banyak adalah …
   A. glikolisis · B. dekarboksilasi oksidatif · C. siklus Krebs · D. transpor elektron
   Kunci: **D** · Transpor elektron di membran dalam mitokondria menghasilkan sebagian besar ATP (sekitar 32–34).
@@ -1052,7 +1271,7 @@ Materi: 4 · Soal: 11
 
 ## Bioteknologi modern (BIO.C26.F.BIOTEK)
 
-Materi: 3 · Soal: 7
+Materi: 3 · Soal: 11
 
 - [ ] **BIO.C26.F.BIOTEK.Q.REKAYASA_DAN_ANALISIS_DNA_1** — Enzim yang digunakan untuk memotong DNA pada urutan basa tertentu dalam rekayasa genetika adalah …
   A. ligase · B. enzim restriksi · C. amilase · D. DNA polimerase
@@ -1060,6 +1279,12 @@ Materi: 3 · Soal: 7
 - [ ] **BIO.C26.F.BIOTEK.Q.REKAYASA_DAN_ANALISIS_DNA_2** — Produksi insulin manusia oleh bakteri Escherichia coli memanfaatkan teknik …
   A. kultur jaringan · B. fermentasi konvensional · C. DNA rekombinan · D. hibridisasi
   Kunci: **C** · Gen insulin manusia disisipkan ke plasmid bakteri sehingga bakteri memproduksi insulin.
+- [ ] **BIO.C26.F.BIOTEK.Q.REKAYASA_DAN_ANALISIS_DNA_3** — Pada elektroforesis gel, potongan DNA yang bergerak paling jauh adalah potongan yang …
+  A. paling panjang · B. paling pendek · C. paling banyak gennya
+  Kunci: **B** · Potongan pendek lebih mudah melewati pori gel, jadi bergerak lebih jauh. Karena itu potongan yang panjangnya berbeda membentuk pita di posisi yang berbeda.
+- [ ] **BIO.C26.F.BIOTEK.Q.REKAYASA_DAN_ANALISIS_DNA_4** — DNA melingkar kecil milik bakteri yang dipakai sebagai pembawa (vektor) untuk memasukkan gen asing ke dalam sel bakteri disebut …
+  A. kromosom · B. plasmid · C. ribosom · D. enzim restriksi
+  Kunci: **B** · Gen asing disisipkan ke plasmid, lalu plasmid dimasukkan ke sel bakteri. Saat bakteri membelah, gen itu ikut diperbanyak.
 - [ ] **BIO.C26.F.BIOTEK.Q.PCR_1** — Urutan tahap dalam satu siklus PCR yang benar adalah …
   A. annealing – denaturasi – ekstensi · B. denaturasi – annealing – ekstensi · C. ekstensi – denaturasi – annealing · D. denaturasi – ekstensi – annealing
   Kunci: **B** · Untai dipisahkan dulu (denaturasi), primer menempel (annealing), lalu untai diperpanjang (ekstensi).
@@ -1075,6 +1300,12 @@ Materi: 3 · Soal: 7
 - [ ] **BIO.C26.F.BIOTEK.Q.EVALUASI_MANFAAT_DAN_DAMPAK_2** — Kekhawatiran utama penanaman tanaman transgenik di alam terbuka adalah …
   A. tanaman menjadi lebih kecil · B. gen sisipan dapat menyebar ke tumbuhan liar dan mengganggu ekosistem · C. tanaman tidak dapat berfotosintesis · D. hasil panen pasti menurun
   Kunci: **B** · Penyerbukan silang dapat memindahkan gen sisipan ke kerabat liar dengan dampak yang sulit dikendalikan.
+- [ ] **BIO.C26.F.BIOTEK.Q.EVALUASI_MANFAAT_DAN_DAMPAK_3** — Organisme yang genomnya diubah secara buatan di laboratorium sering disebut dengan singkatan bahasa Inggris …
+  A. DNA · B. PCR · C. RNA · D. GMO
+  Kunci: **D** · GMO adalah singkatan genetically modified organism, yaitu organisme hasil rekayasa genetika.
+- [ ] **BIO.C26.F.BIOTEK.Q.EVALUASI_MANFAAT_DAN_DAMPAK_4** — Dahulu penderita diabetes memakai insulin dari pankreas babi, yang mirip tetapi tidak persis sama dengan insulin manusia. Sekarang bakteri rekombinan membuat insulin manusia. Dibandingkan insulin babi, risiko komplikasinya …
+  A. lebih kecil · B. lebih besar · C. sama saja
+  Kunci: **A** · Perbedaan kecil pada insulin babi menimbulkan komplikasi pada sebagian pasien. Bakteri rekombinan memakai gen insulin manusia, jadi hasilnya sama dengan insulin manusia.
 
 ## Bilangan dan operasi (MAT.C26.D.BILANGAN)
 
@@ -3980,7 +4211,7 @@ Materi: 12 · Soal: 38
 
 ## MAT.BAR (MAT.BAR)
 
-Materi: 9 · Soal: 19
+Materi: 9 · Soal: 27
 
 - [ ] **MAT.BAR.Q.POLA_BILANGAN_1** — Suku berikutnya dari barisan 3, 7, 13, 21, 31, … adalah …
   A. 41 · B. 43 · C. 45 · D. 39
@@ -3988,12 +4219,18 @@ Materi: 9 · Soal: 19
 - [ ] **MAT.BAR.Q.POLA_BILANGAN_2** — Banyak noktah pada pola ke-10 dari pola bilangan segitiga 1, 3, 6, 10, … adalah …
   A. 45 · B. 55 · C. 66 · D. 100
   Kunci: **B** · Pola segitiga: n(n + 1)/2 = 10 × 11 / 2 = 55.
+- [ ] **MAT.BAR.Q.POLA_BILANGAN_3** — Rumus suku ke-n suatu barisan adalah Uₙ = 2ⁿ + 1. Suku kelimanya adalah …
+  A. 11 · B. 31 · C. 33 · D. 32
+  Kunci: **C** · Masukkan n = 5: U₅ = 2⁵ + 1 = 32 + 1 = 33. Lima suku pertamanya 3, 5, 9, 17, dan 33.
 - [ ] **MAT.BAR.Q.BARISAN_ARITMETIKA_1** — Suku ke-3 suatu barisan aritmetika adalah 11 dan suku ke-7 adalah 23. Suku ke-20 barisan itu adalah …
   A. 59 · B. 62 · C. 65 · D. 68
   Kunci: **B** · 4b = 23 − 11 = 12, jadi b = 3 dan a = 5. U₂₀ = 5 + 19 × 3 = 62.
 - [ ] **MAT.BAR.Q.BARISAN_ARITMETIKA_2** — Suku ke-15 dari barisan 5, 9, 13, … adalah …
   A. 57 · B. 61 · C. 65 · D. 60
   Kunci: **B** · a = 5, b = 4, U₁₅ = 5 + 14 × 4 = 61.
+- [ ] **MAT.BAR.Q.BARISAN_ARITMETIKA_3** — Suku ke-6 suatu barisan aritmetika adalah 12 dan suku ke-14 adalah 28. Suku pertamanya adalah …
+  A. −2 · B. 1 · C. 2 · D. 4
+  Kunci: **C** · Dari suku ke-6 ke suku ke-14 ada 8 langkah: 8b = 28 − 12 = 16, jadi b = 2. Suku pertama = 12 − 5 × 2 = 2.
 - [ ] **MAT.BAR.Q.BARISAN_GEOMETRI_1** — Suku ke-8 dari barisan 3, 6, 12, … adalah …
   A. 192 · B. 384 · C. 768 · D. 256
   Kunci: **B** · a = 3, r = 2, U₈ = 3 × 2⁷ = 3 × 128 = 384.
@@ -4006,12 +4243,18 @@ Materi: 9 · Soal: 19
 - [ ] **MAT.BAR.Q.SUKU_TENGAH_2** — Di antara 2 dan 162 disisipkan 3 bilangan sehingga terbentuk barisan geometri. Rasio barisan baru itu adalah …
   A. 3 · B. 4 · C. 9 · D. 27
   Kunci: **A** · Ada 4 langkah: r⁴ = 162/2 = 81, jadi r = 3.
+- [ ] **MAT.BAR.Q.SUKU_TENGAH_3** — Di antara 19 dan 37 disisipkan lima bilangan sehingga terbentuk barisan aritmetika. Beda barisan itu adalah …
+  A. 3 · B. 3,6 · C. 4,5 · D. 6
+  Kunci: **A** · Dengan 5 sisipan ada 7 suku, jadi 6 langkah dari 19 ke 37. Beda = (37 − 19) : 6 = 3.
 - [ ] **MAT.BAR.Q.DERET_ARITMETIKA_1** — Jumlah 20 suku pertama deret 4 + 7 + 10 + … adalah …
   A. 610 · B. 650 · C. 670 · D. 700
   Kunci: **B** · a = 4, b = 3, S₂₀ = 10 × (8 + 19 × 3) = 10 × 65 = 650.
 - [ ] **MAT.BAR.Q.DERET_ARITMETIKA_2** — Jumlah n suku pertama suatu deret aritmetika adalah Sₙ = n² + 3n. Suku ke-10 deret itu adalah …
   A. 20 · B. 22 · C. 24 · D. 130
   Kunci: **B** · U₁₀ = S₁₀ − S₉ = (100 + 30) − (81 + 27) = 130 − 108 = 22.
+- [ ] **MAT.BAR.Q.DERET_ARITMETIKA_3** — Hasil penjumlahan 19 + 25 + 31 + … + 73 adalah …
+  A. 414 · B. 506 · C. 920 · D. 460
+  Kunci: **D** · Beda = 6. Banyak suku = (73 − 19) : 6 + 1 = 10. Jumlah = 10/2 × (19 + 73) = 5 × 92 = 460.
 - [ ] **MAT.BAR.Q.DERET_GEOMETRI_1** — Jumlah 6 suku pertama deret 2 + 6 + 18 + … adalah …
   A. 364 · B. 728 · C. 1.456 · D. 486
   Kunci: **B** · a = 2, r = 3: S₆ = 2(3⁶ − 1)/(3 − 1) = 3⁶ − 1 = 728.
@@ -4027,22 +4270,34 @@ Materi: 9 · Soal: 19
 - [ ] **MAT.BAR.Q.DERET_TAK_HINGGA_2** — Sebuah bola dijatuhkan dari ketinggian 10 m dan memantul 3/4 kali tinggi sebelumnya, terus-menerus sampai berhenti. Panjang seluruh lintasan bola adalah …
   A. 40 m · B. 60 m · C. 70 m · D. 80 m
   Kunci: **C** · Turun: 10/(1 − 3/4) = 40 m. Naik: 7,5/(1 − 3/4) = 30 m. Total 70 m.
+- [ ] **MAT.BAR.Q.DERET_TAK_HINGGA_3** — Jumlah suatu deret geometri tak hingga sama dengan lima kali suku pertamanya. Rasio deret itu adalah …
+  A. 1/5 · B. 4/5 · C. 1/4 · D. 5/4
+  Kunci: **B** · S = a/(1 − r) = 5a, jadi 1 − r = 1/5 dan r = 4/5.
+- [ ] **MAT.BAR.Q.DERET_TAK_HINGGA_4** — Bilangan desimal berulang 0,656565… jika ditulis sebagai pecahan adalah …
+  A. 65/100 · B. 65/99 · C. 13/18 · D. 6/9
+  Kunci: **B** · 0,656565… = 0,65 + 0,0065 + … adalah deret geometri dengan a = 65/100 dan r = 1/100. Jumlahnya (65/100) : (99/100) = 65/99.
 - [ ] **MAT.BAR.Q.PENERAPAN_1** — Produksi pabrik pada bulan pertama 120 unit dan bertambah 15 unit setiap bulan. Total produksi selama satu tahun adalah …
   A. 2.280 unit · B. 2.430 unit · C. 2.580 unit · D. 1.620 unit
   Kunci: **B** · S₁₂ = 12/2 × (2 × 120 + 11 × 15) = 6 × 405 = 2.430 unit.
 - [ ] **MAT.BAR.Q.PENERAPAN_2** — Tinggi tanaman 50 cm dan bertambah 10% dari tinggi sebelumnya setiap minggu. Tinggi tanaman setelah 2 minggu adalah …
   A. 60 cm · B. 60,5 cm · C. 61 cm · D. 55 cm
   Kunci: **B** · Pertumbuhan persentase: 50 × 1,1² = 50 × 1,21 = 60,5 cm.
+- [ ] **MAT.BAR.Q.PENERAPAN_3** — Seorang pekerja lepas mendapat Rp100.000 pada minggu pertama. Setiap minggu pendapatannya bertambah Rp12.500 dari minggu sebelumnya. Jumlah pendapatannya selama 12 minggu adalah …
+  A. Rp237.500 · B. Rp1.350.000 · C. Rp2.100.000 · D. Rp2.025.000
+  Kunci: **D** · Ini deret aritmetika dengan a = 100.000, b = 12.500, dan n = 12. Jumlah = 12/2 × (2 × 100.000 + 11 × 12.500) = 6 × 337.500 = Rp2.025.000.
 - [ ] **MAT.BAR.Q.SOAL_KONTEKSTUAL_1** — Gaji seorang karyawan pada tahun pertama Rp36 juta dan naik Rp2 juta setiap tahun. Total gaji yang diterimanya selama 10 tahun adalah …
   A. Rp360 juta · B. Rp400 juta · C. Rp450 juta · D. Rp540 juta
   Kunci: **C** · S₁₀ = 10/2 × (2 × 36 + 9 × 2) = 5 × 90 = 450 juta.
 - [ ] **MAT.BAR.Q.SOAL_KONTEKSTUAL_2** — Seutas tali dipotong menjadi 5 bagian yang panjangnya membentuk barisan geometri. Potongan terpendek 4 cm dan terpanjang 64 cm. Panjang tali semula adalah …
   A. 120 cm · B. 124 cm · C. 128 cm · D. 132 cm
   Kunci: **B** · r⁴ = 64/4 = 16, r = 2: 4 + 8 + 16 + 32 + 64 = 124 cm.
+- [ ] **MAT.BAR.Q.SOAL_KONTEKSTUAL_3** — Menjelang ujian, Kirana belajar 1 jam pada hari pertama. Setiap hari berikutnya ia menambah 30 menit. Lama belajarnya selama satu minggu (7 hari) adalah …
+  A. 17,5 jam · B. 4 jam · C. 14 jam · D. 21 jam
+  Kunci: **A** · Deret aritmetika dengan a = 1, b = 0,5, dan n = 7. Jumlah = 7/2 × (2 × 1 + 6 × 0,5) = 3,5 × 5 = 17,5 jam.
 
 ## MAT.VEK (MAT.VEK)
 
-Materi: 16 · Soal: 35
+Materi: 16 · Soal: 47
 
 - [ ] **MAT.VEK.Q.KONSEP_DASAR_1** — Manakah yang termasuk besaran vektor?
   A. massa · B. suhu · C. perpindahan · D. waktu
@@ -4050,18 +4305,30 @@ Materi: 16 · Soal: 35
 - [ ] **MAT.VEK.Q.KONSEP_DASAR_2** — Dua vektor dikatakan sama jika …
   A. letak titik pangkalnya sama · B. besar dan arahnya sama · C. besarnya sama saja · D. arahnya berlawanan
   Kunci: **B** · Vektor ditentukan oleh besar dan arah; letaknya tidak berpengaruh.
+- [ ] **MAT.VEK.Q.KONSEP_DASAR_3** — Prakiraan cuaca menyebut suhu besok −5 °C. Walau nilainya negatif, suhu termasuk besaran …
+  A. skalar · B. vektor
+  Kunci: **A** · Suhu hanya punya nilai. Tanda minus berarti di bawah 0 °C pada skala suhu, bukan arah di ruang.
+- [ ] **MAT.VEK.Q.KONSEP_DASAR_4** — Seorang pelari berbelok di tikungan tanpa mengubah cepat lambat larinya. Di antara kelajuan dan kecepatannya, yang berubah adalah …
+  A. kelajuan · B. keduanya · C. kecepatan
+  Kunci: **C** · Kelajuan adalah skalar, jadi tidak bergantung pada arah. Kecepatan adalah vektor, jadi ikut berubah saat arahnya berubah.
 - [ ] **MAT.VEK.Q.NOTASI_1** — Diketahui A(1, 2) dan B(4, 6). Vektor AB adalah …
   A. (3, 4) · B. (5, 8) · C. (−3, −4) · D. (4, 3)
   Kunci: **A** · AB = B − A = (4 − 1, 6 − 2) = (3, 4).
 - [ ] **MAT.VEK.Q.NOTASI_2** — Vektor 2i − 5j jika ditulis dalam bentuk komponen adalah …
   A. (2, 5) · B. (−2, 5) · C. (2, −5) · D. (−5, 2)
   Kunci: **C** · Koefisien i adalah komponen x dan koefisien j adalah komponen y: (2, −5).
+- [ ] **MAT.VEK.Q.NOTASI_3** — Diketahui P(−1, 6) dan Q(7, −5). Vektor PQ dalam bentuk i dan j adalah …
+  A. 6i + j · B. −8i + 11j · C. 8i − 11j · D. 8i + 11j
+  Kunci: **C** · PQ = Q − P = (7 − (−1))i + (−5 − 6)j = 8i − 11j.
 - [ ] **MAT.VEK.Q.KOORDINAT_1** — Diketahui P(2, −1, 3) dan Q(5, 3, 1). Vektor PQ adalah …
   A. (3, 4, −2) · B. (7, 2, 4) · C. (3, 2, −2) · D. (−3, −4, 2)
   Kunci: **A** · PQ = Q − P = (5 − 2, 3 − (−1), 1 − 3) = (3, 4, −2).
 - [ ] **MAT.VEK.Q.KOORDINAT_2** — Vektor posisi titik A(−3, 4) adalah …
   A. −3i + 4j · B. 3i − 4j · C. 4i − 3j · D. −3i − 4j
   Kunci: **A** · Vektor posisi memiliki komponen yang sama dengan koordinat titiknya: −3i + 4j.
+- [ ] **MAT.VEK.Q.KOORDINAT_3** — Sebuah vektor berpangkal di (−4, 2) dan berujung di (3, −3). Jika pangkalnya dipindah ke (0, 0) tanpa mengubah besar dan arahnya, ujungnya berada di …
+  A. (7, −5) · B. (−7, 5) · C. (−1, −1) · D. (7, 5)
+  Kunci: **A** · Komponen vektor = ujung − pangkal = (3 − (−4), −3 − 2) = (7, −5). Dengan pangkal di (0, 0), ujungnya sama dengan komponennya.
 - [ ] **MAT.VEK.Q.PANJANG_1** — Panjang vektor a = (3, −4) adalah …
   A. 1 · B. 5 · C. 7 · D. 25
   Kunci: **B** · |a| = √(3² + (−4)²) = √25 = 5.
@@ -4077,24 +4344,36 @@ Materi: 16 · Soal: 35
 - [ ] **MAT.VEK.Q.KESAMAAN_2** — Diketahui a = (p, 4) dan b = (3, q + 1). Jika a = b, nilai p · q adalah …
   A. 9 · B. 12 · C. 6 · D. 15
   Kunci: **A** · p = 3 dan q + 1 = 4 ⇒ q = 3. Jadi p · q = 9.
+- [ ] **MAT.VEK.Q.KESAMAAN_3** — Diketahui P(−1, −1), Q(−4, 5), R(−10, 6), dan S(−13, 12). Dibandingkan dengan vektor PQ, besar dan arah vektor RS adalah …
+  A. sama · B. berlawanan arah · C. searah tetapi lebih panjang
+  Kunci: **A** · PQ = (−4 + 1, 5 + 1) = (−3, 6) dan RS = (−13 + 10, 12 − 6) = (−3, 6). Vektor sama jika besar dan arahnya sama, walau letaknya berbeda.
 - [ ] **MAT.VEK.Q.SATUAN_1** — Vektor satuan yang searah dengan a = (3, 4) adalah …
   A. (3/5, 4/5) · B. (3/7, 4/7) · C. (1, 1) · D. (4/5, 3/5)
   Kunci: **A** · |a| = 5, jadi â = (3/5, 4/5).
 - [ ] **MAT.VEK.Q.SATUAN_2** — Vektor satuan dari a = i + 2j + 2k adalah …
   A. (1/3)(i + 2j + 2k) · B. (1/5)(i + 2j + 2k) · C. (1/9)(i + 2j + 2k) · D. i + j + k
   Kunci: **A** · |a| = √(1 + 4 + 4) = 3, jadi â = a/3.
+- [ ] **MAT.VEK.Q.SATUAN_3** — Vektor satuan yang searah dengan v = (−5, 12) adalah …
+  A. (5/13, −12/13) · B. (−5/13, 12/13) · C. (−5/17, 12/17) · D. (−1, 1)
+  Kunci: **B** · Panjang v = √(25 + 144) = 13. Bagi tiap komponen dengan 13 menjadi (−5/13, 12/13).
 - [ ] **MAT.VEK.Q.PENJUMLAHAN_1** — Diketahui a = (2, −3) dan b = (−1, 5). Hasil a + b adalah …
   A. (1, 2) · B. (3, −8) · C. (1, −8) · D. (−2, −15)
   Kunci: **A** · (2 + (−1), −3 + 5) = (1, 2).
 - [ ] **MAT.VEK.Q.PENJUMLAHAN_2** — Hasil dari (i + 2j − k) + (3i − j + 4k) adalah …
   A. 4i + j + 3k · B. 4i + 3j + 3k · C. 2i + j + 5k · D. 4i − j + 3k
   Kunci: **A** · Jumlahkan per komponen: (1 + 3)i + (2 − 1)j + (−1 + 4)k = 4i + j + 3k.
+- [ ] **MAT.VEK.Q.PENJUMLAHAN_3** — Hasil dari (2i − 3j) + (4i + 5j) adalah …
+  A. 6i − 8j · B. 6i + 2j · C. −2i − 8j · D. 8i − 15j
+  Kunci: **B** · Jumlahkan komponen yang sejenis: (2 + 4)i + (−3 + 5)j = 6i + 2j.
 - [ ] **MAT.VEK.Q.PENGURANGAN_1** — Diketahui a = (5, 2) dan b = (1, −3). Hasil a − b adalah …
   A. (4, 5) · B. (4, −1) · C. (6, −1) · D. (−4, −5)
   Kunci: **A** · (5 − 1, 2 − (−3)) = (4, 5).
 - [ ] **MAT.VEK.Q.PENGURANGAN_2** — Diketahui A(2, 3) dan B(6, 1). Vektor BA adalah …
   A. (4, −2) · B. (−4, 2) · C. (8, 4) · D. (−4, −2)
   Kunci: **B** · BA = A − B = (2 − 6, 3 − 1) = (−4, 2).
+- [ ] **MAT.VEK.Q.PENGURANGAN_3** — Bola tenis melaju 3 m/s ke kanan, mengenai dinding, lalu kembali dengan 2 m/s ke kiri. Besar dan arah perubahan kecepatan bola adalah …
+  A. 1 m/s ke kiri · B. 1 m/s ke kanan · C. 5 m/s ke kanan · D. 5 m/s ke kiri
+  Kunci: **D** · Ambil kanan sebagai arah positif. Perubahan = kecepatan akhir − kecepatan awal = −2 − 3 = −5, artinya 5 m/s ke kiri.
 - [ ] **MAT.VEK.Q.SIFAT_OPERASI_1** — Sifat a + b = b + a disebut sifat …
   A. asosiatif · B. komutatif · C. distributif · D. identitas
   Kunci: **B** · Menukar urutan penjumlahan tanpa mengubah hasil disebut sifat komutatif.
@@ -4107,6 +4386,9 @@ Materi: 16 · Soal: 35
 - [ ] **MAT.VEK.Q.PERKALIAN_SKALAR_2** — Diketahui a = (1, 2) dan b = (3, −1). Hasil 2a − 3b adalah …
   A. (−7, 7) · B. (7, −7) · C. (−7, 1) · D. (11, 1)
   Kunci: **A** · 2a = (2, 4), 3b = (9, −3). 2a − 3b = (2 − 9, 4 + 3) = (−7, 7).
+- [ ] **MAT.VEK.Q.PERKALIAN_SKALAR_3** — Diketahui v = 5i + 2j. Vektor yang panjangnya dua kali v dan arahnya berlawanan dengan v adalah …
+  A. −10i − 4j · B. 10i + 4j · C. −10i + 4j · D. −5i − 2j
+  Kunci: **A** · Dua kali panjang dan berlawanan arah berarti dikalikan −2: −2(5i + 2j) = −10i − 4j.
 - [ ] **MAT.VEK.Q.SIFAT_SKALAR_1** — Jika |a| = 4, maka |−3a| adalah …
   A. −12 · B. 12 · C. 7 · D. 1
   Kunci: **B** · |−3a| = |−3| × |a| = 3 × 4 = 12.
@@ -4119,6 +4401,9 @@ Materi: 16 · Soal: 35
 - [ ] **MAT.VEK.Q.RESULTAN_2** — Dua gaya masing-masing 5 N membentuk sudut 60°. Besar resultannya adalah …
   A. 5 N · B. 5√3 N · C. 10 N · D. 5√2 N
   Kunci: **B** · |R| = √(25 + 25 + 2 · 25 · ½) = √75 = 5√3 N.
+- [ ] **MAT.VEK.Q.RESULTAN_3** — Seseorang berjalan 12 km ke arah timur laut (45°), lalu 8 km ke timur. Besar resultan perpindahannya sekitar … (√2 ≈ 1,41)
+  A. 4 km · B. 14,4 km · C. 18,5 km · D. 20 km
+  Kunci: **C** · Sudut antara kedua perpindahan 45°. Besarnya √(12² + 8² + 2 × 12 × 8 × cos 45°) ≈ √(208 + 135,4) ≈ 18,5 km.
 - [ ] **MAT.VEK.Q.PERKALIAN_TITIK_1** — Hasil perkalian titik (2, 3) · (4, −1) adalah …
   A. 5 · B. 11 · C. (8, −3) · D. −5
   Kunci: **A** · 2 × 4 + 3 × (−1) = 8 − 3 = 5.
@@ -4143,12 +4428,18 @@ Materi: 16 · Soal: 35
 - [ ] **MAT.VEK.Q.PENERAPAN_2** — Perahu melaju 4 m/s ke timur di sungai yang arusnya 3 m/s ke utara. Besar kecepatan resultan perahu adalah …
   A. 1 m/s · B. 5 m/s · C. 7 m/s · D. 12 m/s
   Kunci: **B** · Kedua kecepatan tegak lurus: √(16 + 9) = 5 m/s.
+- [ ] **MAT.VEK.Q.PENERAPAN_3** — Kotak seberat 60 N diam di bidang miring bersudut 12°. Komponen gaya berat yang sejajar bidang miring sekitar … (sin 12° ≈ 0,208; cos 12° ≈ 0,978)
+  A. 7,2 N · B. 58,7 N · C. 12,5 N · D. 60 N
+  Kunci: **C** · Komponen sejajar bidang = W sin 12° = 60 × 0,208 ≈ 12,5 N. Nilai 58,7 N adalah komponen yang tegak lurus bidang.
 - [ ] **MAT.VEK.Q.SOAL_KONTEKSTUAL_1** — Seseorang berjalan 6 km ke timur, lalu 8 km ke utara. Jarak orang itu dari titik awal adalah …
   A. 2 km · B. 10 km · C. 14 km · D. 48 km
   Kunci: **B** · Perpindahannya (6, 8), panjangnya √(36 + 64) = 10 km.
 - [ ] **MAT.VEK.Q.SOAL_KONTEKSTUAL_2** — Dua orang menarik sebuah peti dengan gaya F₁ = (4, 3) N dan F₂ = (2, 5) N. Besar gaya resultannya adalah …
   A. 8 N · B. 10 N · C. 12 N · D. 14 N
   Kunci: **B** · R = (4 + 2, 3 + 5) = (6, 8), |R| = 10 N.
+- [ ] **MAT.VEK.Q.SOAL_KONTEKSTUAL_3** — Bola digelindingkan ke dinding yang jaraknya 10 m. Setelah mengenai dinding, bola menggelinding kembali 2,5 m. Besar perpindahan bola dari titik awal adalah …
+  A. 7,5 m · B. 2,5 m · C. 10 m · D. 12,5 m
+  Kunci: **A** · Ambil arah ke dinding sebagai positif: 10 − 2,5 = 7,5 m ke arah dinding. Nilai 12,5 m adalah jarak tempuhnya, bukan perpindahannya.
 
 ## MAT.TRI (MAT.TRI)
 

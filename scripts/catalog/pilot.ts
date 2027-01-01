@@ -8,6 +8,8 @@ import { MAT_EXISTING } from './pilot/mat-existing.js';
 import { TRI_EXISTING } from './pilot/tri-existing.js';
 import { MULTI } from './pilot/multi.js';
 import { BANK_PDF } from './pilot/bank-pdf.js';
+import { BANK_OPEN } from './pilot/bank-open.js';
+import { loadSources, openCredit } from '../../src/catalog/question-sources.js';
 import { FIS_TOPICS, FIS_RELATIONS } from './pilot/fis.js';
 import { KIM_TOPICS, KIM_RELATIONS } from './pilot/kim.js';
 import { BIO_TOPICS, BIO_RELATIONS } from './pilot/bio.js';
@@ -59,8 +61,11 @@ const SOURCE: Record<NonNullable<PilotQuestion['src']>, string> = {
 };
 // Catatan asal soal (internal, tidak tampil ke siswa). Soal ujian asli membawa `exam` sehingga siswa melihat label
 // ujiannya; soal yang disusun ulang dari butir sumber tampil sebagai "Soal IntiBelajar".
+// Soal dari sumber terbuka membawa `credit` (judul, penulis, lisensi, tautan) karena CC BY mewajibkan atribusi ke siswa.
+const SOURCES = loadSources(resolve('catalog'));
 const provenance = (q: PilotQuestion): Question['provenance'] =>
-  q.exam ? { source: 'exam:pilot', note: `Soal asli dari ${q.from ?? q.exam.name}; teks dan opsi apa adanya, hanya salah ketik dirapikan.`, exam: q.exam }
+  q.open ? { source: 'open:pilot', note: `Diterjemahkan dan diadaptasi dari ${openCredit(SOURCES, q.open).title}, modul ${q.open.module}, soal ${q.open.exercise}. Kunci dihitung ulang.`, credit: openCredit(SOURCES, q.open) }
+  : q.exam ? { source: 'exam:pilot', note: `Soal asli dari ${q.from ?? q.exam.name}; teks dan opsi apa adanya, hanya salah ketik dirapikan.`, exam: q.exam }
   : q.from ? { source: 'authored:pilot', note: `Disusun ulang untuk IntiBelajar dari ${q.from}; bukan salinan soal sumber.` }
   : { source: 'authored:pilot', note: `${SOURCE[q.src ?? 'UN']}; disusun ulang untuk IntiBelajar, bukan salinan soal resmi.` };
 
@@ -133,8 +138,9 @@ export function buildPilot() {
     return code;
   };
   // Soal multi-inti ditempel di belakang soal inti utamanya (nomor soal lama tidak bergeser).
-  // Soal adaptasi bank soal PDF guru (kode konsep lengkap) ditempel paling belakang, sesudah soal multi-inti.
-  const extra = (at: string, concept: string) => [...MULTI.filter(m => m.at === at), ...BANK_PDF.filter(b => b.at === concept)].map(m => m.q);
+  // Soal adaptasi bank soal PDF guru dan bank soal terbuka (kode konsep lengkap) ditempel paling belakang, sesudah soal
+  // multi-inti.
+  const extra = (at: string, concept: string) => [...MULTI.filter(m => m.at === at), ...BANK_PDF.filter(b => b.at === concept), ...BANK_OPEN.filter(b => b.at === concept)].map(m => m.q);
   for (const m of MULTI) {
     const [t, id] = m.at.split(':');
     const known = id ? TOPICS.some(x => x.code === t && x.cores.some(c => c.id === id && c.slides)) : EXISTING.some(e => e.concept === m.at);
@@ -173,6 +179,7 @@ export function buildPilot() {
   }
   const taught = new Set(questions.map(q => q.concepts[0]!.concept));
   for (const b of BANK_PDF) if (!taught.has(b.at)) throw new Error(`soal bank PDF: inti ${b.at} tidak ada atau belum punya materi`);
+  for (const b of BANK_OPEN) if (!taught.has(b.at)) throw new Error(`soal bank terbuka: inti ${b.at} tidak ada atau belum punya materi`);
   return { topics, questions, lessons, sets };
 }
 

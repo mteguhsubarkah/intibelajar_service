@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.F.MODERN.Q.RELATIVITAS_3
+familyCode: FIS.C26.F.MODERN.F.RELATIVITAS_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 3
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax College Physics 2e, modul m42531, soal fs-id1780163. Kunci dihitung ulang.
+  credit:
+    title: OpenStax College Physics 2e
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-physics-bundle/blob/f98d7a792138a6133fe7267d17e70aa04e9ccbed/modules/m42531/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.F.MODERN.RELATIVITAS_KHUSUS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Partikel π-meson bergerak dengan kelajuan 0,90c. Menurut kerangka diam partikel, umurnya 26,0 ns. Menurut pengamat di laboratorium, umurnya sekitar …
+  options:
+    - id: a
+      label: 59,6 ns
+    - id: b
+      label: 26,0 ns
+    - id: c
+      label: 11,3 ns
+    - id: d
+      label: 137 ns
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 59,6 ns
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.F.MODERN.RELATIVITAS_KHUSUS
+  feedback:
+    correct: γ = 1/√(1 − 0,90²) = 1/√0,19 ≈ 2,294. Umur di laboratorium = 2,294 × 26,0 ≈ 59,6 ns.
+    incorrect: Jawabannya 59,6 ns. γ = 1/√(1 − 0,90²) = 1/√0,19 ≈ 2,294. Umur di laboratorium = 2,294 × 26,0 ≈ 59,6 ns.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

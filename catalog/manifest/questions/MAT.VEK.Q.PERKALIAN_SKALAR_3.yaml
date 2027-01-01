@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.VEK.Q.PERKALIAN_SKALAR_3
+familyCode: MAT.VEK.F.PERKALIAN_SKALAR_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Algebra and Trigonometry 2e, modul m49412, soal fs-id1165134401632. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Algebra and Trigonometry 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m49412/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.VEK.PERKALIAN_SKALAR
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Diketahui v = 5i + 2j. Vektor yang panjangnya dua kali v dan arahnya berlawanan dengan v adalah …
+  options:
+    - id: a
+      label: −10i − 4j
+    - id: b
+      label: 10i + 4j
+    - id: c
+      label: −10i + 4j
+    - id: d
+      label: −5i − 2j
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - −10i − 4j
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.VEK.PERKALIAN_SKALAR
+  feedback:
+    correct: "Dua kali panjang dan berlawanan arah berarti dikalikan −2: −2(5i + 2j) = −10i − 4j."
+    incorrect: "Jawabannya −10i − 4j. Dua kali panjang dan berlawanan arah berarti dikalikan −2: −2(5i + 2j) = −10i − 4j."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

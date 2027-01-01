@@ -1,0 +1,58 @@
+schemaVersion: 1
+code: KIM.C26.F.KARBON.Q.POLIMER_4
+familyCode: KIM.C26.F.KARBON.F.POLIMER_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 3
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Chemistry 2e, modul m68846, soal fs-idp52657872. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Chemistry 2e
+    authors: Paul Flowers, Klaus Theopold, Richard Langley, William R. Robinson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-chemistry-bundle/blob/32c719622fbb7a0ca729cd645c1df4cf4e7d5b3a/modules/m68846/index.cnxml
+aliases: []
+concepts:
+  - concept: KIM.C26.F.KARBON.POLIMERISASI_DAN_STRUKTUR_BAHAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Saat etena menjadi polietilena, hibridisasi atom karbonnya berubah dari sp² menjadi …
+  options:
+    - id: a
+      label: sp
+    - id: b
+      label: sp³
+    - id: c
+      label: sp³d
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - sp³
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.F.KARBON.POLIMERISASI_DAN_STRUKTUR_BAHAN
+  feedback:
+    correct: Karbon pada etena berikatan rangkap dua (sp²). Setelah ikatan rangkap terbuka, tiap karbon punya empat ikatan tunggal (sp³).
+    incorrect: Jawabannya sp³. Karbon pada etena berikatan rangkap dua (sp²). Setelah ikatan rangkap terbuka, tiap karbon punya empat ikatan tunggal (sp³).
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

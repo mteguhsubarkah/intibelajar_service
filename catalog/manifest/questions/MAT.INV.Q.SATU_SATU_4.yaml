@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.INV.Q.SATU_SATU_4
+familyCode: MAT.INV.F.SATU_SATU_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Algebra and Trigonometry 2e, modul m51268, soal fs-id1165135541955. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Algebra and Trigonometry 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m51268/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.INV.FUNGSI_SATU_SATU
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Diketahui f(x) = −2(x − 1)² + 3, sehingga f(0) = 1. Nilai x lain yang juga menghasilkan 1, dan membuktikan f bukan fungsi satu-satu, adalah …
+  options:
+    - id: a
+      label: −1
+    - id: b
+      label: "1"
+    - id: c
+      label: "3"
+    - id: d
+      label: "2"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - "2"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.INV.FUNGSI_SATU_SATU
+  feedback:
+    correct: −2(x − 1)² + 3 = 1 berarti (x − 1)² = 1, jadi x = 0 atau x = 2. Dua nilai x berbeda memberi hasil yang sama, jadi f bukan satu-satu.
+    incorrect: Jawabannya 2. −2(x − 1)² + 3 = 1 berarti (x − 1)² = 1, jadi x = 0 atau x = 2. Dua nilai x berbeda memberi hasil yang sama, jadi f bukan satu-satu.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

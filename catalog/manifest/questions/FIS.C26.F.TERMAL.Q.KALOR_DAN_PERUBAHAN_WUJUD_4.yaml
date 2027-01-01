@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.F.TERMAL.Q.KALOR_DAN_PERUBAHAN_WUJUD_4
+familyCode: FIS.C26.F.TERMAL.F.KALOR_DAN_PERUBAHAN_WUJUD_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Physics, modul m54292, soal fs-id1167066975327. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Physics
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54292/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.F.TERMAL.KALOR_DAN_PERUBAHAN_WUJUD
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Kalor yang diperlukan untuk mengubah 1,00 kg es bersuhu 0 °C menjadi air bersuhu 15 °C adalah … (kalor lebur 334 kJ/kg, c air = 4,19 kJ/kg·°C)
+  options:
+    - id: a
+      label: 334 kJ
+    - id: b
+      label: 271 kJ
+    - id: c
+      label: 397 kJ
+    - id: d
+      label: 62,9 kJ
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 397 kJ
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.F.TERMAL.KALOR_DAN_PERUBAHAN_WUJUD
+  feedback:
+    correct: "Melebur: 1,00 × 334 = 334 kJ. Memanaskan air: 1,00 × 4,19 × 15 ≈ 62,9 kJ. Totalnya sekitar 397 kJ."
+    incorrect: "Jawabannya 397 kJ. Melebur: 1,00 × 334 = 334 kJ. Memanaskan air: 1,00 × 4,19 × 15 ≈ 62,9 kJ. Totalnya sekitar 397 kJ."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

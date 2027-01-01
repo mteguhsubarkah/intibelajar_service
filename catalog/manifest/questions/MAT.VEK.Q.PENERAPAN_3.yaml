@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.VEK.Q.PENERAPAN_3
+familyCode: MAT.VEK.F.PENERAPAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Algebra and Trigonometry 2e, modul m49412, soal fs-id1165137661647. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Algebra and Trigonometry 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m49412/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.VEK.PENERAPAN_VEKTOR
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Kotak seberat 60 N diam di bidang miring bersudut 12°. Komponen gaya berat yang sejajar bidang miring sekitar … (sin 12° ≈ 0,208; cos 12° ≈ 0,978)
+  options:
+    - id: a
+      label: 7,2 N
+    - id: b
+      label: 58,7 N
+    - id: c
+      label: 12,5 N
+    - id: d
+      label: 60 N
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 12,5 N
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.VEK.PENERAPAN_VEKTOR
+  feedback:
+    correct: Komponen sejajar bidang = W sin 12° = 60 × 0,208 ≈ 12,5 N. Nilai 58,7 N adalah komponen yang tegak lurus bidang.
+    incorrect: Jawabannya 12,5 N. Komponen sejajar bidang = W sin 12° = 60 × 0,208 ≈ 12,5 N. Nilai 58,7 N adalah komponen yang tegak lurus bidang.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

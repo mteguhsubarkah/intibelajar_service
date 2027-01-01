@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.BAR.Q.POLA_BILANGAN_3
+familyCode: MAT.BAR.F.POLA_BILANGAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Intermediate Algebra 2e, modul m81417, soal fs-id1167836356303. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Intermediate Algebra 2e
+    authors: Lynn Marecek, Andrea Honeycutt Mathis
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-prealgebra-bundle/blob/77a933c672e9c48c746eb802d588a9a7ddfd6e0d/modules/m81417/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.BAR.POLA_BILANGAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Rumus suku ke-n suatu barisan adalah Uₙ = 2ⁿ + 1. Suku kelimanya adalah …
+  options:
+    - id: a
+      label: "11"
+    - id: b
+      label: "31"
+    - id: c
+      label: "33"
+    - id: d
+      label: "32"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - "33"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.BAR.POLA_BILANGAN
+  feedback:
+    correct: "Masukkan n = 5: U₅ = 2⁵ + 1 = 32 + 1 = 33. Lima suku pertamanya 3, 5, 9, 17, dan 33."
+    incorrect: "Jawabannya 33. Masukkan n = 5: U₅ = 2⁵ + 1 = 32 + 1 = 33. Lima suku pertamanya 3, 5, 9, 17, dan 33."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

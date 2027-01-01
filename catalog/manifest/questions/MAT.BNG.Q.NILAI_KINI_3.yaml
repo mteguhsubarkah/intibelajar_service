@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.BNG.Q.NILAI_KINI_3
+familyCode: MAT.BNG.F.NILAI_KINI_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 3
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Contemporary Mathematics, modul m00060, soal exer-00003. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Contemporary Mathematics
+    authors: Donna Kirk
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-contemporary-mathematics/blob/fa7c1a151783958fd2c114da66831e3d57ce2321/modules/m00060/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.BNG.NILAI_KINI_DAN_MENDATANG
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Uang Rp10.000.000 disimpan selama 3 tahun dengan bunga 4% per tahun. Selisih nilai akhirnya antara bunga majemuk dan bunga tunggal adalah …
+  options:
+    - id: a
+      label: Rp16.000
+    - id: b
+      label: Rp48.640
+    - id: c
+      label: Rp400.000
+    - id: d
+      label: Rp1.248.640
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - Rp48.640
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.BNG.NILAI_KINI_DAN_MENDATANG
+  feedback:
+    correct: "Majemuk: 10.000.000 × 1,04³ = Rp11.248.640. Tunggal: 10.000.000 × (1 + 3 × 0,04) = Rp11.200.000. Selisihnya Rp48.640."
+    incorrect: "Jawabannya Rp48.640. Majemuk: 10.000.000 × 1,04³ = Rp11.248.640. Tunggal: 10.000.000 × (1 + 3 × 0,04) = Rp11.200.000. Selisihnya Rp48.640."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

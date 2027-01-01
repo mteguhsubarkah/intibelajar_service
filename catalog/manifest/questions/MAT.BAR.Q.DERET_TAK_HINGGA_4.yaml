@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.BAR.Q.DERET_TAK_HINGGA_4
+familyCode: MAT.BAR.F.DERET_TAK_HINGGA_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Algebra and Trigonometry 2e, modul m49447, soal fs-id1165134061159. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Algebra and Trigonometry 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m49447/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.BAR.DERET_GEOMETRI_TAK_HINGGA
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Bilangan desimal berulang 0,656565… jika ditulis sebagai pecahan adalah …
+  options:
+    - id: a
+      label: 65/100
+    - id: b
+      label: 65/99
+    - id: c
+      label: 13/18
+    - id: d
+      label: 6/9
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 65/99
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.BAR.DERET_GEOMETRI_TAK_HINGGA
+  feedback:
+    correct: "0,656565… = 0,65 + 0,0065 + … adalah deret geometri dengan a = 65/100 dan r = 1/100. Jumlahnya (65/100) : (99/100) = 65/99."
+    incorrect: "Jawabannya 65/99. 0,656565… = 0,65 + 0,0065 + … adalah deret geometri dengan a = 65/100 dan r = 1/100. Jumlahnya (65/100) : (99/100) = 65/99."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

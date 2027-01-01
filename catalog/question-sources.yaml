@@ -1,0 +1,86 @@
+# Registri sumber bank soal: sumber mana yang boleh disimpan di IntiBelajar, dengan lisensi dan versi yang diperiksa.
+# Penjelasan dan aturan pakai: docs/backend-implementation/16-sumber-bank-soal.md
+#
+# policy:
+#   STORE     = boleh disimpan dan diadaptasi (CC BY), wajib menampilkan atribusi ke siswa
+#   REFERENCE = hanya rujukan (kisi-kisi, level, format); jangan menyalin atau menerjemahkan soalnya
+#   ASK       = perlu izin tertulis, atau lisensinya belum jelas
+#
+# commit = versi yang diambil. Banyak buku OpenStax pindah ke CC BY-NC-SA 4.0 pada Maret–April 2026; untuk buku itu
+# HANYA versi pada commit ini yang CC BY 4.0. Jangan menaikkan commit tanpa memeriksa ulang berkas LICENSE-nya.
+schemaVersion: 1
+checkedAt: 2027-01-01
+sources:
+  - { key: PHY, policy: STORE, title: OpenStax Physics, authors: "Paul Peter Urone, Roger Hinrichs", level: SMA, subjects: [FIS], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-physics", commit: 56e71824e73e371c0d20eb68a77611aa438b5f89, commitDate: 2026-10-13, exercises: 1199, withSolution: 142 }
+  - { key: CPH, policy: STORE, title: OpenStax College Physics 2e, authors: "Paul Peter Urone, Roger Hinrichs", level: SMA–PT awal, subjects: [FIS], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-college-physics-bundle", commit: f98d7a792138a6133fe7267d17e70aa04e9ccbed, commitDate: 2026-02-04, relicensed: 2026-03-19, exercises: 3867, withSolution: 1526 }
+  - { key: CHE, policy: STORE, title: OpenStax Chemistry 2e, authors: "Paul Flowers, Klaus Theopold, Richard Langley, William R. Robinson", level: SMA–PT awal, subjects: [KIM], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-chemistry-bundle", commit: 32c719622fbb7a0ca729cd645c1df4cf4e7d5b3a, commitDate: 2026-02-04, relicensed: 2026-03-19, exercises: 1736, withSolution: 873 }
+  - { key: BIO, policy: STORE, title: OpenStax Biology 2e, authors: "Mary Ann Clark, Jung Choi, Matthew Douglas", level: SMA–PT awal, subjects: [BIO], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-biology-bundle", commit: d2779c2edfb435e75047325434fe2fe93d5aa120, commitDate: 2026-02-03, relicensed: 2026-03-19, exercises: 1509, withSolution: 1509 }
+  - { key: CBI, policy: STORE, title: OpenStax Concepts of Biology, authors: "Samantha Fowler, Rebecca Roush, James Wise", level: SMP–SMA, subjects: [BIO], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-biology-bundle", commit: d2779c2edfb435e75047325434fe2fe93d5aa120, commitDate: 2026-02-03, relicensed: 2026-03-19, exercises: 403, withSolution: 402 }
+  - { key: STA, policy: STORE, title: OpenStax Statistics, authors: "Barbara Illowsky, Susan Dean", level: SMA, subjects: [MAT], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-statistics", commit: 7dea80ae2800386d470b11f6528962f9c4992d15, commitDate: 2026-04-23, exercises: 1914, withSolution: 1205 }
+  - { key: PRE, policy: STORE, title: OpenStax Prealgebra 2e, authors: "Lynn Marecek, MaryAnne Anthony-Smith, Andrea Honeycutt Mathis", level: SMP, subjects: [MAT], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-prealgebra-bundle", commit: 77a933c672e9c48c746eb802d588a9a7ddfd6e0d, commitDate: 2025-10-02, relicensed: 2026-03-12, exercises: 6572, withSolution: 4464 }
+  - { key: ELE, policy: STORE, title: OpenStax Elementary Algebra 2e, authors: "Lynn Marecek, MaryAnne Anthony-Smith, Andrea Honeycutt Mathis", level: SMP–SMA, subjects: [MAT], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-prealgebra-bundle", commit: 77a933c672e9c48c746eb802d588a9a7ddfd6e0d, commitDate: 2025-10-02, relicensed: 2026-03-12, exercises: 8444, withSolution: 5623 }
+  - { key: INT, policy: STORE, title: OpenStax Intermediate Algebra 2e, authors: "Lynn Marecek, Andrea Honeycutt Mathis", level: SMA, subjects: [MAT], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-prealgebra-bundle", commit: 77a933c672e9c48c746eb802d588a9a7ddfd6e0d, commitDate: 2025-10-02, relicensed: 2026-03-12, exercises: 7794, withSolution: 5033 }
+  - { key: ALT, policy: STORE, title: OpenStax Algebra and Trigonometry 2e, authors: Jay Abramson, level: SMA, subjects: [MAT], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-college-algebra-bundle", commit: 4922e46ebc04326979e19392ccc2384cb8b9076c, commitDate: 2026-03-16, relicensed: 2026-03-18, exercises: 7704, withSolution: 4390 }
+  - { key: PCA, policy: STORE, title: OpenStax Precalculus 2e, authors: Jay Abramson, level: SMA, subjects: [MAT], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-college-algebra-bundle", commit: 4922e46ebc04326979e19392ccc2384cb8b9076c, commitDate: 2026-03-16, relicensed: 2026-03-18, exercises: 6857, withSolution: 3986 }
+  - { key: CTM, policy: STORE, title: OpenStax Contemporary Mathematics, authors: Donna Kirk, level: SMP–SMA, subjects: [MAT], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-contemporary-mathematics", commit: fa7c1a151783958fd2c114da66831e3d57ce2321, commitDate: 2026-01-14, relicensed: 2026-03-18, exercises: 820, withSolution: 818 }
+  - { key: FIN, policy: STORE, title: OpenStax Principles of Finance, authors: Julie Dahlquist dkk., level: PT awal, subjects: [MAT], license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0/", repo: "https://github.com/openstax/osbooks-principles-finance", commit: 3b7fc65c527ef51dbee24689691f19947fb72fb2, commitDate: 2025-12-04, relicensed: 2026-04-08, exercises: 64, withSolution: 62 }
+  - { key: S10, policy: STORE, title: "Siyavula Physical Science Grade 10 (CAPS)", authors: Free High School Science Texts Project, level: SMA, subjects: [FIS, KIM], license: CC BY 3.0, licenseUrl: "https://creativecommons.org/licenses/by/3.0/", repo: "https://github.com/cnx-user-books/cnxbook-siyavula-textbooks-grade-10-physical-science-caps", commit: 16847999ef3f596001cdb55f42bca52a3e880e64, commitDate: 2022-09-29, exercises: 114, withSolution: 114, note: Hanya salinan CNX ini yang CC BY 3.0; buku di situs Siyavula sendiri memakai lisensi lain. }
+  - { key: S11, policy: STORE, title: Siyavula Physical Science Grade 11, authors: Free High School Science Texts Project, level: SMA, subjects: [FIS, KIM], license: CC BY 3.0, licenseUrl: "https://creativecommons.org/licenses/by/3.0/", repo: "https://github.com/cnx-user-books/cnxbook-siyavula-textbooks-grade-11-physical-science", commit: c765dd65b3c49e5f904be7d52f1f05234365f661, commitDate: 2022-09-29, exercises: 137, withSolution: 137, note: Hanya salinan CNX ini yang CC BY 3.0. }
+  - { key: S12, policy: STORE, title: Siyavula Physical Science Grade 12, authors: Free High School Science Texts Project, level: SMA, subjects: [FIS, KIM], license: CC BY 3.0, licenseUrl: "https://creativecommons.org/licenses/by/3.0/", repo: "https://github.com/cnx-user-books/cnxbook-siyavula-textbooks-grade-12-physical-science", commit: 6eeee92b2139a5f6cdd755da89603cd5e52722e1, commitDate: 2022-09-29, exercises: 90, withSolution: 90, note: Hanya salinan CNX ini yang CC BY 3.0. }
+
+  - key: TKA
+    policy: REFERENCE
+    title: Simulasi dan contoh soal TKA (Pusat Asesmen Pendidikan)
+    level: SMP–SMA
+    subjects: [MAT, FIS, KIM, BIO]
+    url: https://pusmendik.kemdikbud.go.id/tka
+    note: Rujukan kisi-kisi, level kognitif, dan format. Ketentuan pemakaian ulangnya belum terverifikasi.
+  - key: SIBI
+    policy: REFERENCE
+    title: Buku teks utama Kurikulum Merdeka (SIBI/Kemendikdasmen)
+    level: SMP–SMA
+    subjects: [MAT, FIS, KIM, BIO]
+    url: https://buku.kemendikdasmen.go.id
+    note: Rujukan urutan materi dan istilah. Halaman hak cipta bukunya menyatakan dilindungi undang-undang; tidak ditemukan lisensi terbuka.
+  - key: TIMSS
+    policy: ASK
+    title: TIMSS Released Items (IEA)
+    level: SMP
+    subjects: [MAT, FIS, KIM, BIO]
+    url: https://timss.bc.edu/Copyright/
+    note: Hanya untuk tujuan nonkomersial/penelitian dan perlu izin tertulis IEA.
+  - key: PISA
+    policy: ASK
+    title: PISA Released Items (OECD)
+    level: SMP–SMA
+    subjects: [MAT, FIS, KIM, BIO]
+    note: Lisensi soal yang dirilis belum terverifikasi; publikasi PISA 2022 memakai CC BY-NC-SA 3.0 IGO.
+  - key: NAEP
+    policy: ASK
+    title: NAEP Questions Tool (NCES, Amerika Serikat)
+    level: SMP–SMA
+    subjects: [MAT, FIS, KIM, BIO]
+    url: https://nces.ed.gov/nationsreportcard
+    note: Kandidat kuat. FAQ lama NCES mengizinkan pemakaian ulang selama hak cipta pihak ketiga dihormati; ketentuan terbaru belum terverifikasi.
+  - key: CALC
+    policy: REFERENCE
+    title: OpenStax Calculus
+    level: SMA–PT awal
+    subjects: [MAT]
+    license: CC BY-NC-SA 4.0
+    url: https://github.com/openstax/osbooks-calculus-bundle
+    note: Sejak awal nonkomersial dan share-alike; jangan disimpan di produk ini.
+  - key: INDOMMLU
+    policy: REFERENCE
+    title: IndoMMLU
+    level: SD–PT
+    subjects: [MAT, FIS, KIM, BIO]
+    license: CC BY-NC-SA 4.0
+    url: https://github.com/fajri91/IndoMMLU
+    note: README menyatakan CC BY-NC-SA 4.0 sedangkan repo bertanda MIT; pemilik soal aslinya tidak jelas.
+  - key: UN
+    policy: ASK
+    title: Naskah Ujian Nasional (Puspendik/Balitbang Kemendikbud)
+    level: SMP–SMA
+    subjects: [MAT, FIS, KIM, BIO]
+    note: Naskah UN mencantumkan hak cipta Puspendik-Balitbang-Kemdikbud. Soal UN yang sudah ada di katalog tidak diubah; statusnya perlu dipastikan pengelola.

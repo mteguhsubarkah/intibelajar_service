@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: KIM.C26.F.KARBON.Q.BIOMOLEKUL_3
+familyCode: KIM.C26.F.KARBON.F.BIOMOLEKUL_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Biology 2e, modul m66438, soal fs-id1342364. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Biology 2e
+    authors: Mary Ann Clark, Jung Choi, Matthew Douglas
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66438/index.cnxml
+aliases: []
+concepts:
+  - concept: KIM.C26.F.KARBON.BIOMOLEKUL
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Saat amilum dicerna menjadi glukosa, polimer dipecah menjadi monomernya. Jenis reaksinya adalah …
+  options:
+    - id: a
+      label: kondensasi
+    - id: b
+      label: dehidrasi
+    - id: c
+      label: hidrolisis
+    - id: d
+      label: adisi
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - hidrolisis
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.F.KARBON.BIOMOLEKUL
+  feedback:
+    correct: "Pada hidrolisis, molekul air memutus ikatan antarmonomer. Kondensasi (dehidrasi) adalah kebalikannya: monomer bergabung dan melepas air."
+    incorrect: "Jawabannya hidrolisis. Pada hidrolisis, molekul air memutus ikatan antarmonomer. Kondensasi (dehidrasi) adalah kebalikannya: monomer bergabung dan melepas air."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

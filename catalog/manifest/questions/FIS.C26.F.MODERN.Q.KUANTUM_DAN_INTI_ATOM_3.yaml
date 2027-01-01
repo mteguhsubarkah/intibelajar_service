@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.F.MODERN.Q.KUANTUM_DAN_INTI_ATOM_3
+familyCode: FIS.C26.F.MODERN.F.KUANTUM_DAN_INTI_ATOM_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Physics, modul m54559, soal fs-id1167064541450. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Physics
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54559/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.F.MODERN.KUANTUM_DAN_INTI_ATOM
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Logam natrium dengan energi ikat 2,28 eV disinari cahaya berpanjang gelombang 450 nm. Energi kinetik maksimum elektron yang terlepas sekitar … (hc = 1.240 eV·nm)
+  options:
+    - id: a
+      label: 2,28 eV
+    - id: b
+      label: 0,48 eV
+    - id: c
+      label: 2,76 eV
+    - id: d
+      label: 5,04 eV
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 0,48 eV
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.F.MODERN.KUANTUM_DAN_INTI_ATOM
+  feedback:
+    correct: "Energi foton = 1.240 : 450 ≈ 2,76 eV. Energi kinetik maksimum = 2,76 − 2,28 = 0,48 eV."
+    incorrect: "Jawabannya 0,48 eV. Energi foton = 1.240 : 450 ≈ 2,76 eV. Energi kinetik maksimum = 2,76 − 2,28 = 0,48 eV."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

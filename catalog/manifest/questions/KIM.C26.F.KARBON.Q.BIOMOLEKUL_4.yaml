@@ -1,0 +1,58 @@
+schemaVersion: 1
+code: KIM.C26.F.KARBON.Q.BIOMOLEKUL_4
+familyCode: KIM.C26.F.KARBON.F.BIOMOLEKUL_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Biology 2e, modul m66440, soal fs-id1352111. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Biology 2e
+    authors: Mary Ann Clark, Jung Choi, Matthew Douglas
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66440/index.cnxml
+aliases: []
+concepts:
+  - concept: KIM.C26.F.KARBON.BIOMOLEKUL
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Selulosa dan amilum tersusun atas banyak unit glukosa. Keduanya termasuk golongan karbohidrat yang disebut …
+  options:
+    - id: a
+      label: polisakarida
+    - id: b
+      label: monosakarida
+    - id: c
+      label: disakarida
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - polisakarida
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.F.KARBON.BIOMOLEKUL
+  feedback:
+    correct: "Poli berarti banyak: polisakarida tersusun atas banyak monosakarida yang saling berikatan."
+    incorrect: "Jawabannya polisakarida. Poli berarti banyak: polisakarida tersusun atas banyak monosakarida yang saling berikatan."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

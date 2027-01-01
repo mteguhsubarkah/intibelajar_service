@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.F.MODERN.Q.RELATIVITAS_4
+familyCode: FIS.C26.F.MODERN.F.RELATIVITAS_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 3
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Physics, modul m54282, soal fs-id1164354604483. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Physics
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54282/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.F.MODERN.RELATIVITAS_KHUSUS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Jarak dua titik adalah 1,00 km menurut pengamat yang diam terhadap kedua titik itu. Pengamat lain yang bergerak mengukurnya 0,800 km. Kelajuan pengamat kedua, dinyatakan dalam c, adalah …
+  options:
+    - id: a
+      label: 0,2c
+    - id: b
+      label: 0,36c
+    - id: c
+      label: 0,8c
+    - id: d
+      label: 0,6c
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 0,6c
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.F.MODERN.RELATIVITAS_KHUSUS
+  feedback:
+    correct: L = L₀√(1 − v²/c²), jadi 0,8 = √(1 − v²/c²). Maka v²/c² = 1 − 0,64 = 0,36 dan v = 0,6c, yaitu 1,80 × 10⁸ m/s.
+    incorrect: Jawabannya 0,6c. L = L₀√(1 − v²/c²), jadi 0,8 = √(1 − v²/c²). Maka v²/c² = 1 − 0,64 = 0,36 dan v = 0,6c, yaitu 1,80 × 10⁸ m/s.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

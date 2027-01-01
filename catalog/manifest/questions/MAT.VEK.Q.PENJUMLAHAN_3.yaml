@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.VEK.Q.PENJUMLAHAN_3
+familyCode: MAT.VEK.F.PENJUMLAHAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Algebra and Trigonometry 2e, modul m49412, soal fs-id1165135481247. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Algebra and Trigonometry 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m49412/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.VEK.PENJUMLAHAN_VEKTOR
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Hasil dari (2i − 3j) + (4i + 5j) adalah …
+  options:
+    - id: a
+      label: 6i − 8j
+    - id: b
+      label: 6i + 2j
+    - id: c
+      label: −2i − 8j
+    - id: d
+      label: 8i − 15j
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 6i + 2j
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.VEK.PENJUMLAHAN_VEKTOR
+  feedback:
+    correct: "Jumlahkan komponen yang sejenis: (2 + 4)i + (−3 + 5)j = 6i + 2j."
+    incorrect: "Jawabannya 6i + 2j. Jumlahkan komponen yang sejenis: (2 + 4)i + (−3 + 5)j = 6i + 2j."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

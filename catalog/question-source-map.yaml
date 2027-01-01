@@ -1,0 +1,949 @@
+# Peta inti IntiBelajar → subbab sumber bank soal (kunci sumber: question-sources.yaml).
+# concepts: tiap inti yang tampil di katalog. fit FULL = subbabnya membahas inti ini; PARTIAL = hanya menyentuh sebagian,
+# jadi soal perlu diadaptasi lebih jauh; NONE = belum ada sumber berlisensi terbuka yang cocok (tulis soal tim).
+# Urutan sections = yang paling cocok lebih dulu. Diperiksa test/question-sources.test.ts.
+schemaVersion: 1
+sections:
+  CBI:
+    m45417: { title: "The Building Blocks of Molecules", exercises: 5 }
+    m45419: { title: "Themes and Concepts of Biology", exercises: 4 }
+    m45421: { title: "The Process of Science", exercises: 4 }
+    m45425: { title: "Water", exercises: 5 }
+    m45426: { title: "Biological Molecules", exercises: 6 }
+    m45432: { title: "Eukaryotic Cells", exercises: 5 }
+    m45434: { title: "Passive Transport", exercises: 4 }
+    m45437: { title: "Energy and Metabolism", exercises: 6 }
+    m45439: { title: "Citric Acid Cycle and Oxidative Phosphorylation", exercises: 4 }
+    m45440: { title: "Fermentation", exercises: 3 }
+    m45453: { title: "The Calvin Cycle", exercises: 5 }
+    m45463: { title: "Prokaryotic Cell Division", exercises: 3 }
+    m45465: { title: "Sexual Reproduction", exercises: 6 }
+    m45467: { title: "Variations in Meiosis", exercises: 4 }
+    m45469: { title: "Mendel’s Experiments", exercises: 3 }
+    m45470: { title: "Laws of Inheritance", exercises: 8 }
+    m45471: { title: "Extensions of the Laws of Inheritance", exercises: 7 }
+    m45473: { title: "The Structure of DNA", exercises: 4 }
+    m45479: { title: "Translation", exercises: 3 }
+    m45480: { title: "How Genes Are Regulated", exercises: 3 }
+    m45482: { title: "Cloning and Genetic Engineering", exercises: 5 }
+    m45483: { title: "Biotechnology in Medicine and Agriculture", exercises: 3 }
+    m45487: { title: "Discovering How Populations Change", exercises: 6 }
+    m45491: { title: "Evidence of Evolution", exercises: 3 }
+    m45493: { title: "Speciation", exercises: 5 }
+    m45507: { title: "Organizing Life on Earth", exercises: 8 }
+    m45512: { title: "Prokaryotic Diversity", exercises: 9 }
+    m45515: { title: "Fungi", exercises: 3 }
+    m45525: { title: "Flatworms, Nematodes, and Arthropods", exercises: 4 }
+    m45534: { title: "Homeostasis and Osmoregulation", exercises: 6 }
+    m45535: { title: "Digestive System", exercises: 7 }
+    m45536: { title: "Circulatory and Respiratory Systems", exercises: 10 }
+    m45537: { title: "Endocrine System", exercises: 7 }
+    m45538: { title: "Musculoskeletal System", exercises: 5 }
+    m45539: { title: "Nervous System", exercises: 7 }
+    m45541: { title: "Viruses", exercises: 7 }
+    m45542: { title: "Innate Immunity", exercises: 5 }
+    m45543: { title: "Adaptive Immunity", exercises: 6 }
+    m45545: { title: "Disruptions in the Immune System", exercises: 4 }
+    m45549: { title: "Human Reproduction", exercises: 10 }
+    m45550: { title: "Development and Organogenesis", exercises: 3 }
+    m45553: { title: "Population Growth and Regulation", exercises: 8 }
+    m45558: { title: "Energy Flow through Ecosystems", exercises: 4 }
+    m45559: { title: "Biogeochemical Cycles", exercises: 4 }
+    m45571: { title: "Importance of Biodiversity", exercises: 6 }
+    m45573: { title: "Preserving Biodiversity", exercises: 4 }
+    m45574: { title: "Threats to Biodiversity", exercises: 5 }
+  BIO:
+    m66374: { title: "Passive Transport", exercises: 10 }
+    m66375: { title: "Active Transport", exercises: 9 }
+    m66387: { title: "DNA Structure and Sequencing", exercises: 6 }
+    m66392: { title: "DNA Repair", exercises: 6 }
+    m66408: { title: "Vision", exercises: 8 }
+    m66419: { title: "Climate and the Effects of Global Climate Change", exercises: 4 }
+    m66427: { title: "The Science of Biology", exercises: 12 }
+    m66428: { title: "Themes and Concepts of Biology", exercises: 11 }
+    m66434: { title: "Water", exercises: 6 }
+    m66436: { title: "Carbon", exercises: 5 }
+    m66438: { title: "Synthesis of Biological Macromolecules", exercises: 6 }
+    m66440: { title: "Carbohydrates", exercises: 9 }
+    m66442: { title: "Proteins", exercises: 7 }
+    m66449: { title: "Eukaryotic Cells", exercises: 9 }
+    m66463: { title: "Enzymes", exercises: 5 }
+    m66467: { title: "Oxidation of Pyruvate and the Citric Acid Cycle", exercises: 5 }
+    m66468: { title: "Oxidative Phosphorylation", exercises: 6 }
+    m66469: { title: "Metabolism without Oxygen", exercises: 3 }
+    m66474: { title: "The Light-Dependent Reactions of Photosynthesis", exercises: 10 }
+    m66475: { title: "Using Light Energy to Make Organic Molecules", exercises: 11 }
+    m66478: { title: "The Cell Cycle", exercises: 14 }
+    m66480: { title: "Cancer and the Cell Cycle", exercises: 9 }
+    m66483: { title: "The Process of Meiosis", exercises: 17 }
+    m66486: { title: "Mendel’s Experiments and the Laws of Probability", exercises: 9 }
+    m66487: { title: "Characteristics and Traits", exercises: 14 }
+    m66488: { title: "Laws of Inheritance", exercises: 11 }
+    m66491: { title: "Chromosomal Theory and Genetic Linkage", exercises: 7 }
+    m66494: { title: "Chromosomal Basis of Inherited Disorders", exercises: 8 }
+    m66497: { title: "The Genetic Code", exercises: 6 }
+    m66501: { title: "Ribosomes and Protein Synthesis", exercises: 7 }
+    m66511: { title: "Biotechnology", exercises: 11 }
+    m66514: { title: "Applying Genomics", exercises: 5 }
+    m66518: { title: "Understanding Evolution", exercises: 8 }
+    m66520: { title: "Formation of New Species", exercises: 11 }
+    m66523: { title: "Population Evolution", exercises: 8 }
+    m66524: { title: "Population Genetics", exercises: 9 }
+    m66530: { title: "Organizing Life on Earth", exercises: 8 }
+    m66532: { title: "Perspectives on the Phylogenetic Tree", exercises: 6 }
+    m66535: { title: "Virus Infections and Hosts", exercises: 15 }
+    m66537: { title: "Prevention and Treatment of Viral Infections", exercises: 5 }
+    m66545: { title: "Structure of Prokaryotes: Bacteria and Archaea", exercises: 11 }
+    m66548: { title: "Bacterial Diseases in Humans", exercises: 7 }
+    m66549: { title: "Beneficial Prokaryotes", exercises: 6 }
+    m66558: { title: "Characteristics of Fungi", exercises: 8 }
+    m66563: { title: "Importance of Fungi in Human Life", exercises: 5 }
+    m66590: { title: "Amphibians", exercises: 5 }
+    m66596: { title: "The Plant Body", exercises: 4 }
+    m66597: { title: "Stems", exercises: 13 }
+    m66598: { title: "Roots", exercises: 5 }
+    m66599: { title: "Leaves", exercises: 6 }
+    m66600: { title: "Transport of Water and Solutes in Plants", exercises: 5 }
+    m66601: { title: "Plant Sensory Systems and Responses", exercises: 10 }
+    m66604: { title: "The Soil", exercises: 9 }
+    m66605: { title: "Nutritional Adaptations of Plants", exercises: 8 }
+    m66612: { title: "Animal Primary Tissues", exercises: 16 }
+    m66613: { title: "Homeostasis", exercises: 12 }
+    m66615: { title: "Digestive Systems", exercises: 12 }
+    m66617: { title: "Digestive System Processes", exercises: 7 }
+    m66621: { title: "How Neurons Communicate", exercises: 8 }
+    m66622: { title: "The Central Nervous System", exercises: 7 }
+    m66628: { title: "How Hormones Work", exercises: 7 }
+    m66629: { title: "Regulation of Body Processes", exercises: 9 }
+    m66635: { title: "Types of Skeletal Systems", exercises: 9 }
+    m66638: { title: "Bone", exercises: 10 }
+    m66639: { title: "Joints and Skeletal Movement", exercises: 8 }
+    m66643: { title: "Muscle Contraction and Locomotion", exercises: 11 }
+    m66646: { title: "Gas Exchange across Respiratory Surfaces", exercises: 8 }
+    m66647: { title: "Breathing", exercises: 6 }
+    m66648: { title: "Transport of Gases in Human Bodily Fluids", exercises: 6 }
+    m66651: { title: "Components of the Blood", exercises: 7 }
+    m66653: { title: "Mammalian Heart and Blood Vessels", exercises: 8 }
+    m66658: { title: "The Kidneys and Osmoregulatory Organs", exercises: 8 }
+    m66661: { title: "Hormonal Control of Osmoregulatory Functions", exercises: 5 }
+    m66663: { title: "Innate Immune Response", exercises: 6 }
+    m66664: { title: "Adaptive Immune Response", exercises: 15 }
+    m66665: { title: "Antibodies", exercises: 5 }
+    m66666: { title: "Disruptions in the Immune System", exercises: 4 }
+    m66673: { title: "Human Reproductive Anatomy and Gametogenesis", exercises: 9 }
+    m66674: { title: "Hormonal Control of Human Reproduction", exercises: 8 }
+    m66678: { title: "Fertilization and Early Embryonic Development", exercises: 4 }
+    m66679: { title: "Organogenesis and Vertebrate Axis Formation", exercises: 4 }
+    m66690: { title: "Environmental Limits to Population Growth", exercises: 6 }
+    m66701: { title: "Ecology of Ecosystems", exercises: 14 }
+    m66702: { title: "Energy Flow through Ecosystems", exercises: 11 }
+    m66705: { title: "Biogeochemical Cycles", exercises: 13 }
+    m66707: { title: "The Biodiversity Crisis", exercises: 7 }
+    m66709: { title: "Threats to Biodiversity", exercises: 5 }
+    m66710: { title: "Preserving Biodiversity", exercises: 6 }
+    m66718: { title: "Adaptive Evolution", exercises: 6 }
+  PHY:
+    m54083: { title: "The Scientific Methods", exercises: 4 }
+    m54094: { title: "Velocity vs. Time Graphs", exercises: 16 }
+    m54104: { title: "Speed and Velocity", exercises: 12 }
+    m54108: { title: "Relative Motion, Distance, and Displacement", exercises: 10 }
+    m54110: { title: "Position vs. Time Graphs", exercises: 14 }
+    m54116: { title: "Representing Acceleration with Equations and Graphs", exercises: 23 }
+    m54135: { title: "Force", exercises: 16 }
+    m54138: { title: "Newton's First Law of Motion: Inertia", exercises: 18 }
+    m54142: { title: "Newton's Second Law of Motion", exercises: 22 }
+    m54147: { title: "Vector Addition and Subtraction: Analytical Methods", exercises: 15 }
+    m54162: { title: "Projectile Motion", exercises: 9 }
+    m54165: { title: "Vector Addition and Subtraction: Graphical Methods", exercises: 13 }
+    m54180: { title: "Rotational Motion", exercises: 15 }
+    m54192: { title: "Kepler's Laws of Planetary Motion", exercises: 19 }
+    m54202: { title: "Conservation of Momentum", exercises: 11 }
+    m54215: { title: "Linear Momentum, Force, and Impulse", exercises: 20 }
+    m54271: { title: "Work, Power, and the Work–Energy Theorem", exercises: 15 }
+    m54273: { title: "Mechanical Energy and Conservation of Energy", exercises: 11 }
+    m54274: { title: "Simple Machines", exercises: 18 }
+    m54282: { title: "Consequences of Special Relativity", exercises: 23 }
+    m54287: { title: "Temperature and Thermal Energy", exercises: 14 }
+    m54290: { title: "Heat, Specific Heat, and Heat Transfer", exercises: 19 }
+    m54292: { title: "Phase Change and Latent Heat", exercises: 18 }
+    m54305: { title: "First law of Thermodynamics: Thermal Energy and Work", exercises: 16 }
+    m54307: { title: "Applications of Thermodynamics: Heat Engines, Heat Pumps, and Refrigerators", exercises: 22 }
+    m54314: { title: "Types of Waves", exercises: 12 }
+    m54318: { title: "Wave Interaction: Superposition and Interference", exercises: 17 }
+    m54321: { title: "Wave Properties: Speed, Amplitude, Frequency, and Period", exercises: 19 }
+    m54331: { title: "Speed of Sound, Frequency, and Wavelength", exercises: 15 }
+    m54334: { title: "Doppler Effect and Sonic Booms", exercises: 11 }
+    m54335: { title: "Sound Interference and Resonance", exercises: 15 }
+    m54342: { title: "The Electromagnetic Spectrum", exercises: 17 }
+    m54346: { title: "The Behavior of Electromagnetic Radiation", exercises: 23 }
+    m54357: { title: "Reflection", exercises: 16 }
+    m54361: { title: "Lenses", exercises: 19 }
+    m54365: { title: "Refraction", exercises: 13 }
+    m54369: { title: "Understanding Diffraction and Interference", exercises: 12 }
+    m54410: { title: "Electrical Charges, Conservation of Charge, and Transfer of Charge", exercises: 34 }
+    m54414: { title: "Coulomb's law", exercises: 20 }
+    m54426: { title: "Electric Potential", exercises: 22 }
+    m54428: { title: "Electric Field", exercises: 22 }
+    m54435: { title: "Series Circuits", exercises: 17 }
+    m54437: { title: "Ohm's law", exercises: 12 }
+    m54442: { title: "Parallel Circuits", exercises: 18 }
+    m54446: { title: "Electric Power", exercises: 18 }
+    m54456: { title: "Electromagnetic Induction", exercises: 18 }
+    m54465: { title: "Magnetic Fields, Field Lines, and Force", exercises: 23 }
+    m54467: { title: "Motors, Generators, and Transformers", exercises: 12 }
+    m54559: { title: "Einstein and the Photoelectric Effect", exercises: 22 }
+    m54599: { title: "The Language of Physics: Physical Quantities and Units", exercises: 16 }
+    m63179: { title: "Capacitors and Dielectrics", exercises: 25 }
+    m63183: { title: "Half Life and Radiometric Dating", exercises: 4 }
+  CPH:
+    m42042: { title: "Projectile Motion", exercises: 32 }
+    m42103: { title: "Graphical Analysis of One-Dimensional Motion", exercises: 16 }
+    m42120: { title: "Accuracy, Precision, and Significant Figures", exercises: 23 }
+    m42124: { title: "Vectors, Scalars, and Coordinate Systems", exercises: 6 }
+    m42128: { title: "Vector Addition and Subtraction: Analytical Methods", exercises: 16 }
+    m42144: { title: "Satellites and Kepler’s Laws: An Argument for Simplicity", exercises: 10 }
+    m42152: { title: "Power", exercises: 17 }
+    m42153: { title: "Work, Energy, and Power in Humans", exercises: 20 }
+    m42154: { title: "World Energy Use", exercises: 13 }
+    m42159: { title: "Impulse", exercises: 31 }
+    m42171: { title: "The Second Condition for Equilibrium", exercises: 10 }
+    m42174: { title: "Simple Machines", exercises: 13 }
+    m42179: { title: "Dynamics of Rotational Motion: Rotational Inertia", exercises: 23 }
+    m42182: { title: "Angular Momentum and Its Conservation", exercises: 31 }
+    m42186: { title: "What Is a Fluid?", exercises: 4 }
+    m42187: { title: "Density", exercises: 17 }
+    m42189: { title: "Pressure", exercises: 12 }
+    m42192: { title: "Variation of Pressure with Depth in a Fluid", exercises: 18 }
+    m42193: { title: "Pascal’s Principle", exercises: 6 }
+    m42195: { title: "Gauge Pressure, Absolute Pressure, and Pressure Measurement", exercises: 10 }
+    m42196: { title: "Archimedes’ Principle", exercises: 22 }
+    m42205: { title: "Flow Rate and Its Relation to Velocity", exercises: 21 }
+    m42206: { title: "Bernoulli’s Equation", exercises: 26 }
+    m42224: { title: "Temperature Change and Heat Capacity", exercises: 13 }
+    m42225: { title: "Phase Change and Latent Heat", exercises: 31 }
+    m42230: { title: "Radiation", exercises: 35 }
+    m42232: { title: "The First Law of Thermodynamics", exercises: 22 }
+    m42235: { title: "Carnot’s Perfect Heat Engine: The Second Law of Thermodynamics Restated", exercises: 12 }
+    m42256: { title: "Speed of Sound, Frequency, and Wavelength", exercises: 17 }
+    m42296: { title: "Sound Interference and Resonance: Standing Waves in Air Columns", exercises: 38 }
+    m42300: { title: "Static Electricity and Charge: Conservation of Charge", exercises: 17 }
+    m42308: { title: "Coulomb’s Law", exercises: 26 }
+    m42310: { title: "Electric Field: Concept of a Field Revisited", exercises: 15 }
+    m42324: { title: "Electric Potential Energy: Potential Difference", exercises: 33 }
+    m42333: { title: "Capacitors and Dielectrics", exercises: 24 }
+    m42348: { title: "Alternating Current versus Direct Current", exercises: 16 }
+    m42356: { title: "Resistors in Series and Parallel", exercises: 31 }
+    m42359: { title: "Kirchhoff’s Rules", exercises: 21 }
+    m42372: { title: "Magnetic Field Strength: Force on a Moving Charge in a Magnetic Field", exercises: 14 }
+    m42392: { title: "Faraday’s Law of Induction: Lenz’s Law", exercises: 14 }
+    m42408: { title: "Electric Generators", exercises: 15 }
+    m42414: { title: "Transformers", exercises: 13 }
+    m42431: { title: "RLC Series AC Circuits", exercises: 18 }
+    m42446: { title: "Energy in Electromagnetic Waves", exercises: 26 }
+    m42482: { title: "Physics of the Eye", exercises: 12 }
+    m42491: { title: "Microscopes", exercises: 14 }
+    m42531: { title: "Simultaneity And Time Dilation", exercises: 15 }
+    m42535: { title: "Length Contraction", exercises: 12 }
+    m42558: { title: "The Photoelectric Effect", exercises: 23 }
+    m42592: { title: "Discovery of the Parts of the Atom: Electrons and Nuclei", exercises: 7 }
+    m42596: { title: "Bohr’s Theory of the Hydrogen Atom", exercises: 25 }
+    m42636: { title: "Half-Life and Activity", exercises: 34 }
+    m42640: { title: "Binding Energy", exercises: 10 }
+    m42712: { title: "Doppler Effect and Sonic Booms", exercises: 15 }
+    m42714: { title: "Electric Power and Energy", exercises: 36 }
+  S10:
+    m30853: { title: "Units", exercises: 4 }
+    m38689: { title: "Writing formulae", exercises: 6 }
+    m38708: { title: "Mixtures, compounds and elements", exercises: 6 }
+    m38712: { title: "Stoichiometry and composition", exercises: 11 }
+    m38717: { title: "Moles and molar mass", exercises: 8 }
+    m38726: { title: "Balancing chemical equations", exercises: 4 }
+    m38753: { title: "Isotopes", exercises: 5 }
+    m38773: { title: "Current and measurement", exercises: 4 }
+    m38812: { title: "Introduction and key concepts", exercises: 1 }
+    m38816: { title: "Adding and subtracting vectors", exercises: 4 }
+  CHE:
+    m68667: { title: "Phases and Classification of Matter", exercises: 18 }
+    m68670: { title: "Physical and Chemical Properties", exercises: 8 }
+    m68683: { title: "Mathematical Treatment of Measurement Results", exercises: 43 }
+    m68685: { title: "Early Ideas in Atomic Theory", exercises: 4 }
+    m68687: { title: "Evolution of Atomic Theory", exercises: 5 }
+    m68690: { title: "Measurement Uncertainty, Accuracy, and Precision", exercises: 13 }
+    m68692: { title: "Atomic Structure and Symbolism", exercises: 17 }
+    m68693: { title: "Chemical Formulas", exercises: 10 }
+    m68695: { title: "The Periodic Table", exercises: 8 }
+    m68696: { title: "Ionic and Molecular Compounds", exercises: 6 }
+    m68698: { title: "Chemical Nomenclature", exercises: 11 }
+    m68700: { title: "Formula Mass and the Mole Concept", exercises: 31 }
+    m68702: { title: "Determining Empirical and Molecular Formulas", exercises: 12 }
+    m68709: { title: "Writing and Balancing Chemical Equations", exercises: 11 }
+    m68710: { title: "Classifying Chemical Reactions", exercises: 30 }
+    m68713: { title: "Reaction Stoichiometry", exercises: 18 }
+    m68714: { title: "Reaction Yields", exercises: 18 }
+    m68716: { title: "Quantitative Chemical Analysis", exercises: 18 }
+    m68726: { title: "Calorimetry", exercises: 25 }
+    m68727: { title: "Enthalpy", exercises: 48 }
+    m68732: { title: "The Bohr Model", exercises: 15 }
+    m68733: { title: "Development of Quantum Theory", exercises: 15 }
+    m68734: { title: "Electronic Structure of Atoms (Electron Configurations)", exercises: 21 }
+    m68735: { title: "Periodic Variations in Element Properties", exercises: 20 }
+    m68737: { title: "Ionic Bonding", exercises: 10 }
+    m68742: { title: "Molecular Structure and Polarity", exercises: 32 }
+    m68745: { title: "Hybrid Atomic Orbitals", exercises: 14 }
+    m68750: { title: "Gas Pressure", exercises: 17 }
+    m68751: { title: "Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law", exercises: 30 }
+    m68752: { title: "Stoichiometry of Gaseous Substances, Mixtures, and Reactions", exercises: 33 }
+    m68761: { title: "Intermolecular Forces", exercises: 21 }
+    m68768: { title: "Phase Transitions", exercises: 24 }
+    m68781: { title: "Electrolytes", exercises: 7 }
+    m68783: { title: "Colligative Properties", exercises: 45 }
+    m68784: { title: "Colloids", exercises: 5 }
+    m68786: { title: "Chemical Reaction Rates", exercises: 6 }
+    m68787: { title: "Factors Affecting Reaction Rates", exercises: 5 }
+    m68789: { title: "Rate Laws", exercises: 20 }
+    m68793: { title: "Collision Theory", exercises: 17 }
+    m68795: { title: "Catalysis", exercises: 9 }
+    m68797: { title: "Chemical Equilibria", exercises: 5 }
+    m68798: { title: "Equilibrium Constants", exercises: 25 }
+    m68799: { title: "Shifting Equilibria: Le Châtelier’s Principle", exercises: 19 }
+    m68801: { title: "Equilibrium Calculations", exercises: 40 }
+    m68803: { title: "Brønsted-Lowry Acids and Bases", exercises: 14 }
+    m68804: { title: "pH and pOH", exercises: 11 }
+    m68805: { title: "Relative Strengths of Acids and Bases", exercises: 43 }
+    m68806: { title: "Hydrolysis of Salts", exercises: 3 }
+    m68808: { title: "Buffers", exercises: 15 }
+    m68809: { title: "Acid-Base Titrations", exercises: 4 }
+    m68813: { title: "Lewis Acids and Bases", exercises: 24 }
+    m68821: { title: "Review of Redox Chemistry", exercises: 10 }
+    m68822: { title: "Galvanic Cells", exercises: 10 }
+    m68823: { title: "Electrode and Cell Potentials", exercises: 6 }
+    m68826: { title: "Corrosion", exercises: 6 }
+    m68827: { title: "Electrolysis", exercises: 7 }
+    m68846: { title: "Hydrocarbons", exercises: 29 }
+    m68847: { title: "Alcohols and Ethers", exercises: 10 }
+    m68848: { title: "Aldehydes, Ketones, Carboxylic Acids, and Esters", exercises: 14 }
+    m68849: { title: "Amines and Amides", exercises: 10 }
+    m68851: { title: "Nuclear Structure and Stability", exercises: 10 }
+    m68854: { title: "Radioactive Decay", exercises: 28 }
+  STA:
+    m79594: { title: "Data, Sampling, and Variation in Data and Sampling", exercises: 81 }
+    m79596: { title: "Experimental Design and Ethics", exercises: 12 }
+    m79601: { title: "Histograms, Frequency Polygons, and Time Series Graphs", exercises: 25 }
+    m79602: { title: "Measures of the Location of the Data", exercises: 37 }
+    m79603: { title: "Box Plots", exercises: 12 }
+    m79604: { title: "Measures of the Center of the Data", exercises: 22 }
+    m79605: { title: "Skewness and the Mean, Median, and Mode", exercises: 23 }
+    m79611: { title: "Terminology", exercises: 45 }
+    m79614: { title: "Two Basic Rules of Probability", exercises: 53 }
+    m79616: { title: "Contingency Tables", exercises: 35 }
+    m79623: { title: "Mean or Expected Value and Standard Deviation", exercises: 38 }
+    m79624: { title: "Binomial Distribution (Optional)", exercises: 47 }
+    m79641: { title: "The Standard Normal Distribution", exercises: 63 }
+    m79643: { title: "Using the Normal Distribution", exercises: 58 }
+    m79689: { title: "The Regression Equation", exercises: 14 }
+    m79692: { title: "Prediction (Optional)", exercises: 27 }
+  S11:
+    m38905: { title: "Shapes of molecules", exercises: 3 }
+    m38907: { title: "Oxidation numbers", exercises: 3 }
+    m38992: { title: "Torque and levers", exercises: 2 }
+    m39059: { title: "Adding and subtracting vectors", exercises: 7 }
+  S12:
+    m39420: { title: "Standard potentials", exercises: 5 }
+    m39422: { title: "Balancing redox reactions", exercises: 4 }
+    m39435: { title: "Polymers", exercises: 1 }
+    m39453: { title: "Hydrocarbons", exercises: 8 }
+    m39455: { title: "The alcohols", exercises: 2 }
+    m39473: { title: "The equilibrium constant", exercises: 4 }
+    m39475: { title: "Le Chateliers principle", exercises: 2 }
+    m39530: { title: "Principles of digital electronics", exercises: 4 }
+  CTM:
+    m00002: { title: "Gathering and Organizing Data", exercises: 4 }
+    m00003: { title: "Visualizing Data", exercises: 10 }
+    m00004: { title: "Mean, Median and Mode", exercises: 9 }
+    m00005: { title: "Range and Standard Deviation", exercises: 4 }
+    m00009: { title: "Scatter Plots, Correlation, and Regression Lines", exercises: 9 }
+    m00013: { title: "Understanding Venn Diagrams", exercises: 5 }
+    m00014: { title: "Set Operations with Two Sets", exercises: 12 }
+    m00044: { title: "Rational Numbers", exercises: 33 }
+    m00049: { title: "Scientific Notation", exercises: 15 }
+    m00050: { title: "Arithmetic Sequences", exercises: 6 }
+    m00051: { title: "Geometric Sequences", exercises: 6 }
+    m00054: { title: "Converting with Base Systems", exercises: 16 }
+    m00058: { title: "Discounts, Markups, and Sales Tax", exercises: 17 }
+    m00059: { title: "Simple Interest", exercises: 12 }
+    m00060: { title: "Compound Interest", exercises: 10 }
+    m00064: { title: "The Basics of Loans", exercises: 4 }
+    m00067: { title: "Buying or Leasing a Car", exercises: 12 }
+    m00069: { title: "The Metric System", exercises: 9 }
+    m00086: { title: "Permutations", exercises: 4 }
+    m00087: { title: "Combinations", exercises: 4 }
+    m00089: { title: "Basic Concepts of Probability", exercises: 7 }
+    m00093: { title: "Conditional Probability and the Multiplication Rule", exercises: 3 }
+    m00094: { title: "The Binomial Distribution", exercises: 3 }
+    m00097: { title: "Expected Value", exercises: 3 }
+    m00100: { title: "Linear Inequalities in One Variable with Applications", exercises: 7 }
+    m00101: { title: "Ratios and Proportions", exercises: 11 }
+    m00103: { title: "Functions", exercises: 9 }
+    m00108: { title: "Linear Programming", exercises: 5 }
+    m00126: { title: "Angles", exercises: 8 }
+    m00127: { title: "Triangles", exercises: 9 }
+    m00128: { title: "Polygons, Perimeter, and Circumference", exercises: 10 }
+    m00129: { title: "Tessellations", exercises: 7 }
+    m00130: { title: "Area", exercises: 15 }
+    m00131: { title: "Volume and Surface Area", exercises: 8 }
+    m00132: { title: "Right Triangle Trigonometry", exercises: 12 }
+  ALT:
+    m49361: { title: "Exponential Functions", exercises: 102 }
+    m49362: { title: "Graphs of Exponential Functions", exercises: 73 }
+    m49363: { title: "Logarithmic Functions", exercises: 84 }
+    m49365: { title: "Logarithmic Properties", exercises: 84 }
+    m49366: { title: "Exponential and Logarithmic Equations", exercises: 120 }
+    m49367: { title: "Exponential and Logarithmic Models", exercises: 76 }
+    m49368: { title: "Fitting Exponential Models to Data", exercises: 178 }
+    m49387: { title: "Graphs of the Sine and Cosine Functions", exercises: 72 }
+    m49389: { title: "Graphs of the Other Trigonometric Functions", exercises: 74 }
+    m49404: { title: "Non-right Triangles: Law of Sines", exercises: 89 }
+    m49405: { title: "Non-right Triangles: Law of Cosines", exercises: 88 }
+    m49408: { title: "Polar Form of Complex Numbers", exercises: 63 }
+    m49412: { title: "Vectors", exercises: 177 }
+    m49419: { title: "Systems of Linear Equations: Three Variables", exercises: 84 }
+    m49433: { title: "Matrices and Matrix Operations", exercises: 30 }
+    m49435: { title: "Solving Systems with Inverses", exercises: 78 }
+    m49436: { title: "Solving Systems with Cramer's Rule", exercises: 179 }
+    m49438: { title: "The Ellipse", exercises: 93 }
+    m49439: { title: "The Hyperbola", exercises: 89 }
+    m49440: { title: "The Parabola", exercises: 86 }
+    m49444: { title: "Sequences and Their Notations", exercises: 92 }
+    m49445: { title: "Arithmetic Sequences", exercises: 97 }
+    m49446: { title: "Geometric Sequences", exercises: 81 }
+    m49447: { title: "Series and Their Notations", exercises: 93 }
+    m49448: { title: "Counting Principles", exercises: 70 }
+    m51241: { title: "Exponents and Scientific Notation", exercises: 83 }
+    m51242: { title: "Radicals and Rational Exponents", exercises: 102 }
+    m51246: { title: "Polynomials", exercises: 73 }
+    m51255: { title: "Complex Numbers", exercises: 76 }
+    m51256: { title: "Quadratic Equations", exercises: 92 }
+    m51262: { title: "Domain and Range", exercises: 93 }
+    m51263: { title: "Rates of Change and Behavior of Graphs", exercises: 66 }
+    m51265: { title: "Composition of Functions", exercises: 120 }
+    m51266: { title: "Transformation of Functions", exercises: 130 }
+    m51268: { title: "Inverse Functions", exercises: 177 }
+    m51272: { title: "Fitting Linear Models to Data", exercises: 127 }
+    m51274: { title: "Quadratic Functions", exercises: 95 }
+    m51277: { title: "Dividing Polynomials", exercises: 92 }
+    m51278: { title: "Zeros of Polynomial Functions", exercises: 107 }
+    m51279: { title: "Rational Functions", exercises: 117 }
+    m51283: { title: "Angles", exercises: 65 }
+    m51284: { title: "Right Triangle Trigonometry", exercises: 56 }
+    m51285: { title: "Unit Circle", exercises: 69 }
+    m51286: { title: "The Other Trigonometric Functions", exercises: 108 }
+    m51288: { title: "Verifying Trigonometric Identities and Using Trigonometric Identities to Simplify Trigonometric Expressions", exercises: 57 }
+    m51292: { title: "Solving Trigonometric Equations", exercises: 212 }
+  INT:
+    m81372: { title: "Graph Linear Inequalities in Two Variables", exercises: 73 }
+    m81373: { title: "Relations and Functions", exercises: 84 }
+    m81383: { title: "Add and Subtract Polynomials", exercises: 116 }
+    m81384: { title: "Properties of Exponents and Scientific Notation", exercises: 135 }
+    m81386: { title: "Dividing Polynomials", exercises: 244 }
+    m81390: { title: "Polynomial Equations", exercises: 213 }
+    m81396: { title: "Simplify Rational Exponents", exercises: 79 }
+    m81401: { title: "Solve Quadratic Equations by Completing the Square", exercises: 75 }
+    m81403: { title: "Solve Applications of Quadratic Equations", exercises: 58 }
+    m81405: { title: "Graph Quadratic Functions Using Transformations", exercises: 106 }
+    m81408: { title: "Finding Composite and Inverse Functions", exercises: 92 }
+    m81409: { title: "Evaluate and Graph Exponential Functions", exercises: 87 }
+    m81410: { title: "Evaluate and Graph Logarithmic Functions", exercises: 111 }
+    m81411: { title: "Use the Properties of Logarithms", exercises: 95 }
+    m81413: { title: "Parabolas", exercises: 69 }
+    m81414: { title: "Ellipses", exercises: 72 }
+    m81415: { title: "Hyperbolas", exercises: 62 }
+    m81417: { title: "Sequences", exercises: 113 }
+    m81418: { title: "Arithmetic Sequences", exercises: 77 }
+    m81419: { title: "Geometric Sequences and Series", exercises: 92 }
+    m81428: { title: "Solve Systems of Equations with Three Variables", exercises: 55 }
+    m81431: { title: "Solve Systems of Equations Using Determinants", exercises: 75 }
+    m81432: { title: "Graphing Systems of Linear Inequalities", exercises: 167 }
+    m81445: { title: "Simplify Radical Expressions", exercises: 98 }
+    m81446: { title: "Divide Radical Expressions", exercises: 72 }
+    m81448: { title: "Use the Complex Number System", exercises: 223 }
+    m81449: { title: "Solve Quadratic Equations Using the Quadratic Formula", exercises: 72 }
+    m81450: { title: "Solve Exponential and Logarithmic Equations", exercises: 196 }
+    m81452: { title: "Distance and Midpoint Formulas; Circles", exercises: 88 }
+    m81453: { title: "Solve Systems of Nonlinear Equations", exercises: 189 }
+  PRE:
+    m81270: { title: "Evaluate, Simplify, and Translate Expressions", exercises: 114 }
+    m81275: { title: "Introduction to Integers", exercises: 95 }
+    m81276: { title: "Add Integers", exercises: 105 }
+    m81277: { title: "Subtract Integers", exercises: 116 }
+    m81278: { title: "Multiply and Divide Integers", exercises: 88 }
+    m81286: { title: "Multiply and Divide Fractions", exercises: 107 }
+    m81289: { title: "Add and Subtract Fractions with Different Denominators", exercises: 158 }
+    m81302: { title: "Averages and Probability", exercises: 76 }
+    m81303: { title: "Ratios and Rate", exercises: 122 }
+    m81304: { title: "Simplify and Use Square Roots", exercises: 208 }
+    m81307: { title: "Solve Sales Tax, Commission, and Discount Applications", exercises: 76 }
+    m81308: { title: "Solve Simple Interest Applications", exercises: 65 }
+    m81311: { title: "Solve Proportions and their Applications", exercises: 224 }
+    m81315: { title: "Rational and Irrational Numbers", exercises: 34 }
+    m81322: { title: "Solve Equations with Variables and Constants on Both Sides", exercises: 148 }
+    m81326: { title: "Use Properties of Angles, Triangles, and the Pythagorean Theorem", exercises: 72 }
+    m81327: { title: "Solve Geometry Applications: Circles and Irregular Figures", exercises: 67 }
+    m81328: { title: "Solve Geometry Applications: Volume and Surface Area", exercises: 77 }
+    m81330: { title: "Systems of Measurement", exercises: 219 }
+    m81335: { title: "Use Multiplication Properties of Exponents", exercises: 105 }
+    m81340: { title: "Use the Rectangular Coordinate System", exercises: 79 }
+    m81342: { title: "Integer Exponents and Scientific Notation", exercises: 146 }
+    m81354: { title: "Understand Slope of a Line", exercises: 156 }
+  FIN:
+    m00049: { title: "Methods for Solving Time Value of Money Problems", exercises: 5 }
+  ELE:
+    m82453: { title: "Use the Language of Algebra", exercises: 118 }
+    m82467: { title: "Use a General Strategy to Solve Linear Equations", exercises: 124 }
+    m82470: { title: "Solve Linear Inequalities", exercises: 231 }
+    m82476: { title: "Solve Geometry Applications: Triangles, Rectangles, and the Pythagorean Theorem", exercises: 118 }
+    m82477: { title: "Solve Uniform Motion Applications", exercises: 44 }
+    m82480: { title: "Use the Rectangular Coordinate System", exercises: 70 }
+    m82483: { title: "Understand Slope of a Line", exercises: 109 }
+    m82485: { title: "Use the Slope-Intercept Form of an Equation of a Line", exercises: 122 }
+    m82486: { title: "Find the Equation of a Line", exercises: 156 }
+    m82488: { title: "Graphs of Linear Inequalities", exercises: 181 }
+    m82490: { title: "Solve Systems of Equations by Graphing", exercises: 109 }
+    m82494: { title: "Solving Systems of Equations by Substitution", exercises: 95 }
+    m82495: { title: "Solve Systems of Equations by Elimination", exercises: 89 }
+    m82497: { title: "Solve Applications with Systems of Equations", exercises: 89 }
+    m82499: { title: "Graphing Systems of Linear Inequalities", exercises: 159 }
+    m82504: { title: "Use Multiplication Properties of Exponents", exercises: 117 }
+    m82539: { title: "Solve Proportion and Similar Figure Applications", exercises: 94 }
+    m82559: { title: "Graphing Quadratic Equations in Two Variables", exercises: 208 }
+    m82560: { title: "Use Direct and Inverse Variation", exercises: 193 }
+  PCA:
+    m49399: { title: "Modeling with Trigonometric Functions", exercises: 159 }
+    m49452: { title: "Finding Limits: Numerical and Graphical Approaches", exercises: 57 }
+    m49453: { title: "Finding Limits: Properties of Limits", exercises: 78 }
+    m49455: { title: "Derivatives", exercises: 156 }
+concepts:
+  BIO.C26.D.EKOLOGI.INTERAKSI_DAN_ALIRAN_ENERGI: { fit: FULL, sections: ["CBI:m45558", "BIO:m66702"] }
+  BIO.C26.D.EKOLOGI.PERUBAHAN_LINGKUNGAN: { fit: PARTIAL, sections: ["CBI:m45574", "BIO:m66709"] }
+  BIO.C26.D.EKOLOGI.RANTAI_DAN_JARING_MAKANAN: { fit: FULL, sections: ["CBI:m45558", "BIO:m66701"] }
+  BIO.C26.D.GENETIKA.FERMENTASI: { fit: FULL, sections: ["CBI:m45440", "BIO:m66469"] }
+  BIO.C26.D.GENETIKA.GENOTIPE_DAN_FENOTIPE: { fit: FULL, sections: ["CBI:m45470", "BIO:m66487"] }
+  BIO.C26.D.GENETIKA.GEN_DAN_VARIASI: { fit: FULL, sections: ["CBI:m45465", "CBI:m45469"] }
+  BIO.C26.D.KLASIFIKASI.CIRI_KEHIDUPAN: { fit: FULL, sections: ["CBI:m45419", "BIO:m66428"] }
+  BIO.C26.D.KLASIFIKASI.KLASIFIKASI_BERDASARKAN_KARAKTER: { fit: FULL, sections: ["CBI:m45507", "BIO:m66530"] }
+  BIO.C26.D.KOORDINASI.HOMEOSTASIS: { fit: FULL, sections: ["CBI:m45534", "BIO:m66613"] }
+  BIO.C26.D.KOORDINASI.REPRODUKSI_DAN_KESEHATAN_REPRODUKSI: { fit: FULL, sections: ["CBI:m45549", "BIO:m66673"] }
+  BIO.C26.D.KOORDINASI.SISTEM_HORMON: { fit: FULL, sections: ["CBI:m45537", "BIO:m66629"] }
+  BIO.C26.D.KOORDINASI.SISTEM_SARAF_DAN_INDRA: { fit: FULL, sections: ["CBI:m45539", "BIO:m66408"] }
+  BIO.C26.D.LINGKUNGAN.GAYA_HIDUP_BERKELANJUTAN: { fit: PARTIAL, sections: ["CBI:m45573"] }
+  BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM: { fit: FULL, sections: ["BIO:m66419", "CBI:m45574"] }
+  BIO.C26.D.LINGKUNGAN.PENCEMARAN_AIR_UDARA_DAN_TANAH: { fit: PARTIAL, sections: ["CBI:m45559"] }
+  BIO.C26.D.ORGAN.EKSKRESI_DAN_KESEIMBANGAN_CAIRAN: { fit: FULL, sections: ["CBI:m45534", "BIO:m66658"] }
+  BIO.C26.D.ORGAN.FUNGSI_DAN_GANGGUAN_SISTEM: { fit: FULL, sections: ["CBI:m45536", "CBI:m45538"] }
+  BIO.C26.D.ORGAN.PENCERNAAN_DAN_PENYERAPAN: { fit: FULL, sections: ["CBI:m45535", "BIO:m66617"] }
+  BIO.C26.D.ORGAN.SEL_SAMPAI_ORGANISME: { fit: FULL, sections: ["CBI:m45419", "BIO:m66612"] }
+  BIO.C26.D.ORGAN.SISTEM_PEREDARAN_DARAH: { fit: FULL, sections: ["CBI:m45536", "BIO:m66653"] }
+  BIO.C26.D.ORGAN.SISTEM_PERNAPASAN: { fit: FULL, sections: ["CBI:m45536", "BIO:m66647"] }
+  BIO.C26.D.TANAH.KERUSAKAN_DAN_KONSERVASI_TANAH: { fit: NONE, sections: [] }
+  BIO.C26.D.TANAH.KOMPOSISI_DAN_ORGANISME_TANAH: { fit: FULL, sections: ["BIO:m66604", "BIO:m66605"] }
+  BIO.C26.D.TANAH.PEMBENTUKAN_DAN_LAPISAN_TANAH: { fit: FULL, sections: ["BIO:m66604"] }
+  BIO.C26.D.TUMBUH.DAUR_HIDUP_DAN_METAMORFOSIS: { fit: PARTIAL, sections: ["CBI:m45525", "BIO:m66590"] }
+  BIO.C26.D.TUMBUH.FAKTOR_INTERNAL_DAN_EKSTERNAL: { fit: PARTIAL, sections: ["BIO:m66601"] }
+  BIO.C26.D.TUMBUH.PERTUMBUHAN_DAN_PERKEMBANGAN: { fit: PARTIAL, sections: ["CBI:m45550"] }
+  BIO.C26.E.BIODIVERSITAS.KUNCI_DETERMINASI: { fit: NONE, sections: [] }
+  BIO.C26.E.BIODIVERSITAS.STRATEGI_KONSERVASI: { fit: FULL, sections: ["CBI:m45573", "BIO:m66710"] }
+  BIO.C26.E.BIODIVERSITAS.TINGKAT_KEANEKARAGAMAN: { fit: FULL, sections: ["CBI:m45571", "BIO:m66707"] }
+  BIO.C26.E.EKOSISTEM.FAKTOR_PEMBATAS_POPULASI: { fit: FULL, sections: ["CBI:m45553", "BIO:m66690"] }
+  BIO.C26.E.EKOSISTEM.JARING_MAKANAN_DAN_POPULASI: { fit: FULL, sections: ["CBI:m45558", "BIO:m66701"] }
+  BIO.C26.E.EKOSISTEM.SIKLUS_KARBON_DAN_LINGKUNGAN: { fit: FULL, sections: ["CBI:m45559", "BIO:m66705"] }
+  BIO.C26.E.KLASIFIKASI.SISTEM_KLASIFIKASI_DAN_TAKSON: { fit: FULL, sections: ["CBI:m45507", "BIO:m66530"] }
+  BIO.C26.E.KLASIFIKASI.SISTEM_LIMA_KINGDOM_DAN_TIGA_DOMAIN: { fit: PARTIAL, sections: ["CBI:m45419", "BIO:m66532"] }
+  BIO.C26.E.KLASIFIKASI.TATA_NAMA_BINOMIAL: { fit: FULL, sections: ["CBI:m45507", "BIO:m66530"] }
+  BIO.C26.E.LIMBAH.DAUR_ULANG_DAN_PENGELOLAAN_LIMBAH: { fit: NONE, sections: [] }
+  BIO.C26.E.LIMBAH.JENIS_LIMBAH: { fit: NONE, sections: [] }
+  BIO.C26.E.LIMBAH.PENCEMARAN_LINGKUNGAN: { fit: PARTIAL, sections: ["CBI:m45559", "BIO:m66705"] }
+  BIO.C26.E.MIKROBA.BAKTERI_STRUKTUR_DAN_REPRODUKSI: { fit: FULL, sections: ["BIO:m66545", "CBI:m45463"] }
+  BIO.C26.E.MIKROBA.CIRI_DAN_PERAN_JAMUR: { fit: FULL, sections: ["BIO:m66558", "BIO:m66563", "CBI:m45515"] }
+  BIO.C26.E.MIKROBA.PERAN_MIKROORGANISME: { fit: FULL, sections: ["BIO:m66549", "CBI:m45512", "BIO:m66548"] }
+  BIO.C26.E.MIKROBA.STRUKTUR_DAN_REPLIKASI_VIRUS: { fit: FULL, sections: ["BIO:m66535", "CBI:m45541"] }
+  BIO.C26.F.BIOTEK.EVALUASI_MANFAAT_DAN_DAMPAK: { fit: FULL, sections: ["CBI:m45483", "BIO:m66514"] }
+  BIO.C26.F.BIOTEK.PRINSIP_PCR: { fit: FULL, sections: ["BIO:m66511", "CBI:m45482"] }
+  BIO.C26.F.BIOTEK.REKAYASA_DAN_ANALISIS_DNA: { fit: FULL, sections: ["BIO:m66511", "CBI:m45482"] }
+  BIO.C26.F.EVOLUSI.BUKTI_EVOLUSI: { fit: FULL, sections: ["CBI:m45491", "BIO:m66518"] }
+  BIO.C26.F.EVOLUSI.SELEKSI_ALAM_DAN_ADAPTASI: { fit: FULL, sections: ["BIO:m66518", "BIO:m66718", "CBI:m45487"] }
+  BIO.C26.F.EVOLUSI.SPESIASI_DAN_KEANEKARAGAMAN: { fit: FULL, sections: ["BIO:m66520", "CBI:m45493"] }
+  BIO.C26.F.EVOLUSI.VARIASI_DALAM_POPULASI: { fit: FULL, sections: ["BIO:m66524", "BIO:m66523"] }
+  BIO.C26.F.GENETIKA.DNA_GEN_DAN_KROMOSOM: { fit: FULL, sections: ["BIO:m66387", "CBI:m45473"] }
+  BIO.C26.F.GENETIKA.MITOSIS_DAN_MEIOSIS: { fit: FULL, sections: ["BIO:m66478", "BIO:m66483"] }
+  BIO.C26.F.GENETIKA.POLA_PEWARISAN: { fit: FULL, sections: ["BIO:m66486", "BIO:m66488"] }
+  BIO.C26.F.GENETIKA.TRANSKRIPSI_DAN_TRANSLASI: { fit: FULL, sections: ["BIO:m66497", "BIO:m66501", "CBI:m45479"] }
+  BIO.C26.F.GERAK.GANGGUAN_SISTEM_GERAK: { fit: PARTIAL, sections: ["BIO:m66639", "CBI:m45538"] }
+  BIO.C26.F.GERAK.OTOT_DAN_KONTRAKSI: { fit: FULL, sections: ["BIO:m66643"] }
+  BIO.C26.F.GERAK.RANGKA_DAN_TULANG: { fit: FULL, sections: ["BIO:m66635", "BIO:m66638"] }
+  BIO.C26.F.GERAK.SENDI: { fit: FULL, sections: ["BIO:m66639"] }
+  BIO.C26.F.HEREDITAS.HEREDITAS_PADA_MANUSIA: { fit: FULL, sections: ["BIO:m66494", "BIO:m66487"] }
+  BIO.C26.F.HEREDITAS.PAUTAN_DAN_PINDAH_SILANG: { fit: FULL, sections: ["BIO:m66491"] }
+  BIO.C26.F.HEREDITAS.PENENTUAN_JENIS_KELAMIN_DAN_PAUTAN_SEKS: { fit: FULL, sections: ["BIO:m66487", "CBI:m45471"] }
+  BIO.C26.F.HEREDITAS.PENYIMPANGAN_SEMU_HUKUM_MENDEL: { fit: FULL, sections: ["BIO:m66488", "CBI:m45471"] }
+  BIO.C26.F.IMUN.GANGGUAN_SISTEM_IMUN: { fit: FULL, sections: ["BIO:m66666", "CBI:m45545"] }
+  BIO.C26.F.IMUN.IMUNISASI_DAN_VAKSIN: { fit: FULL, sections: ["BIO:m66537", "CBI:m45541"] }
+  BIO.C26.F.IMUN.PERTAHANAN_NONSPESIFIK: { fit: FULL, sections: ["BIO:m66663", "CBI:m45542"] }
+  BIO.C26.F.IMUN.PERTAHANAN_SPESIFIK: { fit: FULL, sections: ["BIO:m66664", "BIO:m66665", "CBI:m45543"] }
+  BIO.C26.F.MUTASI.MUTASI_GEN: { fit: FULL, sections: ["BIO:m66392", "BIO:m66497"] }
+  BIO.C26.F.MUTASI.MUTASI_KROMOSOM: { fit: FULL, sections: ["BIO:m66494", "CBI:m45467"] }
+  BIO.C26.F.MUTASI.PENYEBAB_DAN_DAMPAK_MUTASI: { fit: FULL, sections: ["BIO:m66392", "BIO:m66480"] }
+  BIO.C26.F.ORGAN.SISTEM_EKSKRESI: { fit: FULL, sections: ["BIO:m66658", "BIO:m66661"] }
+  BIO.C26.F.ORGAN.SISTEM_KOORDINASI: { fit: FULL, sections: ["BIO:m66621", "BIO:m66622", "BIO:m66628"] }
+  BIO.C26.F.ORGAN.SISTEM_PENCERNAAN: { fit: FULL, sections: ["BIO:m66615", "BIO:m66617"] }
+  BIO.C26.F.ORGAN.SISTEM_REPRODUKSI: { fit: FULL, sections: ["BIO:m66673", "BIO:m66674"] }
+  BIO.C26.F.ORGAN.SISTEM_RESPIRASI: { fit: FULL, sections: ["BIO:m66646", "BIO:m66648"] }
+  BIO.C26.F.ORGAN.SISTEM_SIRKULASI: { fit: FULL, sections: ["BIO:m66653", "BIO:m66651"] }
+  BIO.C26.F.ORGAN.STRUKTUR_DAN_FUNGSI_JARINGAN: { fit: FULL, sections: ["BIO:m66612"] }
+  BIO.C26.F.SEL.ENZIM_DAN_METABOLISME: { fit: FULL, sections: ["BIO:m66463", "CBI:m45437"] }
+  BIO.C26.F.SEL.FOTOSINTESIS_DAN_ANABOLISME: { fit: FULL, sections: ["BIO:m66474", "BIO:m66475", "CBI:m45453"] }
+  BIO.C26.F.SEL.ORGANEL_SEL: { fit: FULL, sections: ["BIO:m66449", "CBI:m45432"] }
+  BIO.C26.F.SEL.RESPIRASI_SEL_DAN_ATP: { fit: FULL, sections: ["BIO:m66467", "BIO:m66468", "CBI:m45439"] }
+  BIO.C26.F.SEL.TRANSPORT_MEMBRAN: { fit: FULL, sections: ["BIO:m66374", "BIO:m66375", "CBI:m45434"] }
+  BIO.C26.F.TUMBUH.DIFERENSIASI_DAN_SPESIALISASI_SEL: { fit: FULL, sections: ["BIO:m66678", "CBI:m45480"] }
+  BIO.C26.F.TUMBUH.EKSPERIMEN_PERTUMBUHAN: { fit: PARTIAL, sections: ["BIO:m66427", "CBI:m45421"] }
+  BIO.C26.F.TUMBUH.PERTUMBUHAN_DAN_PERKEMBANGAN_HEWAN: { fit: FULL, sections: ["BIO:m66678", "BIO:m66679"] }
+  BIO.C26.F.TUMBUH.PERTUMBUHAN_TUMBUHAN_DAN_HORMONNYA: { fit: FULL, sections: ["BIO:m66601", "BIO:m66597"] }
+  BIO.C26.F.TUMBUHAN.JARINGAN_TUMBUHAN: { fit: FULL, sections: ["BIO:m66596", "BIO:m66597"] }
+  BIO.C26.F.TUMBUHAN.ORGAN_TUMBUHAN: { fit: FULL, sections: ["BIO:m66598", "BIO:m66599"] }
+  BIO.C26.F.TUMBUHAN.TRANSPOR_AIR_DAN_HARA: { fit: FULL, sections: ["BIO:m66600"] }
+  BIO.C26.F.TUMBUHAN.TRANSPOR_HASIL_FOTOSINTESIS: { fit: FULL, sections: ["BIO:m66600"] }
+  FIS.C26.D.ANTARIKSA.GERAK_BULAN_DAN_FASENYA: { fit: NONE, sections: [] }
+  FIS.C26.D.ANTARIKSA.GERHANA_MATAHARI_DAN_BULAN: { fit: NONE, sections: [] }
+  FIS.C26.D.ANTARIKSA.ROTASI_DAN_REVOLUSI_BUMI: { fit: PARTIAL, sections: ["PHY:m54192"] }
+  FIS.C26.D.ANTARIKSA.SISTEM_TATA_SURYA: { fit: PARTIAL, sections: ["PHY:m54192", "CPH:m42144"] }
+  FIS.C26.D.ENERGI.PESAWAT_SEDERHANA: { fit: FULL, sections: ["PHY:m54274", "CPH:m42174"] }
+  FIS.C26.D.ENERGI.USAHA_DAN_PERUBAHAN_ENERGI: { fit: FULL, sections: ["PHY:m54271", "PHY:m54273"] }
+  FIS.C26.D.GELOMBANG.ALAT_OPTIK: { fit: FULL, sections: ["PHY:m54361", "CPH:m42482"] }
+  FIS.C26.D.GELOMBANG.BUNYI_DAN_PEMANTULANNYA: { fit: FULL, sections: ["PHY:m54331", "CPH:m42256"] }
+  FIS.C26.D.GELOMBANG.GETARAN_DAN_GELOMBANG: { fit: FULL, sections: ["PHY:m54314", "PHY:m54321"] }
+  FIS.C26.D.GELOMBANG.PEMANTULAN_DAN_PEMBIASAN_CAHAYA: { fit: FULL, sections: ["PHY:m54357", "PHY:m54365"] }
+  FIS.C26.D.GERAK.GERAK_DAN_GAYA_RESULTAN: { fit: FULL, sections: ["PHY:m54135", "PHY:m54142"] }
+  FIS.C26.D.GERAK.JARAK_PERPINDAHAN_DAN_KELAJUAN: { fit: FULL, sections: ["PHY:m54108", "PHY:m54104"] }
+  FIS.C26.D.GERAK.RESULTAN_GAYA_DAN_INERSIA: { fit: FULL, sections: ["PHY:m54138"] }
+  FIS.C26.D.KEBUMIAN.GEMPA_BUMI_DAN_GUNUNG_API: { fit: NONE, sections: [] }
+  FIS.C26.D.KEBUMIAN.GERAK_LEMPENG_TEKTONIK: { fit: NONE, sections: [] }
+  FIS.C26.D.KEBUMIAN.LAPISAN_BUMI: { fit: NONE, sections: [] }
+  FIS.C26.D.KEBUMIAN.MITIGASI_BENCANA_GEOLOGI: { fit: NONE, sections: [] }
+  FIS.C26.D.LISTRIK.ARUS_DAN_RANGKAIAN: { fit: FULL, sections: ["PHY:m54437", "S10:m38773"] }
+  FIS.C26.D.LISTRIK.ENERGI_DAN_DAYA_LISTRIK: { fit: FULL, sections: ["PHY:m54446", "CPH:m42714"] }
+  FIS.C26.D.LISTRIK.LISTRIK_STATIS: { fit: FULL, sections: ["PHY:m54410", "CPH:m42300"] }
+  FIS.C26.D.LISTRIK.MAGNET_DAN_PEMBANGKIT_LISTRIK: { fit: FULL, sections: ["PHY:m54465", "PHY:m54467"] }
+  FIS.C26.D.LISTRIK.RANGKAIAN_SERI_DAN_PARALEL: { fit: FULL, sections: ["PHY:m54435", "PHY:m54442"] }
+  FIS.C26.D.LISTRIK.SUMBER_ENERGI_ALTERNATIF: { fit: PARTIAL, sections: ["CPH:m42154"] }
+  FIS.C26.D.SUHU.KALOR_JENIS: { fit: FULL, sections: ["PHY:m54290", "CPH:m42224"] }
+  FIS.C26.D.SUHU.SUHU_DAN_PERPINDAHAN_KALOR: { fit: FULL, sections: ["PHY:m54287", "PHY:m54290"] }
+  FIS.C26.D.TEKANAN.PENERAPAN_TEKANAN_ZAT: { fit: FULL, sections: ["CPH:m42193", "CPH:m42196"] }
+  FIS.C26.D.TEKANAN.TEKANAN_GAS: { fit: FULL, sections: ["CHE:m68750", "CPH:m42195"] }
+  FIS.C26.D.TEKANAN.TEKANAN_ZAT_CAIR: { fit: FULL, sections: ["CPH:m42192"] }
+  FIS.C26.D.TEKANAN.TEKANAN_ZAT_PADAT: { fit: FULL, sections: ["CPH:m42189"] }
+  FIS.C26.D.UKUR.BESARAN_DAN_SATUAN: { fit: FULL, sections: ["PHY:m54599", "S10:m30853"] }
+  FIS.C26.D.UKUR.VARIABEL_DAN_BUKTI: { fit: FULL, sections: ["PHY:m54083", "STA:m79596"] }
+  FIS.C26.E.ENERGI.DAYA_DAN_EFISIENSI: { fit: FULL, sections: ["CPH:m42152", "PHY:m54274"] }
+  FIS.C26.E.ENERGI.EVALUASI_PILIHAN_ENERGI: { fit: PARTIAL, sections: ["CPH:m42154"] }
+  FIS.C26.E.ENERGI.NERACA_KEBUTUHAN_ENERGI: { fit: PARTIAL, sections: ["CPH:m42154", "CPH:m42153"] }
+  FIS.C26.E.GERAK2D.GERAK_LURUS_GLB_DAN_GLBB: { fit: FULL, sections: ["PHY:m54116", "PHY:m54110"] }
+  FIS.C26.E.GERAK2D.GERAK_PELURU_IDEAL: { fit: FULL, sections: ["PHY:m54162", "CPH:m42042"] }
+  FIS.C26.E.GERAK2D.KOMPONEN_GERAK: { fit: FULL, sections: ["PHY:m54147", "CPH:m42128"] }
+  FIS.C26.E.GERAK2D.PROYEKSI_VEKTOR_GERAK: { fit: FULL, sections: ["PHY:m54147", "CPH:m42128"] }
+  FIS.C26.E.IKLIM.BUKTI_DAN_PENYEBAB_PEMANASAN_GLOBAL: { fit: PARTIAL, sections: ["BIO:m66419"] }
+  FIS.C26.E.IKLIM.DAMPAK_PERUBAHAN_IKLIM: { fit: PARTIAL, sections: ["BIO:m66419", "CBI:m45574"] }
+  FIS.C26.E.IKLIM.EFEK_RUMAH_KACA: { fit: PARTIAL, sections: ["CPH:m42230"] }
+  FIS.C26.E.IKLIM.MITIGASI_DAN_ADAPTASI: { fit: NONE, sections: [] }
+  FIS.C26.E.TERBARUKAN.ENERGI_SURYA_DAN_SEL_SURYA: { fit: PARTIAL, sections: ["CPH:m42446"] }
+  FIS.C26.E.TERBARUKAN.PANAS_BUMI_DAN_BIOENERGI: { fit: NONE, sections: [] }
+  FIS.C26.E.TERBARUKAN.PEMBANGKIT_TENAGA_AIR_DAN_ANGIN: { fit: PARTIAL, sections: ["CPH:m42408", "CPH:m42154"] }
+  FIS.C26.E.UKUR.ANGKA_PENTING_DAN_PELAPORAN: { fit: FULL, sections: ["CPH:m42120", "CHE:m68690"] }
+  FIS.C26.E.UKUR.GRAFIK_DAN_MODEL: { fit: FULL, sections: ["PHY:m54094", "PHY:m54110", "CPH:m42103"] }
+  FIS.C26.E.UKUR.KETIDAKPASTIAN_PENGUKURAN: { fit: FULL, sections: ["CPH:m42120", "CHE:m68690"] }
+  FIS.C26.F.ELEKTRO.ARUS_BOLAK_BALIK: { fit: FULL, sections: ["CPH:m42348", "CPH:m42431"] }
+  FIS.C26.F.ELEKTRO.GELOMBANG_ELEKTROMAGNETIK: { fit: FULL, sections: ["PHY:m54342", "PHY:m54346"] }
+  FIS.C26.F.ELEKTRO.HUKUM_KIRCHHOFF: { fit: FULL, sections: ["CPH:m42359"] }
+  FIS.C26.F.ELEKTRO.HUKUM_RANGKAIAN: { fit: FULL, sections: ["PHY:m54437", "CPH:m42356"] }
+  FIS.C26.F.ELEKTRO.INDUKSI_ELEKTROMAGNETIK: { fit: FULL, sections: ["PHY:m54456", "CPH:m42392", "CPH:m42414"] }
+  FIS.C26.F.FLUIDA.HUKUM_PASCAL: { fit: FULL, sections: ["CPH:m42193"] }
+  FIS.C26.F.FLUIDA.KONTINUITAS_DAN_BERNOULLI: { fit: FULL, sections: ["CPH:m42205", "CPH:m42206"] }
+  FIS.C26.F.FLUIDA.TEKANAN_DAN_GAYA_APUNG: { fit: FULL, sections: ["CPH:m42196", "CPH:m42192"] }
+  FIS.C26.F.GELOMBANG.EFEK_DOPPLER: { fit: FULL, sections: ["PHY:m54334", "CPH:m42712"] }
+  FIS.C26.F.GELOMBANG.LENSA_DAN_ALAT_OPTIK: { fit: FULL, sections: ["PHY:m54361", "CPH:m42491"] }
+  FIS.C26.F.GELOMBANG.RESONANSI_BUNYI: { fit: FULL, sections: ["PHY:m54335", "CPH:m42296"] }
+  FIS.C26.F.GELOMBANG.SUPERPOSISI_DAN_INTERFERENSI: { fit: FULL, sections: ["PHY:m54318", "PHY:m54369"] }
+  FIS.C26.F.MEDAN.KAPASITOR: { fit: FULL, sections: ["PHY:m63179", "CPH:m42333"] }
+  FIS.C26.F.MEDAN.MEDAN_LISTRIK: { fit: FULL, sections: ["PHY:m54428", "CPH:m42310"] }
+  FIS.C26.F.MEDAN.MEDAN_MAGNET_DAN_GAYA_LORENTZ: { fit: FULL, sections: ["PHY:m54465", "CPH:m42372"] }
+  FIS.C26.F.MEDAN.MUATAN_DAN_HUKUM_COULOMB: { fit: FULL, sections: ["PHY:m54414", "CPH:m42308"] }
+  FIS.C26.F.MEDAN.POTENSIAL_DAN_ENERGI_POTENSIAL_LISTRIK: { fit: FULL, sections: ["PHY:m54426", "CPH:m42324"] }
+  FIS.C26.F.MEKANIKA.DINAMIKA_ROTASI: { fit: FULL, sections: ["CPH:m42179", "CPH:m42182"] }
+  FIS.C26.F.MEKANIKA.HUKUM_NEWTON_DAN_MOMENTUM: { fit: FULL, sections: ["PHY:m54142", "PHY:m54202"] }
+  FIS.C26.F.MEKANIKA.IMPULS_DAN_MOMENTUM: { fit: FULL, sections: ["PHY:m54215", "CPH:m42159"] }
+  FIS.C26.F.MEKANIKA.TORSI_DAN_KESEIMBANGAN: { fit: FULL, sections: ["CPH:m42171", "PHY:m54180", "S11:m38992"] }
+  FIS.C26.F.MODERN.INTI_ATOM_DAN_ENERGI_IKAT: { fit: FULL, sections: ["CPH:m42640", "CHE:m68851"] }
+  FIS.C26.F.MODERN.KUANTUM_DAN_INTI_ATOM: { fit: FULL, sections: ["PHY:m54559", "CPH:m42558"] }
+  FIS.C26.F.MODERN.PELURUHAN_DAN_WAKTU_PARUH: { fit: FULL, sections: ["PHY:m63183", "CPH:m42636", "CHE:m68854"] }
+  FIS.C26.F.MODERN.RELATIVITAS_KHUSUS: { fit: FULL, sections: ["PHY:m54282", "CPH:m42531", "CPH:m42535"] }
+  FIS.C26.F.MODERN.REPRESENTASI_BINER_DAN_LOGIKA: { fit: FULL, sections: ["S12:m39530", "CTM:m00054"] }
+  FIS.C26.F.MODERN.SEMIKONDUKTOR: { fit: NONE, sections: [] }
+  FIS.C26.F.TERMAL.HUKUM_I_TERMODINAMIKA: { fit: FULL, sections: ["PHY:m54305", "CPH:m42232"] }
+  FIS.C26.F.TERMAL.KALOR_DAN_PERUBAHAN_WUJUD: { fit: FULL, sections: ["PHY:m54292", "CPH:m42225"] }
+  FIS.C26.F.TERMAL.MESIN_KALOR_DAN_BATAS_EFISIENSI: { fit: FULL, sections: ["PHY:m54307", "CPH:m42235"] }
+  KIM.C26.D.ATOM.ATOM_DAN_PARTIKEL_PENYUSUNNYA: { fit: FULL, sections: ["CHE:m68687", "CBI:m45417"] }
+  KIM.C26.D.ATOM.ION_DAN_MOLEKUL: { fit: FULL, sections: ["CHE:m68692", "CHE:m68696"] }
+  KIM.C26.D.ATOM.LAMBANG_UNSUR_DAN_TABEL_PERIODIK_SEDERHA: { fit: FULL, sections: ["CHE:m68695"] }
+  KIM.C26.D.MATERI.METODE_PEMISAHAN_CAMPURAN: { fit: NONE, sections: [] }
+  KIM.C26.D.MATERI.PERUBAHAN_DAN_PEMISAHAN: { fit: FULL, sections: ["CHE:m68670"] }
+  KIM.C26.D.MATERI.UNSUR_SENYAWA_DAN_CAMPURAN: { fit: FULL, sections: ["CHE:m68667", "S10:m38708"] }
+  KIM.C26.D.PARTIKEL.MASSA_JENIS: { fit: FULL, sections: ["CPH:m42187", "CHE:m68683"] }
+  KIM.C26.D.PARTIKEL.PERUBAHAN_WUJUD_ZAT: { fit: FULL, sections: ["CHE:m68768", "PHY:m54292"] }
+  KIM.C26.D.PARTIKEL.WUJUD_ZAT_DAN_SUSUNAN_PARTIKEL: { fit: FULL, sections: ["CHE:m68667", "CPH:m42186"] }
+  KIM.C26.D.REAKSI.ASAM_BASA_DAN_INDIKATOR: { fit: PARTIAL, sections: ["CBI:m45425", "BIO:m66434"] }
+  KIM.C26.D.REAKSI.CIRI_CIRI_REAKSI_KIMIA: { fit: FULL, sections: ["CHE:m68670"] }
+  KIM.C26.D.REAKSI.HUKUM_KEKEKALAN_MASSA: { fit: FULL, sections: ["CHE:m68667"] }
+  KIM.C26.D.REAKSI.PERSAMAAN_REAKSI_SEDERHANA: { fit: FULL, sections: ["S10:m38726", "CHE:m68709"] }
+  KIM.C26.D.ZAT.FUNGSI_ZAT_ADITIF: { fit: NONE, sections: [] }
+  KIM.C26.D.ZAT.RISIKO_ZAT_ADIKTIF: { fit: NONE, sections: [] }
+  KIM.C26.E.ATOM.ATOM_ION_DAN_MOLEKUL: { fit: FULL, sections: ["CHE:m68692", "CHE:m68696"] }
+  KIM.C26.E.ATOM.NOMOR_ATOM_DAN_ISOTOP: { fit: FULL, sections: ["CHE:m68692", "S10:m38753"] }
+  KIM.C26.E.ATOM.RUMUS_KIMIA: { fit: FULL, sections: ["CHE:m68693", "CHE:m68698", "S10:m38689"] }
+  KIM.C26.E.HIJAU.EKONOMI_ATOM: { fit: PARTIAL, sections: ["CHE:m68714"] }
+  KIM.C26.E.HIJAU.KIMIA_HIJAU_DAN_PEMBANGUNAN_BERKELANJUTA: { fit: NONE, sections: [] }
+  KIM.C26.E.HIJAU.PRINSIP_KIMIA_HIJAU: { fit: NONE, sections: [] }
+  KIM.C26.E.HUKUMDASAR.HUKUM_KEKEKALAN_MASSA_LAVOISIER: { fit: FULL, sections: ["CHE:m68685", "CHE:m68667"] }
+  KIM.C26.E.HUKUMDASAR.HUKUM_PERBANDINGAN_BERGANDA_DALTON: { fit: FULL, sections: ["CHE:m68685"] }
+  KIM.C26.E.HUKUMDASAR.HUKUM_PERBANDINGAN_TETAP_PROUST: { fit: FULL, sections: ["CHE:m68685"] }
+  KIM.C26.E.HUKUMDASAR.HUKUM_PERBANDINGAN_VOLUME_DAN_AVOGADRO: { fit: FULL, sections: ["CHE:m68752", "CHE:m68751"] }
+  KIM.C26.E.MODELATOM.KONFIGURASI_ELEKTRON_DAN_ELEKTRON_VALENS: { fit: FULL, sections: ["CHE:m68734"] }
+  KIM.C26.E.MODELATOM.MODEL_ATOM_BOHR: { fit: FULL, sections: ["CHE:m68732", "CPH:m42596"] }
+  KIM.C26.E.MODELATOM.MODEL_ATOM_DALTON_THOMSON_RUTHERFORD: { fit: FULL, sections: ["CHE:m68687", "CPH:m42592"] }
+  KIM.C26.E.STOIK.MENYETARAKAN_REAKSI: { fit: FULL, sections: ["CHE:m68709", "S10:m38726"] }
+  KIM.C26.E.STOIK.MOL_DAN_MASSA_MOLAR: { fit: FULL, sections: ["CHE:m68700", "S10:m38717"] }
+  KIM.C26.E.STOIK.PEREAKSI_PEMBATAS_DAN_HASIL: { fit: FULL, sections: ["CHE:m68714"] }
+  KIM.C26.E.STOIK.PERHITUNGAN_DARI_PERSAMAAN_REAKSI: { fit: FULL, sections: ["CHE:m68713", "S10:m38712"] }
+  KIM.C26.F.ASAMBASA.PH_ASAM_DAN_BASA_LEMAH: { fit: FULL, sections: ["CHE:m68805", "CHE:m68804"] }
+  KIM.C26.F.ASAMBASA.TEORI_ASAM_BASA: { fit: FULL, sections: ["CHE:m68803", "CHE:m68813"] }
+  KIM.C26.F.ASAMBASA.TITRASI_ASAM_BASA: { fit: FULL, sections: ["CHE:m68809", "CHE:m68716"] }
+  KIM.C26.F.ELEKTROLIT.DAYA_HANTAR_LISTRIK_LARUTAN: { fit: FULL, sections: ["CHE:m68781"] }
+  KIM.C26.F.ELEKTROLIT.ELEKTROLIT_KUAT_LEMAH_DAN_NONELEKTROLIT: { fit: FULL, sections: ["CHE:m68781"] }
+  KIM.C26.F.ELEKTROLIT.IONISASI_DAN_DISOSIASI: { fit: FULL, sections: ["CHE:m68781"] }
+  KIM.C26.F.GUGUS.ALDEHIDA_DAN_KETON: { fit: FULL, sections: ["CHE:m68848"] }
+  KIM.C26.F.GUGUS.ALKOHOL_DAN_ETER: { fit: FULL, sections: ["CHE:m68847", "S12:m39455"] }
+  KIM.C26.F.GUGUS.ASAM_KARBOKSILAT_DAN_ESTER: { fit: FULL, sections: ["CHE:m68848"] }
+  KIM.C26.F.GUGUS.REAKSI_SENYAWA_KARBON: { fit: FULL, sections: ["CHE:m68846", "CHE:m68847"] }
+  KIM.C26.F.HIDROKARBON.ALKANA_ALKENA_DAN_ALKUNA: { fit: FULL, sections: ["CHE:m68846", "S12:m39453"] }
+  KIM.C26.F.HIDROKARBON.KEKHASAN_ATOM_KARBON: { fit: FULL, sections: ["BIO:m66436", "CHE:m68745"] }
+  KIM.C26.F.HIDROKARBON.MINYAK_BUMI_DAN_PEMBAKARAN: { fit: PARTIAL, sections: ["CHE:m68727"] }
+  KIM.C26.F.HIDROKARBON.TATA_NAMA_HIDROKARBON: { fit: FULL, sections: ["CHE:m68846", "S12:m39453"] }
+  KIM.C26.F.KARBON.BIOMOLEKUL: { fit: FULL, sections: ["BIO:m66438", "BIO:m66440", "BIO:m66442", "CBI:m45426"] }
+  KIM.C26.F.KARBON.ISOMER_DAN_GUGUS_FUNGSI: { fit: FULL, sections: ["CHE:m68846", "BIO:m66436"] }
+  KIM.C26.F.KARBON.POLIMERISASI_DAN_STRUKTUR_BAHAN: { fit: PARTIAL, sections: ["CHE:m68846", "S12:m39435", "CHE:m68702"] }
+  KIM.C26.F.KARBON.STRUKTUR_DAN_GUGUS_FUNGSI: { fit: FULL, sections: ["CHE:m68848", "CHE:m68849"] }
+  KIM.C26.F.KOLIGATIF.FAKTOR_VAN_T_HOFF: { fit: FULL, sections: ["CHE:m68783"] }
+  KIM.C26.F.KOLIGATIF.KENAIKAN_TITIK_DIDIH_DAN_PENURUNAN_TITIK: { fit: FULL, sections: ["CHE:m68783"] }
+  KIM.C26.F.KOLIGATIF.MOLALITAS_DAN_FRAKSI_MOL: { fit: FULL, sections: ["CHE:m68783"] }
+  KIM.C26.F.KOLIGATIF.PENURUNAN_TEKANAN_UAP: { fit: FULL, sections: ["CHE:m68783"] }
+  KIM.C26.F.KOLIGATIF.TEKANAN_OSMOSIS: { fit: FULL, sections: ["CHE:m68783"] }
+  KIM.C26.F.KOLOID.PEMBUATAN_DAN_PENERAPAN_KOLOID: { fit: FULL, sections: ["CHE:m68784"] }
+  KIM.C26.F.KOLOID.SIFAT_KOLOID: { fit: FULL, sections: ["CHE:m68784"] }
+  KIM.C26.F.KOLOID.SISTEM_DISPERSI_DAN_JENIS_KOLOID: { fit: FULL, sections: ["CHE:m68784"] }
+  KIM.C26.F.LAJU.FAKTOR_YANG_MEMENGARUHI_LAJU: { fit: FULL, sections: ["CHE:m68787", "CHE:m68795"] }
+  KIM.C26.F.LAJU.KONSEP_LAJU_REAKSI: { fit: FULL, sections: ["CHE:m68786"] }
+  KIM.C26.F.LAJU.TEORI_TUMBUKAN: { fit: FULL, sections: ["CHE:m68793"] }
+  KIM.C26.F.REDOKS.BILANGAN_OKSIDASI_DAN_REAKSI_REDOKS: { fit: FULL, sections: ["CHE:m68710", "CHE:m68821", "S11:m38907"] }
+  KIM.C26.F.REDOKS.ELEKTROLISIS_DAN_HUKUM_FARADAY: { fit: FULL, sections: ["CHE:m68827"] }
+  KIM.C26.F.REDOKS.KOROSI_DAN_PENCEGAHANNYA: { fit: FULL, sections: ["CHE:m68826"] }
+  KIM.C26.F.REDOKS.PENYETARAAN_REAKSI_REDOKS: { fit: FULL, sections: ["CHE:m68821", "S12:m39422"] }
+  KIM.C26.F.REDOKS.SEL_VOLTA_DAN_POTENSIAL_SEL: { fit: FULL, sections: ["CHE:m68822", "CHE:m68823", "S12:m39420"] }
+  KIM.C26.F.SETIMBANG.ASAM_BASA_DAN_PH: { fit: FULL, sections: ["CHE:m68804"] }
+  KIM.C26.F.SETIMBANG.HIDROLISIS_DAN_PENYANGGA: { fit: FULL, sections: ["CHE:m68806", "CHE:m68808"] }
+  KIM.C26.F.SETIMBANG.KESETIMBANGAN_DINAMIS: { fit: FULL, sections: ["CHE:m68797", "CHE:m68799", "S12:m39475"] }
+  KIM.C26.F.SETIMBANG.KONSTANTA_KESETIMBANGAN: { fit: FULL, sections: ["CHE:m68798", "CHE:m68801", "S12:m39473"] }
+  KIM.C26.F.STRUKTUR.BENTUK_MOLEKUL_DAN_KEPOLARAN: { fit: FULL, sections: ["CHE:m68742", "S11:m38905"] }
+  KIM.C26.F.STRUKTUR.IKATAN_DAN_GAYA_ANTARMOLEKUL: { fit: FULL, sections: ["CHE:m68737", "CHE:m68761"] }
+  KIM.C26.F.STRUKTUR.STRUKTUR_ELEKTRON_DAN_PERIODIK: { fit: FULL, sections: ["CHE:m68734", "CHE:m68733"] }
+  KIM.C26.F.STRUKTUR.TREN_PERIODIK: { fit: FULL, sections: ["CHE:m68735"] }
+  KIM.C26.F.TERMOKIMIA.ENTALPI_REAKSI: { fit: FULL, sections: ["CHE:m68727", "CHE:m68726"] }
+  KIM.C26.F.TERMOKIMIA.HUKUM_HESS: { fit: FULL, sections: ["CHE:m68727"] }
+  KIM.C26.F.TERMOKIMIA.HUKUM_LAJU_DARI_DATA: { fit: FULL, sections: ["CHE:m68789"] }
+  KIM.C26.F.TERMOKIMIA.LAJU_DAN_ENERGI_AKTIVASI: { fit: FULL, sections: ["CHE:m68793"] }
+  MAT.BAR.BARISAN_ARITMETIKA: { fit: FULL, sections: ["ALT:m49445", "INT:m81418", "CTM:m00050"] }
+  MAT.BAR.BARISAN_GEOMETRI: { fit: FULL, sections: ["ALT:m49446", "INT:m81419", "CTM:m00051"] }
+  MAT.BAR.DERET_ARITMETIKA: { fit: FULL, sections: ["ALT:m49447", "INT:m81418"] }
+  MAT.BAR.DERET_GEOMETRI: { fit: FULL, sections: ["ALT:m49447", "INT:m81419"] }
+  MAT.BAR.DERET_GEOMETRI_TAK_HINGGA: { fit: FULL, sections: ["ALT:m49447", "INT:m81419"] }
+  MAT.BAR.PENERAPAN: { fit: FULL, sections: ["ALT:m49447", "INT:m81419"] }
+  MAT.BAR.POLA_BILANGAN: { fit: FULL, sections: ["ALT:m49444", "INT:m81417"] }
+  MAT.BAR.SOAL_KONTEKSTUAL: { fit: FULL, sections: ["ALT:m49445", "ALT:m49446", "ALT:m49447"] }
+  MAT.BAR.SUKU_TENGAH_SISIPAN: { fit: PARTIAL, sections: ["INT:m81418"] }
+  MAT.BNG.BUNGA_MAJEMUK: { fit: FULL, sections: ["CTM:m00060", "ALT:m49361"] }
+  MAT.BNG.BUNGA_TUNGGAL: { fit: FULL, sections: ["CTM:m00059", "PRE:m81308"] }
+  MAT.BNG.NILAI_KINI_DAN_MENDATANG: { fit: FULL, sections: ["CTM:m00060", "FIN:m00049"] }
+  MAT.BNG.PEMBAYARAN_ANUITAS: { fit: PARTIAL, sections: ["CTM:m00064", "ALT:m49447"] }
+  MAT.BNG.SALDO_PINJAMAN_DAN_PARAMETER: { fit: PARTIAL, sections: ["CTM:m00064", "CTM:m00067"] }
+  MAT.C26.D.ALJABAR.PERSAMAAN_DAN_PERTIDAKSAMAAN: { fit: FULL, sections: ["ELE:m82470", "CTM:m00100"] }
+  MAT.C26.D.ALJABAR.PERSAMAAN_LINEAR_SATU_VARIABEL: { fit: FULL, sections: ["ELE:m82467", "PRE:m81322"] }
+  MAT.C26.D.ALJABAR.POLA_DAN_BENTUK_EKUIVALEN: { fit: FULL, sections: ["PRE:m81270", "ELE:m82453"] }
+  MAT.C26.D.BILANGAN.BILANGAN_BULAT_DAN_GARIS_BILANGAN: { fit: FULL, sections: ["PRE:m81275"] }
+  MAT.C26.D.BILANGAN.BILANGAN_RASIONAL_DAN_ESTIMASI: { fit: FULL, sections: ["PRE:m81315", "CTM:m00044"] }
+  MAT.C26.D.BILANGAN.NOTASI_ILMIAH: { fit: FULL, sections: ["PRE:m81342", "CTM:m00049"] }
+  MAT.C26.D.BILANGAN.OPERASI_BILANGAN_BULAT: { fit: FULL, sections: ["PRE:m81276", "PRE:m81277"] }
+  MAT.C26.D.BILANGAN.OPERASI_PECAHAN: { fit: FULL, sections: ["PRE:m81286", "PRE:m81289"] }
+  MAT.C26.D.BILANGAN.PANGKAT_AKAR_DAN_NOTASI_ILMIAH: { fit: FULL, sections: ["PRE:m81304", "PRE:m81335"] }
+  MAT.C26.D.BILANGAN.PERKALIAN_DAN_PEMBAGIAN_BILANGAN_BULAT: { fit: FULL, sections: ["PRE:m81278"] }
+  MAT.C26.D.DATA.PELUANG_DAN_FREKUENSI_RELATIF: { fit: FULL, sections: ["STA:m79611", "CTM:m00089"] }
+  MAT.C26.D.DATA.PENYAJIAN_DATA_DENGAN_DIAGRAM: { fit: FULL, sections: ["STA:m79594", "CTM:m00003"] }
+  MAT.C26.D.DATA.SAMPEL_DAN_UKURAN_PEMUSATAN: { fit: FULL, sections: ["PRE:m81302", "STA:m79604", "CTM:m00004"] }
+  MAT.C26.D.DATA.SAMPEL_REPRESENTATIF: { fit: FULL, sections: ["STA:m79594", "CTM:m00002"] }
+  MAT.C26.D.DATA.UKURAN_PENYEBARAN_DATA: { fit: FULL, sections: ["CTM:m00005", "STA:m79602"] }
+  MAT.C26.D.FUNGSI.ELIMINASI_DAN_SUBSTITUSI_SPLDV: { fit: FULL, sections: ["ELE:m82494", "ELE:m82495"] }
+  MAT.C26.D.FUNGSI.FUNGSI_DAN_GRAFIK: { fit: FULL, sections: ["INT:m81373", "CTM:m00103"] }
+  MAT.C26.D.FUNGSI.GRADIEN_GARIS_LURUS: { fit: FULL, sections: ["PRE:m81354", "ELE:m82483"] }
+  MAT.C26.D.FUNGSI.HIMPUNAN_DAN_DIAGRAM_VENN: { fit: FULL, sections: ["CTM:m00013", "CTM:m00014"] }
+  MAT.C26.D.FUNGSI.KOORDINAT_KARTESIUS: { fit: FULL, sections: ["PRE:m81340", "ELE:m82480"] }
+  MAT.C26.D.FUNGSI.PERSAMAAN_GARIS_LURUS: { fit: FULL, sections: ["ELE:m82486", "ELE:m82485"] }
+  MAT.C26.D.FUNGSI.SISTEM_PERSAMAAN_LINEAR: { fit: FULL, sections: ["ELE:m82490", "ELE:m82497"] }
+  MAT.C26.D.GEOMETRI.HUBUNGAN_ANTARSUDUT: { fit: FULL, sections: ["PRE:m81326", "CTM:m00126"] }
+  MAT.C26.D.GEOMETRI.KONGRUEN_DAN_SEBANGUN: { fit: FULL, sections: ["CTM:m00127", "ELE:m82539"] }
+  MAT.C26.D.GEOMETRI.SUDUT_DAN_KESEBANGUNAN: { fit: FULL, sections: ["CTM:m00127", "ELE:m82539"] }
+  MAT.C26.D.GEOMETRI.TEOREMA_PYTHAGORAS: { fit: FULL, sections: ["PRE:m81326", "ELE:m82476"] }
+  MAT.C26.D.PENGUKURAN.BUSUR_DAN_JURING_LINGKARAN: { fit: FULL, sections: ["ALT:m51283"] }
+  MAT.C26.D.PENGUKURAN.JARING_JARING_DAN_LUAS_PERMUKAAN: { fit: FULL, sections: ["CTM:m00131", "PRE:m81328"] }
+  MAT.C26.D.PENGUKURAN.KELILING_DAN_LUAS_LINGKARAN: { fit: FULL, sections: ["PRE:m81327", "CTM:m00128"] }
+  MAT.C26.D.PENGUKURAN.LUAS_VOLUME_DAN_SKALA: { fit: FULL, sections: ["PRE:m81328", "CTM:m00130"] }
+  MAT.C26.D.PENGUKURAN.TRANSFORMASI_KOORDINAT: { fit: PARTIAL, sections: ["CTM:m00129"] }
+  MAT.C26.D.RASIO.ARITMETIKA_SOSIAL: { fit: FULL, sections: ["PRE:m81307", "CTM:m00058"] }
+  MAT.C26.D.RASIO.KONVERSI_SATUAN_PANJANG: { fit: FULL, sections: ["PRE:m81330", "CTM:m00069"] }
+  MAT.C26.D.RASIO.KONVERSI_SATUAN_WAKTU: { fit: FULL, sections: ["PRE:m81330"] }
+  MAT.C26.D.RASIO.LAJU_KECEPATAN: { fit: FULL, sections: ["PRE:m81303", "ELE:m82477"] }
+  MAT.C26.D.RASIO.PERBANDINGAN_BERBALIK_NILAI: { fit: FULL, sections: ["ELE:m82560"] }
+  MAT.C26.D.RASIO.PERBANDINGAN_SENILAI: { fit: FULL, sections: ["PRE:m81311", "CTM:m00101"] }
+  MAT.C26.D.RASIO.SKALA_DAN_LAJU: { fit: FULL, sections: ["PRE:m81311", "CTM:m00101"] }
+  MAT.C26.E.SPLTV.ELIMINASI_DAN_SUBSTITUSI_SPLTV: { fit: FULL, sections: ["INT:m81428", "ALT:m49419"] }
+  MAT.C26.E.SPLTV.HIMPUNAN_SOLUSI_DAN_INTERPRETASINYA: { fit: FULL, sections: ["INT:m81428", "ALT:m49419"] }
+  MAT.C26.E.SPLTV.MODEL_SPLTV_DARI_MASALAH: { fit: FULL, sections: ["ALT:m49419", "INT:m81428"] }
+  MAT.C26.F.REGRESI.GARIS_REGRESI_LINEAR: { fit: FULL, sections: ["STA:m79689", "CTM:m00009"] }
+  MAT.C26.F.REGRESI.KOEFISIEN_KORELASI: { fit: FULL, sections: ["STA:m79689", "CTM:m00009"] }
+  MAT.C26.F.REGRESI.KORELASI_BUKAN_SEBAB_AKIBAT: { fit: PARTIAL, sections: ["STA:m79689"] }
+  MAT.C26.F.REGRESI.PREDIKSI_DAN_BATASNYA: { fit: FULL, sections: ["STA:m79692", "ALT:m51272"] }
+  MAT.C26.FPLUS.DISTRIBUSI.DISTRIBUSI_NORMAL: { fit: FULL, sections: ["STA:m79641", "STA:m79643"] }
+  MAT.C26.FPLUS.DISTRIBUSI.RATAAN_DAN_SIMPANGAN_BAKU_DISTRIBUSI: { fit: FULL, sections: ["STA:m79623", "STA:m79624"] }
+  MAT.C26.FPLUS.DISTRIBUSI.VARIABEL_ACAK_BINOMIAL: { fit: FULL, sections: ["STA:m79624", "CTM:m00094"] }
+  MAT.C26.FPLUS.FUNGSI.FUNGSI_RASIONAL_DAN_ASIMTOT: { fit: FULL, sections: ["ALT:m51279"] }
+  MAT.C26.FPLUS.FUNGSI.MEMILIH_MODEL_FUNGSI_DARI_DATA: { fit: FULL, sections: ["ALT:m49368"] }
+  MAT.C26.FPLUS.FUNGSI.MODEL_PERIODIK_TRIGONOMETRI: { fit: FULL, sections: ["PCA:m49399"] }
+  MAT.C26.FPLUS.INTEGRAL.INTEGRAL_SUBSTITUSI: { fit: NONE, sections: [] }
+  MAT.C26.FPLUS.INTEGRAL.LUAS_DAERAH_ANTARA_DUA_KURVA: { fit: NONE, sections: [] }
+  MAT.C26.FPLUS.INTEGRAL.VOLUME_BENDA_PUTAR: { fit: NONE, sections: [] }
+  MAT.C26.FPLUS.KERUCUT.ELIPS: { fit: FULL, sections: ["ALT:m49438", "INT:m81414"] }
+  MAT.C26.FPLUS.KERUCUT.HIPERBOLA: { fit: FULL, sections: ["ALT:m49439", "INT:m81415"] }
+  MAT.C26.FPLUS.KERUCUT.PARABOLA: { fit: FULL, sections: ["ALT:m49440", "INT:m81413"] }
+  MAT.C26.FPLUS.KOMPLEKS.BENTUK_DAN_BIDANG_BILANGAN_KOMPLEKS: { fit: FULL, sections: ["ALT:m51255"] }
+  MAT.C26.FPLUS.KOMPLEKS.BENTUK_POLAR: { fit: FULL, sections: ["ALT:m49408"] }
+  MAT.C26.FPLUS.KOMPLEKS.KONJUGAT_MODULUS_DAN_ARGUMEN: { fit: FULL, sections: ["ALT:m49408", "ALT:m51255"] }
+  MAT.C26.FPLUS.KOMPLEKS.OPERASI_BILANGAN_KOMPLEKS: { fit: FULL, sections: ["ALT:m51255", "INT:m81448"] }
+  MAT.C26.FPLUS.LIMIT.KONSEP_LIMIT: { fit: FULL, sections: ["PCA:m49452"] }
+  MAT.C26.FPLUS.LIMIT.LIMIT_DI_TAK_HINGGA: { fit: PARTIAL, sections: ["ALT:m51279"] }
+  MAT.C26.FPLUS.LIMIT.LIMIT_FUNGSI_ALJABAR: { fit: FULL, sections: ["PCA:m49453"] }
+  MAT.C26.FPLUS.LIMIT.LIMIT_FUNGSI_TRIGONOMETRI: { fit: NONE, sections: [] }
+  MAT.C26.FPLUS.LINGKARAN.BENTUK_UMUM_DAN_PUSAT_JARI_JARI: { fit: FULL, sections: ["INT:m81452"] }
+  MAT.C26.FPLUS.LINGKARAN.KEDUDUKAN_TITIK_DAN_GARIS_TERHADAP_LINGK: { fit: PARTIAL, sections: ["INT:m81453"] }
+  MAT.C26.FPLUS.LINGKARAN.PERSAMAAN_GARIS_SINGGUNG: { fit: NONE, sections: [] }
+  MAT.C26.FPLUS.LINGKARAN.PERSAMAAN_LINGKARAN: { fit: FULL, sections: ["INT:m81452"] }
+  MAT.C26.FPLUS.POLINOMIAL.AKAR_AKAR_DAN_HUBUNGAN_KOEFISIEN: { fit: FULL, sections: ["ALT:m51278"] }
+  MAT.C26.FPLUS.POLINOMIAL.BENTUK_DAN_OPERASI_POLINOMIAL: { fit: FULL, sections: ["ALT:m51246", "INT:m81383"] }
+  MAT.C26.FPLUS.POLINOMIAL.PEMBAGIAN_POLINOMIAL: { fit: FULL, sections: ["ALT:m51277", "INT:m81386"] }
+  MAT.C26.FPLUS.POLINOMIAL.TEOREMA_SISA_DAN_FAKTOR: { fit: FULL, sections: ["ALT:m51278", "INT:m81386"] }
+  MAT.C26.FPLUS.TRANSFORMASI.DILATASI: { fit: PARTIAL, sections: ["ALT:m51266"] }
+  MAT.C26.FPLUS.TRANSFORMASI.KOMPOSISI_TRANSFORMASI_DENGAN_MATRIKS: { fit: NONE, sections: [] }
+  MAT.C26.FPLUS.TRANSFORMASI.ROTASI: { fit: PARTIAL, sections: ["CTM:m00129"] }
+  MAT.C26.FPLUS.TRANSFORMASI.TRANSLASI_DAN_REFLEKSI: { fit: FULL, sections: ["ALT:m51266"] }
+  MAT.C26.FPLUS.TURUNAN.ATURAN_RANTAI: { fit: NONE, sections: [] }
+  MAT.C26.FPLUS.TURUNAN.TITIK_STASIONER_DAN_KEMONOTONAN: { fit: PARTIAL, sections: ["ALT:m51263"] }
+  MAT.C26.FPLUS.TURUNAN.TURUNAN_FUNGSI_TRIGONOMETRI: { fit: NONE, sections: [] }
+  MAT.CP25.F.LINGKARAN.HUBUNGAN_SUDUT_DAN_BUSUR: { fit: PARTIAL, sections: ["ALT:m51283"] }
+  MAT.CP25.F.LINGKARAN.MASALAH_GEOMETRI_LINGKARAN: { fit: NONE, sections: [] }
+  MAT.CP25.F.LINGKARAN.UNSUR_DAN_SUDUT_LINGKARAN: { fit: NONE, sections: [] }
+  MAT.CP25.F.PELUANG.KEJADIAN_MAJEMUK_DAN_HARAPAN: { fit: FULL, sections: ["STA:m79614", "STA:m79623", "CTM:m00097"] }
+  MAT.CP25.F.PELUANG.PELUANG_BERSYARAT: { fit: FULL, sections: ["STA:m79616", "CTM:m00093"] }
+  MAT.CP25.F.PELUANG.PERMUTASI_DAN_KOMBINASI: { fit: FULL, sections: ["ALT:m49448", "CTM:m00086", "CTM:m00087"] }
+  MAT.EKS.BENTUK_AKAR: { fit: FULL, sections: ["INT:m81445", "INT:m81446", "ALT:m51242"] }
+  MAT.EKS.DEFINISI_EKSPONEN: { fit: FULL, sections: ["INT:m81384", "ELE:m82504"] }
+  MAT.EKS.DEFINISI_LOGARITMA: { fit: FULL, sections: ["ALT:m49363", "INT:m81410"] }
+  MAT.EKS.EKSPONEN_RASIONAL: { fit: FULL, sections: ["INT:m81396", "ALT:m51242"] }
+  MAT.EKS.FUNGSI_EKSPONEN: { fit: FULL, sections: ["ALT:m49361", "INT:m81409"] }
+  MAT.EKS.GRAFIK_FUNGSI_EKSPONEN: { fit: FULL, sections: ["ALT:m49362"] }
+  MAT.EKS.PENERAPAN: { fit: FULL, sections: ["ALT:m49367"] }
+  MAT.EKS.PERSAMAAN_EKSPONEN: { fit: FULL, sections: ["ALT:m49366", "INT:m81450"] }
+  MAT.EKS.PERSAMAAN_LOGARITMA: { fit: FULL, sections: ["ALT:m49366", "INT:m81450"] }
+  MAT.EKS.SIFAT_SIFAT_EKSPONEN: { fit: FULL, sections: ["ALT:m51241", "INT:m81384"] }
+  MAT.EKS.SIFAT_SIFAT_LOGARITMA: { fit: FULL, sections: ["ALT:m49365", "INT:m81411"] }
+  MAT.EKS.SOAL_KONTEKSTUAL: { fit: FULL, sections: ["ALT:m49367", "ALT:m49361"] }
+  MAT.INV.DOMAIN_KODOMAIN_DAN_RANGE: { fit: FULL, sections: ["ALT:m51262", "INT:m81373"] }
+  MAT.INV.FUNGSI_SATU_SATU: { fit: FULL, sections: ["ALT:m51268", "INT:m81408"] }
+  MAT.INV.KOMPOSISI_FUNGSI: { fit: FULL, sections: ["ALT:m51265", "INT:m81408"] }
+  MAT.INV.MENENTUKAN_DAN_MEMERIKSA_INVERS: { fit: FULL, sections: ["ALT:m51268", "INT:m81408"] }
+  MAT.INV.TRANSFORMASI_FUNGSI: { fit: FULL, sections: ["ALT:m51266"] }
+  MAT.KAL.ANTITURUNAN_DAN_KONSTANTA: { fit: NONE, sections: [] }
+  MAT.KAL.ATURAN_TURUNAN_FUNGSI: { fit: FULL, sections: ["PCA:m49455"] }
+  MAT.KAL.GARIS_SINGGUNG_DAN_OPTIMASI: { fit: PARTIAL, sections: ["PCA:m49455"] }
+  MAT.KAL.INTEGRAL_TENTU_DAN_LUAS: { fit: NONE, sections: [] }
+  MAT.KAL.LAJU_PERUBAHAN_RATA_RATA: { fit: FULL, sections: ["ALT:m51263", "PCA:m49455"] }
+  MAT.KAL.TURUNAN_SBG_LAJU_SESAAT: { fit: FULL, sections: ["PCA:m49455"] }
+  MAT.KUA.BENTUK_DAN_KOEFISIEN_KUADRAT: { fit: FULL, sections: ["ELE:m82559", "ALT:m51274"] }
+  MAT.KUA.FAKTORISASI_DAN_AKAR: { fit: FULL, sections: ["INT:m81390", "ALT:m51256"] }
+  MAT.KUA.MELENGKAPKAN_KUADRAT_DAN_PUNCAK: { fit: FULL, sections: ["INT:m81401", "INT:m81405"] }
+  MAT.KUA.PEMODELAN_KUADRAT: { fit: FULL, sections: ["INT:m81403", "ALT:m51274"] }
+  MAT.KUA.RUMUS_KUADRAT_DAN_DISKRIMINAN: { fit: FULL, sections: ["INT:m81449", "ALT:m51256"] }
+  MAT.MTX.DETERMINAN_MATRIKS_2_2: { fit: FULL, sections: ["INT:m81431", "ALT:m49436"] }
+  MAT.MTX.ELEMEN_ORDO_DAN_KESAMAAN: { fit: FULL, sections: ["ALT:m49433"] }
+  MAT.MTX.INVERS_MATRIKS_2_2: { fit: FULL, sections: ["ALT:m49435"] }
+  MAT.MTX.JENIS_MATRIKS_DAN_TRANSPOSE: { fit: NONE, sections: [] }
+  MAT.MTX.MATRIKS_TRANSFORMASI_GEOMETRI: { fit: NONE, sections: [] }
+  MAT.MTX.PENJUMLAHAN_DAN_SKALAR: { fit: FULL, sections: ["ALT:m49433"] }
+  MAT.MTX.PERKALIAN_MATRIKS: { fit: FULL, sections: ["ALT:m49433"] }
+  MAT.SPL.BATAS_TERBUKA_DAN_TERTUTUP: { fit: FULL, sections: ["INT:m81372", "ELE:m82488"] }
+  MAT.SPL.IRISAN_KENDALA: { fit: FULL, sections: ["INT:m81432", "ELE:m82499"] }
+  MAT.SPL.PERSAMAAN_GARIS_BATAS: { fit: FULL, sections: ["INT:m81372", "ELE:m82488"] }
+  MAT.SPL.VARIABEL_DAN_MODEL_KENDALA: { fit: FULL, sections: ["CTM:m00108", "INT:m81432"] }
+  MAT.STP.DIAGRAM_PENCAR: { fit: FULL, sections: ["CTM:m00009", "STA:m79689"] }
+  MAT.STP.HISTOGRAM_DAN_DOT_PLOT: { fit: FULL, sections: ["STA:m79601", "STA:m79605"] }
+  MAT.STP.KUARTIL_DAN_IQR: { fit: FULL, sections: ["STA:m79602"] }
+  MAT.STP.MEMBACA_BOX_PLOT: { fit: FULL, sections: ["STA:m79603"] }
+  MAT.STP.MENGEVALUASI_LAPORAN_DATA: { fit: FULL, sections: ["STA:m79594", "STA:m79596"] }
+  MAT.TRI.ATURAN_COSINUS: { fit: FULL, sections: ["ALT:m49405"] }
+  MAT.TRI.ATURAN_SINUS: { fit: FULL, sections: ["ALT:m49404"] }
+  MAT.TRI.DEFINISI_SIN_COS_TAN: { fit: FULL, sections: ["ALT:m51284", "CTM:m00132"] }
+  MAT.TRI.ENAM_RASIO_TRIGONOMETRI: { fit: FULL, sections: ["ALT:m51286", "ALT:m51284"] }
+  MAT.TRI.GRAFIK_SIN_COS_TAN: { fit: FULL, sections: ["ALT:m49387", "ALT:m49389"] }
+  MAT.TRI.IDENTITAS_DASAR: { fit: FULL, sections: ["ALT:m51288", "ALT:m51286"] }
+  MAT.TRI.KUADRAN_TANDA: { fit: FULL, sections: ["ALT:m51285", "ALT:m51286"] }
+  MAT.TRI.LINGKARAN_SATUAN: { fit: FULL, sections: ["ALT:m51285"] }
+  MAT.TRI.LUAS_SEGITIGA: { fit: FULL, sections: ["ALT:m49404", "ALT:m49405"] }
+  MAT.TRI.MENCARI_SISI_YANG_BELUM_DIKETAHUI: { fit: FULL, sections: ["ALT:m51284", "CTM:m00132"] }
+  MAT.TRI.PERIODE_AMPLITUDO: { fit: FULL, sections: ["ALT:m49387"] }
+  MAT.TRI.PERSAMAAN_DENGAN_IDENTITAS: { fit: FULL, sections: ["ALT:m51292"] }
+  MAT.TRI.PERSAMAAN_SEDERHANA: { fit: FULL, sections: ["ALT:m51292"] }
+  MAT.TRI.RADIAN: { fit: FULL, sections: ["ALT:m51283"] }
+  MAT.TRI.SEGITIGA_SIKU_SIKU: { fit: FULL, sections: ["ALT:m51284"] }
+  MAT.TRI.SOAL_KONTEKSTUAL: { fit: FULL, sections: ["ALT:m51284", "ALT:m49404"] }
+  MAT.TRI.SUDUT_BERELASI: { fit: FULL, sections: ["ALT:m51285"] }
+  MAT.TRI.SUDUT_ELEVASI_DEPRESI: { fit: FULL, sections: ["ALT:m51284", "CTM:m00132"] }
+  MAT.TRI.SUDUT_ISTIMEWA: { fit: FULL, sections: ["ALT:m51284", "ALT:m51285"] }
+  MAT.TRI.UKURAN_SUDUT: { fit: FULL, sections: ["ALT:m51283"] }
+  MAT.VEK.KESAMAAN_VEKTOR: { fit: FULL, sections: ["ALT:m49412"] }
+  MAT.VEK.KONSEP_DASAR_VEKTOR: { fit: FULL, sections: ["CPH:m42124", "S10:m38812", "ALT:m49412"] }
+  MAT.VEK.NOTASI_VEKTOR: { fit: FULL, sections: ["ALT:m49412"] }
+  MAT.VEK.PANJANG_VEKTOR: { fit: FULL, sections: ["ALT:m49412"] }
+  MAT.VEK.PENERAPAN_VEKTOR: { fit: FULL, sections: ["ALT:m49412", "PHY:m54165"] }
+  MAT.VEK.PENGURANGAN_VEKTOR: { fit: FULL, sections: ["ALT:m49412", "S10:m38816"] }
+  MAT.VEK.PENJUMLAHAN_VEKTOR: { fit: FULL, sections: ["ALT:m49412", "S10:m38816"] }
+  MAT.VEK.PERKALIAN_SKALAR: { fit: FULL, sections: ["ALT:m49412"] }
+  MAT.VEK.PERKALIAN_TITIK: { fit: FULL, sections: ["ALT:m49412"] }
+  MAT.VEK.RESULTAN_VEKTOR: { fit: FULL, sections: ["S10:m38816", "S11:m39059", "PHY:m54147"] }
+  MAT.VEK.SIFAT_OPERASI_VEKTOR: { fit: NONE, sections: [] }
+  MAT.VEK.SIFAT_PERKALIAN_SKALAR: { fit: NONE, sections: [] }
+  MAT.VEK.SOAL_KONTEKSTUAL: { fit: FULL, sections: ["ALT:m49412", "S11:m39059", "S10:m38816"] }
+  MAT.VEK.SUDUT_ANTAR_VEKTOR: { fit: NONE, sections: [] }
+  MAT.VEK.VEKTOR_DI_KOORDINAT: { fit: FULL, sections: ["ALT:m49412"] }
+  MAT.VEK.VEKTOR_SATUAN: { fit: FULL, sections: ["ALT:m49412"] }

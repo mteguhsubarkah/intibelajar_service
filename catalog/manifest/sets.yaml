@@ -70,6 +70,7 @@ sets:
     items:
       - MAT.KUA.Q.KOEFISIEN_1
       - MAT.KUA.Q.KOEFISIEN_2
+      - MAT.KUA.Q.KOEFISIEN_3
     review:
       status: PROPOSED
       decision: D7
@@ -138,6 +139,7 @@ sets:
     items:
       - MAT.SPL.Q.GARIS_1
       - MAT.SPL.Q.GARIS_2
+      - MAT.SPL.Q.GARIS_3
     review:
       status: PROPOSED
       decision: D7
@@ -164,6 +166,8 @@ sets:
     items:
       - MAT.SPL.Q.BATAS_1
       - MAT.SPL.Q.BATAS_2
+      - MAT.SPL.Q.BATAS_3
+      - MAT.SPL.Q.BATAS_4
     review:
       status: PROPOSED
       decision: D7
@@ -217,6 +221,8 @@ sets:
     items:
       - MAT.STP.Q.HISTOGRAM_1
       - MAT.STP.Q.HISTOGRAM_2
+      - MAT.STP.Q.HISTOGRAM_3
+      - MAT.STP.Q.HISTOGRAM_4
     review:
       status: PROPOSED
       decision: D7
@@ -230,6 +236,7 @@ sets:
     items:
       - MAT.STP.Q.PENCAR_1
       - MAT.STP.Q.PENCAR_2
+      - MAT.STP.Q.PENCAR_3
     review:
       status: PROPOSED
       decision: D7
@@ -257,6 +264,8 @@ sets:
     items:
       - MAT.BNG.Q.TUNGGAL_1
       - MAT.BNG.Q.TUNGGAL_2
+      - MAT.BNG.Q.TUNGGAL_3
+      - MAT.BNG.Q.TUNGGAL_4
     review:
       status: PROPOSED
       decision: D7
@@ -284,6 +293,7 @@ sets:
     items:
       - MAT.BNG.Q.NILAI_KINI_1
       - MAT.BNG.Q.NILAI_KINI_2
+      - MAT.BNG.Q.NILAI_KINI_3
     review:
       status: PROPOSED
       decision: D7
@@ -297,6 +307,7 @@ sets:
     items:
       - MAT.BNG.Q.ANUITAS_1
       - MAT.BNG.Q.ANUITAS_2
+      - MAT.BNG.Q.ANUITAS_3
     review:
       status: PROPOSED
       decision: D7
@@ -310,6 +321,7 @@ sets:
     items:
       - MAT.BNG.Q.SALDO_1
       - MAT.BNG.Q.SALDO_2
+      - MAT.BNG.Q.SALDO_3
     review:
       status: PROPOSED
       decision: D7
@@ -323,6 +335,8 @@ sets:
     items:
       - MAT.INV.Q.DOMAIN_1
       - MAT.INV.Q.DOMAIN_2
+      - MAT.INV.Q.DOMAIN_3
+      - MAT.INV.Q.DOMAIN_4
     review:
       status: PROPOSED
       decision: D7
@@ -349,6 +363,8 @@ sets:
     items:
       - MAT.INV.Q.SATU_SATU_1
       - MAT.INV.Q.SATU_SATU_2
+      - MAT.INV.Q.SATU_SATU_3
+      - MAT.INV.Q.SATU_SATU_4
     review:
       status: PROPOSED
       decision: D7
@@ -377,6 +393,8 @@ sets:
     items:
       - MAT.INV.Q.TRANSFORMASI_1
       - MAT.INV.Q.TRANSFORMASI_2
+      - MAT.INV.Q.TRANSFORMASI_3
+      - MAT.INV.Q.TRANSFORMASI_4
     review:
       status: PROPOSED
       decision: D7
@@ -403,6 +421,7 @@ sets:
     items:
       - MAT.CP25.F.LINGKARAN.Q.HUBUNGAN_1
       - MAT.CP25.F.LINGKARAN.Q.HUBUNGAN_2
+      - MAT.CP25.F.LINGKARAN.Q.HUBUNGAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -458,6 +477,8 @@ sets:
     items:
       - MAT.CP25.F.PELUANG.Q.BERSYARAT_1
       - MAT.CP25.F.PELUANG.Q.BERSYARAT_2
+      - MAT.CP25.F.PELUANG.Q.BERSYARAT_3
+      - MAT.CP25.F.PELUANG.Q.BERSYARAT_4
     review:
       status: PROPOSED
       decision: D7
@@ -471,6 +492,8 @@ sets:
     items:
       - MAT.KAL.Q.RATA_RATA_1
       - MAT.KAL.Q.RATA_RATA_2
+      - MAT.KAL.Q.RATA_RATA_3
+      - MAT.KAL.Q.RATA_RATA_4
     review:
       status: PROPOSED
       decision: D7
@@ -484,6 +507,8 @@ sets:
     items:
       - MAT.KAL.Q.TURUNAN_1
       - MAT.KAL.Q.TURUNAN_2
+      - MAT.KAL.Q.TURUNAN_3
+      - MAT.KAL.Q.TURUNAN_4
     review:
       status: PROPOSED
       decision: D7
@@ -497,6 +522,8 @@ sets:
     items:
       - MAT.KAL.Q.ATURAN_1
       - MAT.KAL.Q.ATURAN_2
+      - MAT.KAL.Q.ATURAN_3
+      - MAT.KAL.Q.ATURAN_4
     review:
       status: PROPOSED
       decision: D7
@@ -550,6 +577,7 @@ sets:
     items:
       - MAT.MTX.Q.ORDO_1
       - MAT.MTX.Q.ORDO_2
+      - MAT.MTX.Q.ORDO_3
     review:
       status: PROPOSED
       decision: D7
@@ -576,6 +604,8 @@ sets:
     items:
       - MAT.MTX.Q.OPERASI_1
       - MAT.MTX.Q.OPERASI_2
+      - MAT.MTX.Q.OPERASI_3
+      - MAT.MTX.Q.OPERASI_4
     review:
       status: PROPOSED
       decision: D7
@@ -657,6 +687,8 @@ sets:
     items:
       - FIS.C26.E.UKUR.Q.GRAFIK_DAN_MODEL_1
       - FIS.C26.E.UKUR.Q.GRAFIK_DAN_MODEL_2
+      - FIS.C26.E.UKUR.Q.GRAFIK_DAN_MODEL_3
+      - FIS.C26.E.UKUR.Q.GRAFIK_DAN_MODEL_4
     review:
       status: PROPOSED
       decision: D7
@@ -698,6 +730,8 @@ sets:
     items:
       - FIS.C26.E.GERAK2D.Q.KOMPONEN_GERAK_1
       - FIS.C26.E.GERAK2D.Q.KOMPONEN_GERAK_2
+      - FIS.C26.E.GERAK2D.Q.KOMPONEN_GERAK_3
+      - FIS.C26.E.GERAK2D.Q.KOMPONEN_GERAK_4
     review:
       status: PROPOSED
       decision: D7
@@ -768,6 +802,7 @@ sets:
     items:
       - FIS.C26.E.ENERGI.Q.EVALUASI_PILIHAN_ENERGI_1
       - FIS.C26.E.ENERGI.Q.EVALUASI_PILIHAN_ENERGI_2
+      - FIS.C26.E.ENERGI.Q.EVALUASI_PILIHAN_ENERGI_3
     review:
       status: PROPOSED
       decision: D7
@@ -808,6 +843,7 @@ sets:
     items:
       - FIS.C26.F.MEKANIKA.Q.TORSI_DAN_KESEIMBANGAN_1
       - FIS.C26.F.MEKANIKA.Q.TORSI_DAN_KESEIMBANGAN_2
+      - FIS.C26.F.MEKANIKA.Q.TORSI_DAN_KESEIMBANGAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -821,6 +857,8 @@ sets:
     items:
       - FIS.C26.F.MEKANIKA.Q.ROTASI_1
       - FIS.C26.F.MEKANIKA.Q.ROTASI_2
+      - FIS.C26.F.MEKANIKA.Q.ROTASI_3
+      - FIS.C26.F.MEKANIKA.Q.ROTASI_4
     review:
       status: PROPOSED
       decision: D7
@@ -848,6 +886,8 @@ sets:
     items:
       - FIS.C26.F.FLUIDA.Q.PASCAL_1
       - FIS.C26.F.FLUIDA.Q.PASCAL_2
+      - FIS.C26.F.FLUIDA.Q.PASCAL_3
+      - FIS.C26.F.FLUIDA.Q.PASCAL_4
     review:
       status: PROPOSED
       decision: D7
@@ -875,6 +915,8 @@ sets:
     items:
       - FIS.C26.F.TERMAL.Q.KALOR_DAN_PERUBAHAN_WUJUD_1
       - FIS.C26.F.TERMAL.Q.KALOR_DAN_PERUBAHAN_WUJUD_2
+      - FIS.C26.F.TERMAL.Q.KALOR_DAN_PERUBAHAN_WUJUD_3
+      - FIS.C26.F.TERMAL.Q.KALOR_DAN_PERUBAHAN_WUJUD_4
     review:
       status: PROPOSED
       decision: D7
@@ -997,6 +1039,8 @@ sets:
     items:
       - FIS.C26.F.ELEKTRO.Q.INDUKSI_ELEKTROMAGNETIK_1
       - FIS.C26.F.ELEKTRO.Q.INDUKSI_ELEKTROMAGNETIK_2
+      - FIS.C26.F.ELEKTRO.Q.INDUKSI_ELEKTROMAGNETIK_3
+      - FIS.C26.F.ELEKTRO.Q.INDUKSI_ELEKTROMAGNETIK_4
     review:
       status: PROPOSED
       decision: D7
@@ -1052,6 +1096,8 @@ sets:
     items:
       - FIS.C26.F.MODERN.Q.REPRESENTASI_BINER_DAN_LOGIKA_1
       - FIS.C26.F.MODERN.Q.REPRESENTASI_BINER_DAN_LOGIKA_2
+      - FIS.C26.F.MODERN.Q.REPRESENTASI_BINER_DAN_LOGIKA_3
+      - FIS.C26.F.MODERN.Q.REPRESENTASI_BINER_DAN_LOGIKA_4
     review:
       status: PROPOSED
       decision: D7
@@ -1065,6 +1111,8 @@ sets:
     items:
       - FIS.C26.F.MODERN.Q.RELATIVITAS_1
       - FIS.C26.F.MODERN.Q.RELATIVITAS_2
+      - FIS.C26.F.MODERN.Q.RELATIVITAS_3
+      - FIS.C26.F.MODERN.Q.RELATIVITAS_4
     review:
       status: PROPOSED
       decision: D7
@@ -1078,6 +1126,8 @@ sets:
     items:
       - FIS.C26.F.MODERN.Q.KUANTUM_DAN_INTI_ATOM_1
       - FIS.C26.F.MODERN.Q.KUANTUM_DAN_INTI_ATOM_2
+      - FIS.C26.F.MODERN.Q.KUANTUM_DAN_INTI_ATOM_3
+      - FIS.C26.F.MODERN.Q.KUANTUM_DAN_INTI_ATOM_4
     review:
       status: PROPOSED
       decision: D7
@@ -1105,6 +1155,7 @@ sets:
     items:
       - FIS.C26.F.MODERN.Q.INTI_1
       - FIS.C26.F.MODERN.Q.INTI_2
+      - FIS.C26.F.MODERN.Q.INTI_3
     review:
       status: PROPOSED
       decision: D7
@@ -1227,6 +1278,8 @@ sets:
     items:
       - KIM.C26.F.STRUKTUR.Q.PERIODIK_1
       - KIM.C26.F.STRUKTUR.Q.PERIODIK_2
+      - KIM.C26.F.STRUKTUR.Q.PERIODIK_3
+      - KIM.C26.F.STRUKTUR.Q.PERIODIK_4
     review:
       status: PROPOSED
       decision: D7
@@ -1283,6 +1336,7 @@ sets:
     items:
       - KIM.C26.F.TERMOKIMIA.Q.HESS_1
       - KIM.C26.F.TERMOKIMIA.Q.HESS_2
+      - KIM.C26.F.TERMOKIMIA.Q.HESS_3
     review:
       status: PROPOSED
       decision: D7
@@ -1296,6 +1350,8 @@ sets:
     items:
       - KIM.C26.F.TERMOKIMIA.Q.LAJU_DAN_ENERGI_AKTIVASI_1
       - KIM.C26.F.TERMOKIMIA.Q.LAJU_DAN_ENERGI_AKTIVASI_2
+      - KIM.C26.F.TERMOKIMIA.Q.LAJU_DAN_ENERGI_AKTIVASI_3
+      - KIM.C26.F.TERMOKIMIA.Q.LAJU_DAN_ENERGI_AKTIVASI_4
     review:
       status: PROPOSED
       decision: D7
@@ -1309,6 +1365,8 @@ sets:
     items:
       - KIM.C26.F.TERMOKIMIA.Q.LAJU_1
       - KIM.C26.F.TERMOKIMIA.Q.LAJU_2
+      - KIM.C26.F.TERMOKIMIA.Q.LAJU_3
+      - KIM.C26.F.TERMOKIMIA.Q.LAJU_4
     review:
       status: PROPOSED
       decision: D7
@@ -1322,6 +1380,8 @@ sets:
     items:
       - KIM.C26.F.SETIMBANG.Q.KESETIMBANGAN_DINAMIS_1
       - KIM.C26.F.SETIMBANG.Q.KESETIMBANGAN_DINAMIS_2
+      - KIM.C26.F.SETIMBANG.Q.KESETIMBANGAN_DINAMIS_3
+      - KIM.C26.F.SETIMBANG.Q.KESETIMBANGAN_DINAMIS_4
     review:
       status: PROPOSED
       decision: D7
@@ -1335,6 +1395,8 @@ sets:
     items:
       - KIM.C26.F.SETIMBANG.Q.KONSTANTA_1
       - KIM.C26.F.SETIMBANG.Q.KONSTANTA_2
+      - KIM.C26.F.SETIMBANG.Q.KONSTANTA_3
+      - KIM.C26.F.SETIMBANG.Q.KONSTANTA_4
     review:
       status: PROPOSED
       decision: D7
@@ -1392,6 +1454,8 @@ sets:
     items:
       - KIM.C26.F.KARBON.Q.BIOMOLEKUL_1
       - KIM.C26.F.KARBON.Q.BIOMOLEKUL_2
+      - KIM.C26.F.KARBON.Q.BIOMOLEKUL_3
+      - KIM.C26.F.KARBON.Q.BIOMOLEKUL_4
     review:
       status: PROPOSED
       decision: D7
@@ -1419,6 +1483,8 @@ sets:
     items:
       - KIM.C26.F.KARBON.Q.POLIMER_1
       - KIM.C26.F.KARBON.Q.POLIMER_2
+      - KIM.C26.F.KARBON.Q.POLIMER_3
+      - KIM.C26.F.KARBON.Q.POLIMER_4
     review:
       status: PROPOSED
       decision: D7
@@ -1487,6 +1553,8 @@ sets:
     items:
       - BIO.C26.E.MIKROBA.Q.PERAN_MIKROORGANISME_1
       - BIO.C26.E.MIKROBA.Q.PERAN_MIKROORGANISME_2
+      - BIO.C26.E.MIKROBA.Q.PERAN_MIKROORGANISME_3
+      - BIO.C26.E.MIKROBA.Q.PERAN_MIKROORGANISME_4
     review:
       status: PROPOSED
       decision: D7
@@ -1541,6 +1609,7 @@ sets:
     items:
       - BIO.C26.E.EKOSISTEM.Q.SIKLUS_KARBON_DAN_LINGKUNGAN_1
       - BIO.C26.E.EKOSISTEM.Q.SIKLUS_KARBON_DAN_LINGKUNGAN_2
+      - BIO.C26.E.EKOSISTEM.Q.SIKLUS_KARBON_DAN_LINGKUNGAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -1581,6 +1650,8 @@ sets:
     items:
       - BIO.C26.F.SEL.Q.ENZIM_DAN_METABOLISME_1
       - BIO.C26.F.SEL.Q.ENZIM_DAN_METABOLISME_2
+      - BIO.C26.F.SEL.Q.ENZIM_DAN_METABOLISME_3
+      - BIO.C26.F.SEL.Q.ENZIM_DAN_METABOLISME_4
     review:
       status: PROPOSED
       decision: D7
@@ -1594,6 +1665,8 @@ sets:
     items:
       - BIO.C26.F.SEL.Q.TRANSPORT_1
       - BIO.C26.F.SEL.Q.TRANSPORT_2
+      - BIO.C26.F.SEL.Q.TRANSPORT_3
+      - BIO.C26.F.SEL.Q.TRANSPORT_4
     review:
       status: PROPOSED
       decision: D7
@@ -1691,6 +1764,8 @@ sets:
     items:
       - BIO.C26.F.BIOTEK.Q.REKAYASA_DAN_ANALISIS_DNA_1
       - BIO.C26.F.BIOTEK.Q.REKAYASA_DAN_ANALISIS_DNA_2
+      - BIO.C26.F.BIOTEK.Q.REKAYASA_DAN_ANALISIS_DNA_3
+      - BIO.C26.F.BIOTEK.Q.REKAYASA_DAN_ANALISIS_DNA_4
     review:
       status: PROPOSED
       decision: D7
@@ -1718,6 +1793,8 @@ sets:
     items:
       - BIO.C26.F.BIOTEK.Q.EVALUASI_MANFAAT_DAN_DAMPAK_1
       - BIO.C26.F.BIOTEK.Q.EVALUASI_MANFAAT_DAN_DAMPAK_2
+      - BIO.C26.F.BIOTEK.Q.EVALUASI_MANFAAT_DAN_DAMPAK_3
+      - BIO.C26.F.BIOTEK.Q.EVALUASI_MANFAAT_DAN_DAMPAK_4
     review:
       status: PROPOSED
       decision: D7
@@ -5408,6 +5485,7 @@ sets:
     items:
       - MAT.BAR.Q.POLA_BILANGAN_1
       - MAT.BAR.Q.POLA_BILANGAN_2
+      - MAT.BAR.Q.POLA_BILANGAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -5421,6 +5499,7 @@ sets:
     items:
       - MAT.BAR.Q.BARISAN_ARITMETIKA_1
       - MAT.BAR.Q.BARISAN_ARITMETIKA_2
+      - MAT.BAR.Q.BARISAN_ARITMETIKA_3
     review:
       status: PROPOSED
       decision: D7
@@ -5447,6 +5526,7 @@ sets:
     items:
       - MAT.BAR.Q.SUKU_TENGAH_1
       - MAT.BAR.Q.SUKU_TENGAH_2
+      - MAT.BAR.Q.SUKU_TENGAH_3
     review:
       status: PROPOSED
       decision: D7
@@ -5460,6 +5540,7 @@ sets:
     items:
       - MAT.BAR.Q.DERET_ARITMETIKA_1
       - MAT.BAR.Q.DERET_ARITMETIKA_2
+      - MAT.BAR.Q.DERET_ARITMETIKA_3
     review:
       status: PROPOSED
       decision: D7
@@ -5487,6 +5568,8 @@ sets:
     items:
       - MAT.BAR.Q.DERET_TAK_HINGGA_1
       - MAT.BAR.Q.DERET_TAK_HINGGA_2
+      - MAT.BAR.Q.DERET_TAK_HINGGA_3
+      - MAT.BAR.Q.DERET_TAK_HINGGA_4
     review:
       status: PROPOSED
       decision: D7
@@ -5500,6 +5583,7 @@ sets:
     items:
       - MAT.BAR.Q.PENERAPAN_1
       - MAT.BAR.Q.PENERAPAN_2
+      - MAT.BAR.Q.PENERAPAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -5513,6 +5597,7 @@ sets:
     items:
       - MAT.BAR.Q.SOAL_KONTEKSTUAL_1
       - MAT.BAR.Q.SOAL_KONTEKSTUAL_2
+      - MAT.BAR.Q.SOAL_KONTEKSTUAL_3
     review:
       status: PROPOSED
       decision: D7
@@ -5526,6 +5611,8 @@ sets:
     items:
       - MAT.VEK.Q.KONSEP_DASAR_1
       - MAT.VEK.Q.KONSEP_DASAR_2
+      - MAT.VEK.Q.KONSEP_DASAR_3
+      - MAT.VEK.Q.KONSEP_DASAR_4
     review:
       status: PROPOSED
       decision: D7
@@ -5539,6 +5626,7 @@ sets:
     items:
       - MAT.VEK.Q.NOTASI_1
       - MAT.VEK.Q.NOTASI_2
+      - MAT.VEK.Q.NOTASI_3
     review:
       status: PROPOSED
       decision: D7
@@ -5552,6 +5640,7 @@ sets:
     items:
       - MAT.VEK.Q.KOORDINAT_1
       - MAT.VEK.Q.KOORDINAT_2
+      - MAT.VEK.Q.KOORDINAT_3
     review:
       status: PROPOSED
       decision: D7
@@ -5579,6 +5668,7 @@ sets:
     items:
       - MAT.VEK.Q.KESAMAAN_1
       - MAT.VEK.Q.KESAMAAN_2
+      - MAT.VEK.Q.KESAMAAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -5592,6 +5682,7 @@ sets:
     items:
       - MAT.VEK.Q.SATUAN_1
       - MAT.VEK.Q.SATUAN_2
+      - MAT.VEK.Q.SATUAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -5605,6 +5696,7 @@ sets:
     items:
       - MAT.VEK.Q.PENJUMLAHAN_1
       - MAT.VEK.Q.PENJUMLAHAN_2
+      - MAT.VEK.Q.PENJUMLAHAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -5618,6 +5710,7 @@ sets:
     items:
       - MAT.VEK.Q.PENGURANGAN_1
       - MAT.VEK.Q.PENGURANGAN_2
+      - MAT.VEK.Q.PENGURANGAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -5644,6 +5737,7 @@ sets:
     items:
       - MAT.VEK.Q.PERKALIAN_SKALAR_1
       - MAT.VEK.Q.PERKALIAN_SKALAR_2
+      - MAT.VEK.Q.PERKALIAN_SKALAR_3
     review:
       status: PROPOSED
       decision: D7
@@ -5670,6 +5764,7 @@ sets:
     items:
       - MAT.VEK.Q.RESULTAN_1
       - MAT.VEK.Q.RESULTAN_2
+      - MAT.VEK.Q.RESULTAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -5711,6 +5806,7 @@ sets:
     items:
       - MAT.VEK.Q.PENERAPAN_1
       - MAT.VEK.Q.PENERAPAN_2
+      - MAT.VEK.Q.PENERAPAN_3
     review:
       status: PROPOSED
       decision: D7
@@ -5724,6 +5820,7 @@ sets:
     items:
       - MAT.VEK.Q.SOAL_KONTEKSTUAL_1
       - MAT.VEK.Q.SOAL_KONTEKSTUAL_2
+      - MAT.VEK.Q.SOAL_KONTEKSTUAL_3
     review:
       status: PROPOSED
       decision: D7

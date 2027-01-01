@@ -1,0 +1,58 @@
+schemaVersion: 1
+code: MAT.STP.Q.PENCAR_3
+familyCode: MAT.STP.F.PENCAR_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Contemporary Mathematics, modul m00009, soal exer-00003. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Contemporary Mathematics
+    authors: Donna Kirk
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-contemporary-mathematics/blob/fa7c1a151783958fd2c114da66831e3d57ce2321/modules/m00009/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.STP.DIAGRAM_PENCAR
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: "Nilai UTS dan UAS lima siswa (UTS, UAS): (68, 73), (71, 80), (75, 77), (88, 84), (94, 95). Jika digambar sebagai diagram pencar, jenis korelasi UTS dan UAS adalah korelasi …"
+  options:
+    - id: a
+      label: positif
+    - id: b
+      label: negatif
+    - id: c
+      label: nol
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - positif
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.STP.DIAGRAM_PENCAR
+  feedback:
+    correct: Siswa dengan nilai UTS lebih tinggi cenderung mendapat nilai UAS lebih tinggi. Titiknya naik dari kiri bawah ke kanan atas walau tidak persis segaris.
+    incorrect: Jawabannya positif. Siswa dengan nilai UTS lebih tinggi cenderung mendapat nilai UAS lebih tinggi. Titiknya naik dari kiri bawah ke kanan atas walau tidak persis segaris.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

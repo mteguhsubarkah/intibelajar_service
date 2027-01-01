@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.CP25.F.PELUANG.Q.BERSYARAT_4
+familyCode: MAT.CP25.F.PELUANG.F.BERSYARAT_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Statistics, modul m79616, soal fs-idm7340080. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Statistics
+    authors: Barbara Illowsky, Susan Dean
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-statistics/blob/7dea80ae2800386d470b11f6528962f9c4992d15/modules/m79616/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.CP25.F.PELUANG.PELUANG_BERSYARAT
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Dari 800 atlet, 350 melakukan peregangan dan 295 di antaranya tidak cedera. Dari 450 atlet yang tidak melakukan peregangan, 219 tidak cedera. Jika dipilih acak seorang atlet yang tidak cedera, peluang ia melakukan peregangan adalah …
+  options:
+    - id: a
+      label: 295/514
+    - id: b
+      label: 295/350
+    - id: c
+      label: 295/800
+    - id: d
+      label: 350/800
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 295/514
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.CP25.F.PELUANG.PELUANG_BERSYARAT
+  feedback:
+    correct: Yang tidak cedera ada 295 + 219 = 514 atlet, dan 295 di antaranya melakukan peregangan. Peluangnya 295/514.
+    incorrect: Jawabannya 295/514. Yang tidak cedera ada 295 + 219 = 514 atlet, dan 295 di antaranya melakukan peregangan. Peluangnya 295/514.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

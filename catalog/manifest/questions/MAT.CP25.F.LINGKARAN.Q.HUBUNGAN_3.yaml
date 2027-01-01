@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.CP25.F.LINGKARAN.Q.HUBUNGAN_3
+familyCode: MAT.CP25.F.LINGKARAN.F.HUBUNGAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 3
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Algebra and Trigonometry 2e, modul m51283, soal fs-id2522703. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Algebra and Trigonometry 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m51283/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.CP25.F.LINGKARAN.HUBUNGAN_SUDUT_DAN_BUSUR
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Pada lingkaran berjari-jari 10 cm, sudut keliling 25° menghadap busur AB. Panjang busur AB adalah …
+  options:
+    - id: a
+      label: 25π/18 cm
+    - id: b
+      label: 50π/9 cm
+    - id: c
+      label: 25π/9 cm
+    - id: d
+      label: 5π/9 cm
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 25π/9 cm
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.CP25.F.LINGKARAN.HUBUNGAN_SUDUT_DAN_BUSUR
+  feedback:
+    correct: Sudut pusatnya 2 × 25° = 50°. Panjang busur = 50/360 × 2π × 10 = 1.000π/360 = 25π/9 cm.
+    incorrect: Jawabannya 25π/9 cm. Sudut pusatnya 2 × 25° = 50°. Panjang busur = 50/360 × 2π × 10 = 1.000π/360 = 25π/9 cm.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

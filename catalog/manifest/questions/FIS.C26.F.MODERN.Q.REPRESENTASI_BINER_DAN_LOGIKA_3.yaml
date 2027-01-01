@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.F.MODERN.Q.REPRESENTASI_BINER_DAN_LOGIKA_3
+familyCode: FIS.C26.F.MODERN.F.REPRESENTASI_BINER_DAN_LOGIKA_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari Siyavula Physical Science Grade 12, modul m39530, soal secfhsst_id1212. Kunci dihitung ulang.
+  credit:
+    title: Siyavula Physical Science Grade 12
+    authors: Free High School Science Texts Project
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0/
+    url: https://github.com/cnx-user-books/cnxbook-siyavula-textbooks-grade-12-physical-science/blob/6eeee92b2139a5f6cdd755da89603cd5e52722e1/modules/m39530/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.F.MODERN.REPRESENTASI_BINER_DAN_LOGIKA
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Bilangan biner 10101 sama dengan bilangan desimal …
+  options:
+    - id: a
+      label: "11"
+    - id: b
+      label: "20"
+    - id: c
+      label: "21"
+    - id: d
+      label: "42"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - "21"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.F.MODERN.REPRESENTASI_BINER_DAN_LOGIKA
+  feedback:
+    correct: 10101 = 1×16 + 0×8 + 1×4 + 0×2 + 1×1 = 21.
+    incorrect: Jawabannya 21. 10101 = 1×16 + 0×8 + 1×4 + 0×2 + 1×1 = 21.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

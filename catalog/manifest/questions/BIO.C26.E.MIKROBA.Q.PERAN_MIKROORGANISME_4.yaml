@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: BIO.C26.E.MIKROBA.Q.PERAN_MIKROORGANISME_4
+familyCode: BIO.C26.E.MIKROBA.F.PERAN_MIKROORGANISME_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Biology 2e, modul m66549, soal eip-717. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Biology 2e
+    authors: Mary Ann Clark, Jung Choi, Matthew Douglas
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66549/index.cnxml
+aliases: []
+concepts:
+  - concept: BIO.C26.E.MIKROBA.PERAN_MIKROORGANISME
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Bakteri asam laktat membuat bakteri patogen sulit tumbuh di yoghurt karena bakteri ini menurunkan … susu.
+  options:
+    - id: a
+      label: suhu
+    - id: b
+      label: kadar protein
+    - id: c
+      label: massa jenis
+    - id: d
+      label: pH
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - pH
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.E.MIKROBA.PERAN_MIKROORGANISME
+  feedback:
+    correct: Bakteri asam laktat menghasilkan asam laktat. Asam ini menurunkan pH, dan sebagian besar bakteri patogen sulit tumbuh pada suasana asam.
+    incorrect: Jawabannya pH. Bakteri asam laktat menghasilkan asam laktat. Asam ini menurunkan pH, dan sebagian besar bakteri patogen sulit tumbuh pada suasana asam.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

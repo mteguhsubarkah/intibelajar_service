@@ -61,10 +61,12 @@ export interface CobaStep {
   words?: { correct: string[]; wrong?: { words: string[]; explanation: string }[] };
   partials?: { value: number; tolerance?: { relative: number; floor: number }; explanation: string }[];
 }
+/** Atribusi soal dari sumber berlisensi terbuka (CC BY): wajib tampil ke siswa. */
+export interface QuestionCredit { title: string; authors: string; license: string; licenseUrl: string; url: string }
 export interface Question {
   schemaVersion: 1; code: string; familyCode: string; visibility: 'PUBLIC_PRACTICE'|'CATALOG'; origin: 'AUTHORED';
   itemType: 'FREE_RESPONSE'|'MULTIPLE_CHOICE'|'NUMERIC'; contextTag: string; difficulty: number; estimatedMinutes: number;
-  provenance: { source: string; note?: string; exam?: { name: string; year: number; number?: number } }; aliases: Alias[]; legacyOptionOrder?: string[];
+  provenance: { source: string; note?: string; exam?: { name: string; year: number; number?: number }; credit?: QuestionCredit }; aliases: Alias[]; legacyOptionOrder?: string[];
   concepts: { concept: string; role: 'PRIMARY'|'SUPPORTING'; assessable: boolean }[]; body: QuestionBody; rubric: Rubric; review?: Review;
 }
 export type LessonBlock =

@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.KAL.Q.TURUNAN_3
+familyCode: MAT.KAL.F.TURUNAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Precalculus 2e, modul m49455, soal fs-id1165134042539. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Precalculus 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m49455/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.KAL.TURUNAN_SBG_LAJU_SESAAT
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Tinggi bola yang dilempar ke atas adalah s(t) = −5t² + 20t + 2 meter. Kecepatan bola pada t = 2 detik adalah …
+  options:
+    - id: a
+      label: 10 m/s
+    - id: b
+      label: 20 m/s
+    - id: c
+      label: −20 m/s
+    - id: d
+      label: 0 m/s
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 0 m/s
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.KAL.TURUNAN_SBG_LAJU_SESAAT
+  feedback:
+    correct: s′(t) = −10t + 20, jadi s′(2) = −20 + 20 = 0. Saat itu bola berada di titik tertingginya.
+    incorrect: Jawabannya 0 m/s. s′(t) = −10t + 20, jadi s′(2) = −20 + 20 = 0. Saat itu bola berada di titik tertingginya.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

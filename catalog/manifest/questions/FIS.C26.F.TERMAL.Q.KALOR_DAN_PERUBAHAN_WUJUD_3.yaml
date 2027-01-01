@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.F.TERMAL.Q.KALOR_DAN_PERUBAHAN_WUJUD_3
+familyCode: FIS.C26.F.TERMAL.F.KALOR_DAN_PERUBAHAN_WUJUD_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Physics, modul m54292, soal fs-id1167063596723. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Physics
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54292/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.F.TERMAL.KALOR_DAN_PERUBAHAN_WUJUD
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Es 1,0 kg bersuhu 0 °C menyerap kalor 300 kJ. Kalor lebur es 334 kJ/kg. Suhu akhirnya adalah …
+  options:
+    - id: a
+      label: 0 °C
+    - id: b
+      label: 5 °C
+    - id: c
+      label: 10 °C
+    - id: d
+      label: 20 °C
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 0 °C
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.F.TERMAL.KALOR_DAN_PERUBAHAN_WUJUD
+  feedback:
+    correct: Untuk melebur seluruhnya, es 1,0 kg perlu 334 kJ. Kalor 300 kJ belum cukup, jadi masih ada es dan suhunya tetap 0 °C.
+    incorrect: Jawabannya 0 °C. Untuk melebur seluruhnya, es 1,0 kg perlu 334 kJ. Kalor 300 kJ belum cukup, jadi masih ada es dan suhunya tetap 0 °C.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

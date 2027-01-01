@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.F.MEKANIKA.Q.ROTASI_4
+familyCode: FIS.C26.F.MEKANIKA.F.ROTASI_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax College Physics 2e, modul m42182, soal fs-id1545671. Kunci dihitung ulang.
+  credit:
+    title: OpenStax College Physics 2e
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-physics-bundle/blob/f98d7a792138a6133fe7267d17e70aa04e9ccbed/modules/m42182/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.F.MEKANIKA.DINAMIKA_ROTASI
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Sebuah piringan yang mula-mula diam diberi torsi tetap selama 3,5 s. Momentum sudutnya menjadi 25 kg·m²/s. Besar torsinya sekitar …
+  options:
+    - id: a
+      label: 7,1 N·m
+    - id: b
+      label: 0,14 N·m
+    - id: c
+      label: 21,5 N·m
+    - id: d
+      label: 87,5 N·m
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 7,1 N·m
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.F.MEKANIKA.DINAMIKA_ROTASI
+  feedback:
+    correct: "Torsi = perubahan momentum sudut : waktu = 25 : 3,5 ≈ 7,1 N·m."
+    incorrect: "Jawabannya 7,1 N·m. Torsi = perubahan momentum sudut : waktu = 25 : 3,5 ≈ 7,1 N·m."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

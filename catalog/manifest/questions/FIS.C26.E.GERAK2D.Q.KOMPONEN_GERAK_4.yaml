@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.E.GERAK2D.Q.KOMPONEN_GERAK_4
+familyCode: FIS.C26.E.GERAK2D.F.KOMPONEN_GERAK_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Physics, modul m54147, soal fs-id1167066983654. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Physics
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54147/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.E.GERAK2D.KOMPONEN_GERAK
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Kecepatan sebuah bola membentuk sudut 30° terhadap arah mendatar. Komponen mendatarnya 3,00 m/s. Besar kecepatan bola itu adalah …
+  options:
+    - id: a
+      label: 2,60 m/s
+    - id: b
+      label: 3,00 m/s
+    - id: c
+      label: 6,00 m/s
+    - id: d
+      label: 3,46 m/s
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 3,46 m/s
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.E.GERAK2D.KOMPONEN_GERAK
+  feedback:
+    correct: "vₓ = v cos 30°, jadi v = 3,00 : 0,866 = 3,46 m/s. Besar vektor selalu lebih besar daripada atau sama dengan komponennya."
+    incorrect: "Jawabannya 3,46 m/s. vₓ = v cos 30°, jadi v = 3,00 : 0,866 = 3,46 m/s. Besar vektor selalu lebih besar daripada atau sama dengan komponennya."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

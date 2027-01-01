@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.INV.Q.TRANSFORMASI_4
+familyCode: MAT.INV.F.TRANSFORMASI_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Algebra and Trigonometry 2e, modul m51266, soal ti_01_05_01. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Algebra and Trigonometry 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m51266/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.INV.TRANSFORMASI_FUNGSI
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Tinggi bola yang dilempar dari tanah adalah h(t) = −4,9t² + 30t meter. Jika bola dilempar dengan cara yang sama dari atap gedung setinggi 10 m, tingginya dari tanah dinyatakan dengan h(t) adalah b(t) = …
+  options:
+    - id: a
+      label: h(t + 10)
+    - id: b
+      label: h(t) − 10
+    - id: c
+      label: h(t) + 10
+    - id: d
+      label: 10 · h(t)
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - h(t) + 10
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.INV.TRANSFORMASI_FUNGSI
+  feedback:
+    correct: "Setiap saat bola 10 m lebih tinggi, jadi nilai keluarannya ditambah 10: b(t) = h(t) + 10. h(t + 10) menggeser waktunya, bukan tingginya."
+    incorrect: "Jawabannya h(t) + 10. Setiap saat bola 10 m lebih tinggi, jadi nilai keluarannya ditambah 10: b(t) = h(t) + 10. h(t + 10) menggeser waktunya, bukan tingginya."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

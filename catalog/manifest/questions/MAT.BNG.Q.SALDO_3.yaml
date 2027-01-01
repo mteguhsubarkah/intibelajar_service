@@ -1,0 +1,58 @@
+schemaVersion: 1
+code: MAT.BNG.Q.SALDO_3
+familyCode: MAT.BNG.F.SALDO_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Contemporary Mathematics, modul m00064, soal exer-00005. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Contemporary Mathematics
+    authors: Donna Kirk
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-contemporary-mathematics/blob/fa7c1a151783958fd2c114da66831e3d57ce2321/modules/m00064/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.BNG.SALDO_PINJAMAN_DAN_PARAMETER
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Pinjaman dicicil tiap bulan dengan jumlah tetap. Pada tabel cicilannya, bagian yang dipakai membayar bunga dari bulan ke bulan …
+  options:
+    - id: a
+      label: makin kecil
+    - id: b
+      label: makin besar
+    - id: c
+      label: tetap
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - makin kecil
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.BNG.SALDO_PINJAMAN_DAN_PARAMETER
+  feedback:
+    correct: Bunga dihitung dari saldo pinjaman yang tersisa. Karena saldo terus turun, bunganya mengecil dan bagian untuk pokok membesar.
+    incorrect: Jawabannya makin kecil. Bunga dihitung dari saldo pinjaman yang tersisa. Karena saldo terus turun, bunganya mengecil dan bagian untuk pokok membesar.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

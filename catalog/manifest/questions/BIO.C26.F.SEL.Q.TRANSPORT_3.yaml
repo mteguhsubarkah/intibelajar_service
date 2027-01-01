@@ -1,0 +1,58 @@
+schemaVersion: 1
+code: BIO.C26.F.SEL.Q.TRANSPORT_3
+familyCode: BIO.C26.F.SEL.F.TRANSPORT_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Biology 2e, modul m66374, soal fs-id1986270. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Biology 2e
+    authors: Mary Ann Clark, Jung Choi, Matthew Douglas
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66374/index.cnxml
+aliases: []
+concepts:
+  - concept: BIO.C26.F.SEL.TRANSPORT_MEMBRAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Cairan tubuh ikan air tawar lebih pekat daripada air di sekitarnya. Lewat osmosis, air cenderung …
+  options:
+    - id: a
+      label: masuk ke tubuh ikan
+    - id: b
+      label: keluar dari tubuh ikan
+    - id: c
+      label: tidak berpindah
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - masuk ke tubuh ikan
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.F.SEL.TRANSPORT_MEMBRAN
+  feedback:
+    correct: Air bergerak dari larutan yang encer ke larutan yang lebih pekat, yaitu masuk ke tubuh ikan. Karena itu ikan air tawar mengeluarkan banyak urine yang encer.
+    incorrect: Jawabannya masuk ke tubuh ikan. Air bergerak dari larutan yang encer ke larutan yang lebih pekat, yaitu masuk ke tubuh ikan. Karena itu ikan air tawar mengeluarkan banyak urine yang encer.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

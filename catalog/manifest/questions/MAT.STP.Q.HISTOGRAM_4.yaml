@@ -1,0 +1,58 @@
+schemaVersion: 1
+code: MAT.STP.Q.HISTOGRAM_4
+familyCode: MAT.STP.F.HISTOGRAM_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 3
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Statistics, modul m79605, soal fs-idm106262320. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Statistics
+    authors: Barbara Illowsky, Susan Dean
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-statistics/blob/7dea80ae2800386d470b11f6528962f9c4992d15/modules/m79605/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.STP.HISTOGRAM_DAN_DOT_PLOT
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Diagram titik memuat data 11, 11, 12, 12, 12, 12, 13, 15, 17, 22, 22, 22. Di antara modus, median, dan rata-ratanya, yang paling besar adalah …
+  options:
+    - id: a
+      label: median
+    - id: b
+      label: rata-rata
+    - id: c
+      label: modus
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - rata-rata
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.STP.HISTOGRAM_DAN_DOT_PLOT
+  feedback:
+    correct: "Modus = 12. Median = (12 + 13) : 2 = 12,5. Rata-rata = 181 : 12 ≈ 15,1. Nilai 22 yang jauh di kanan menarik rata-rata menjadi paling besar."
+    incorrect: "Jawabannya rata-rata. Modus = 12. Median = (12 + 13) : 2 = 12,5. Rata-rata = 181 : 12 ≈ 15,1. Nilai 22 yang jauh di kanan menarik rata-rata menjadi paling besar."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

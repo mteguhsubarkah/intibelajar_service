@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: BIO.C26.E.EKOSISTEM.Q.SIKLUS_KARBON_DAN_LINGKUNGAN_3
+familyCode: BIO.C26.E.EKOSISTEM.F.SIKLUS_KARBON_DAN_LINGKUNGAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Biology 2e, modul m66705, soal fs-idp16066048. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Biology 2e
+    authors: Mary Ann Clark, Jung Choi, Matthew Douglas
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66705/index.cnxml
+aliases: []
+concepts:
+  - concept: BIO.C26.E.EKOSISTEM.SIKLUS_KARBON_DAN_LINGKUNGAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Di atmosfer, karbon terutama terdapat sebagai gas dengan rumus kimia …
+  options:
+    - id: a
+      label: CO
+    - id: b
+      label: CH₄
+    - id: c
+      label: CO₂
+    - id: d
+      label: CO₃²⁻
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - CO₂
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.E.EKOSISTEM.SIKLUS_KARBON_DAN_LINGKUNGAN
+  feedback:
+    correct: Karbon di atmosfer terutama berupa gas karbon dioksida (CO₂). Tumbuhan mengambilnya lewat fotosintesis, lalu respirasi dan pembakaran mengembalikannya ke udara.
+    incorrect: Jawabannya CO₂. Karbon di atmosfer terutama berupa gas karbon dioksida (CO₂). Tumbuhan mengambilnya lewat fotosintesis, lalu respirasi dan pembakaran mengembalikannya ke udara.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

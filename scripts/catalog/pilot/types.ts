@@ -21,6 +21,8 @@ export interface PilotQuestion {
   from?: string;
   /** soal ujian asli (teks dan opsi apa adanya): siswa melihat label "nama tahun · no. nomor" */
   exam?: { name: string; year: number; number?: number };
+  /** soal dari sumber berlisensi terbuka: kunci di catalog/question-sources.yaml, modul (subbab), dan id soal aslinya */
+  open?: { source: string; module: string; exercise: string };
   /**
    * Inti lain yang juga dipakai (soal multi-inti). Tiap entri: id inti di topik yang sama (mis. "VEKTOR"),
    * "KODE_TOPIK:ID" untuk inti pilot di topik lain (mis. "MAT.KUA:PUNCAK"), atau kode konsep lengkap yang sudah

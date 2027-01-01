@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.F.MODERN.Q.INTI_3
+familyCode: FIS.C26.F.MODERN.F.INTI_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 3
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Physics, modul m63183, soal eip-id1166849855149. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Physics
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m63183/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.F.MODERN.PELURUHAN_DAN_WAKTU_PARUH
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Konstanta peluruhan suatu bahan radioaktif 0,05 per sekon. Bahan itu tidak habis dalam 20 sekon. Bagian inti yang masih tersisa setelah 20 sekon sekitar … (e ≈ 2,72)
+  options:
+    - id: a
+      label: "0"
+    - id: b
+      label: 0,05
+    - id: c
+      label: 0,63
+    - id: d
+      label: 0,37
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 0,37
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.F.MODERN.PELURUHAN_DAN_WAKTU_PARUH
+  feedback:
+    correct: "Sisa = e^(−λt) = e^(−0,05 × 20) = e⁻¹ = 1 : 2,72 ≈ 0,37. Tiap sekon yang meluruh adalah 5% dari inti yang tersisa saat itu, bukan 5% dari jumlah awal."
+    incorrect: "Jawabannya 0,37. Sisa = e^(−λt) = e^(−0,05 × 20) = e⁻¹ = 1 : 2,72 ≈ 0,37. Tiap sekon yang meluruh adalah 5% dari inti yang tersisa saat itu, bukan 5% dari jumlah awal."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

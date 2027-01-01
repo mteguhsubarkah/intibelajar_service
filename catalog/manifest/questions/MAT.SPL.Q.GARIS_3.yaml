@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.SPL.Q.GARIS_3
+familyCode: MAT.SPL.F.GARIS_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Intermediate Algebra 2e, modul m81372, soal fs-id1167835254481. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Intermediate Algebra 2e
+    authors: Lynn Marecek, Andrea Honeycutt Mathis
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-prealgebra-bundle/blob/77a933c672e9c48c746eb802d588a9a7ddfd6e0d/modules/m81372/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.SPL.PERSAMAAN_GARIS_BATAS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Hana bekerja di restoran dengan upah Rp10.000 per jam dan mengajar les dengan upah Rp15.000 per jam. Ia ingin mendapat paling sedikit Rp240.000 per minggu. Jika ia bekerja x jam di restoran dan y jam mengajar les, persamaan garis batasnya dalam bentuk paling sederhana adalah …
+  options:
+    - id: a
+      label: 3x + 2y = 48
+    - id: b
+      label: 2x + 3y = 24
+    - id: c
+      label: 2x + 3y = 48
+    - id: d
+      label: x + y = 48
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 2x + 3y = 48
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.SPL.PERSAMAAN_GARIS_BATAS
+  feedback:
+    correct: Syaratnya 10.000x + 15.000y ≥ 240.000. Garis batasnya 10.000x + 15.000y = 240.000, dan dibagi 5.000 menjadi 2x + 3y = 48.
+    incorrect: Jawabannya 2x + 3y = 48. Syaratnya 10.000x + 15.000y ≥ 240.000. Garis batasnya 10.000x + 15.000y = 240.000, dan dibagi 5.000 menjadi 2x + 3y = 48.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

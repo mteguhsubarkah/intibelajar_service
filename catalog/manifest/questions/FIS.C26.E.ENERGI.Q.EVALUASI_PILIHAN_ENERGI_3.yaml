@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.E.ENERGI.Q.EVALUASI_PILIHAN_ENERGI_3
+familyCode: FIS.C26.E.ENERGI.F.EVALUASI_PILIHAN_ENERGI_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax College Physics 2e, modul m42154, soal fs-id1833691. Kunci dihitung ulang.
+  credit:
+    title: OpenStax College Physics 2e
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-physics-bundle/blob/f98d7a792138a6133fe7267d17e70aa04e9ccbed/modules/m42154/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.E.ENERGI.EVALUASI_PILIHAN_ENERGI
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Efisiensi sebuah PLTU batu bara 35%. Energi bersifat kekal, jadi 65% energi lainnya tidak hilang. Sebagian besar energi itu berubah menjadi …
+  options:
+    - id: a
+      label: energi kimia
+    - id: b
+      label: kalor
+    - id: c
+      label: energi nuklir
+    - id: d
+      label: energi cahaya
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - kalor
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.E.ENERGI.EVALUASI_PILIHAN_ENERGI
+  feedback:
+    correct: Dari 100 bagian energi batu bara, 35 bagian menjadi listrik. Sisanya terutama menjadi kalor yang terbuang ke lingkungan.
+    incorrect: Jawabannya kalor. Dari 100 bagian energi batu bara, 35 bagian menjadi listrik. Sisanya terutama menjadi kalor yang terbuang ke lingkungan.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,58 @@
+schemaVersion: 1
+code: KIM.C26.F.SETIMBANG.Q.KESETIMBANGAN_DINAMIS_4
+familyCode: KIM.C26.F.SETIMBANG.F.KESETIMBANGAN_DINAMIS_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Chemistry 2e, modul m68799, soal fs-idm14144048. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Chemistry 2e
+    authors: Paul Flowers, Klaus Theopold, Richard Langley, William R. Robinson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-chemistry-bundle/blob/32c719622fbb7a0ca729cd645c1df4cf4e7d5b3a/modules/m68799/index.cnxml
+aliases: []
+concepts:
+  - concept: KIM.C26.F.SETIMBANG.KESETIMBANGAN_DINAMIS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Hidrazina dibuat lewat kesetimbangan N₂(g) + 2H₂(g) ⇌ N₂H₄(g). Jika volume wadah diperbesar pada suhu tetap, kesetimbangan bergeser ke …
+  options:
+    - id: a
+      label: kiri
+    - id: b
+      label: kanan
+    - id: c
+      label: tidak bergeser
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - kiri
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.F.SETIMBANG.KESETIMBANGAN_DINAMIS
+  feedback:
+    correct: Volume yang lebih besar menurunkan tekanan, jadi kesetimbangan bergeser ke sisi dengan mol gas lebih banyak, yaitu kiri (3 mol gas). Agar hidrazina bertambah, volumenya harus diperkecil.
+    incorrect: Jawabannya kiri. Volume yang lebih besar menurunkan tekanan, jadi kesetimbangan bergeser ke sisi dengan mol gas lebih banyak, yaitu kiri (3 mol gas). Agar hidrazina bertambah, volumenya harus diperkecil.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

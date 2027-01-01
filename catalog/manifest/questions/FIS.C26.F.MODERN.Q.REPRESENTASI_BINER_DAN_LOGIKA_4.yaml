@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.F.MODERN.Q.REPRESENTASI_BINER_DAN_LOGIKA_4
+familyCode: FIS.C26.F.MODERN.F.REPRESENTASI_BINER_DAN_LOGIKA_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari Siyavula Physical Science Grade 12, modul m39530, soal secfhsst_id1221. Kunci dihitung ulang.
+  credit:
+    title: Siyavula Physical Science Grade 12
+    authors: Free High School Science Texts Project
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0/
+    url: https://github.com/cnx-user-books/cnxbook-siyavula-textbooks-grade-12-physical-science/blob/6eeee92b2139a5f6cdd755da89603cd5e52722e1/modules/m39530/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.F.MODERN.REPRESENTASI_BINER_DAN_LOGIKA
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Bilangan desimal 12 jika ditulis dalam biner adalah …
+  options:
+    - id: a
+      label: "1010"
+    - id: b
+      label: "1001"
+    - id: c
+      label: "1100"
+    - id: d
+      label: "1110"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - "1100"
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.F.MODERN.REPRESENTASI_BINER_DAN_LOGIKA
+  feedback:
+    correct: 12 = 8 + 4 = 1×8 + 1×4 + 0×2 + 0×1, jadi binernya 1100.
+    incorrect: Jawabannya 1100. 12 = 8 + 4 = 1×8 + 1×4 + 0×2 + 0×1, jadi binernya 1100.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

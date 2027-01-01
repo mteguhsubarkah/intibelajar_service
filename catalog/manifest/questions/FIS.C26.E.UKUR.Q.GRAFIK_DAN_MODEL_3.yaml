@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.E.UKUR.Q.GRAFIK_DAN_MODEL_3
+familyCode: FIS.C26.E.UKUR.F.GRAFIK_DAN_MODEL_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Physics, modul m54110, soal fs-id1167063556429. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Physics
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54110/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.E.UKUR.GRAFIK_DAN_MODEL
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Kemiringan garis lurus pada grafik posisi terhadap waktu menyatakan …
+  options:
+    - id: a
+      label: kecepatan
+    - id: b
+      label: perpindahan
+    - id: c
+      label: jarak tempuh
+    - id: d
+      label: percepatan
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - kecepatan
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.E.UKUR.GRAFIK_DAN_MODEL
+  feedback:
+    correct: "Kemiringan = perubahan posisi : perubahan waktu, dan itu adalah kecepatan."
+    incorrect: "Jawabannya kecepatan. Kemiringan = perubahan posisi : perubahan waktu, dan itu adalah kecepatan."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

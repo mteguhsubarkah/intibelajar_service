@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: BIO.C26.F.BIOTEK.Q.REKAYASA_DAN_ANALISIS_DNA_4
+familyCode: BIO.C26.F.BIOTEK.F.REKAYASA_DAN_ANALISIS_DNA_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Concepts of Biology, modul m45482, soal fs-idm97708560. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Concepts of Biology
+    authors: Samantha Fowler, Rebecca Roush, James Wise
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m45482/index.cnxml
+aliases: []
+concepts:
+  - concept: BIO.C26.F.BIOTEK.REKAYASA_DAN_ANALISIS_DNA
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: DNA melingkar kecil milik bakteri yang dipakai sebagai pembawa (vektor) untuk memasukkan gen asing ke dalam sel bakteri disebut …
+  options:
+    - id: a
+      label: kromosom
+    - id: b
+      label: plasmid
+    - id: c
+      label: ribosom
+    - id: d
+      label: enzim restriksi
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - plasmid
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.F.BIOTEK.REKAYASA_DAN_ANALISIS_DNA
+  feedback:
+    correct: Gen asing disisipkan ke plasmid, lalu plasmid dimasukkan ke sel bakteri. Saat bakteri membelah, gen itu ikut diperbanyak.
+    incorrect: Jawabannya plasmid. Gen asing disisipkan ke plasmid, lalu plasmid dimasukkan ke sel bakteri. Saat bakteri membelah, gen itu ikut diperbanyak.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

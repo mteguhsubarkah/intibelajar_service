@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: KIM.C26.F.TERMOKIMIA.Q.HESS_3
+familyCode: KIM.C26.F.TERMOKIMIA.F.HESS_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 3
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Chemistry 2e, modul m68727, soal fs-idp28899760. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Chemistry 2e
+    authors: Paul Flowers, Klaus Theopold, Richard Langley, William R. Robinson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-chemistry-bundle/blob/32c719622fbb7a0ca729cd645c1df4cf4e7d5b3a/modules/m68727/index.cnxml
+aliases: []
+concepts:
+  - concept: KIM.C26.F.TERMOKIMIA.HUKUM_HESS
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Diketahui N₂ + 2O₂ → 2NO₂ dengan ΔH = +66,4 kJ dan 2NO + O₂ → 2NO₂ dengan ΔH = −114,1 kJ. Perubahan entalpi pembentukan NO adalah …
+  options:
+    - id: a
+      label: 180,5 kJ/mol
+    - id: b
+      label: −23,9 kJ/mol
+    - id: c
+      label: −90,3 kJ/mol
+    - id: d
+      label: 90,3 kJ/mol
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - 90,3 kJ/mol
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.F.TERMOKIMIA.HUKUM_HESS
+  feedback:
+    correct: "Balik reaksi kedua (+114,1 kJ) lalu jumlahkan dengan reaksi pertama: N₂ + O₂ → 2NO, ΔH = 66,4 + 114,1 = 180,5 kJ. Untuk 1 mol NO, ΔH = 180,5 : 2 ≈ 90,3 kJ/mol."
+    incorrect: "Jawabannya 90,3 kJ/mol. Balik reaksi kedua (+114,1 kJ) lalu jumlahkan dengan reaksi pertama: N₂ + O₂ → 2NO, ΔH = 66,4 + 114,1 = 180,5 kJ. Untuk 1 mol NO, ΔH = 180,5 : 2 ≈ 90,3 kJ/mol."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,62 @@
+schemaVersion: 1
+code: MAT.SPL.Q.BATAS_4
+familyCode: MAT.SPL.F.BATAS_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Intermediate Algebra 2e, modul m81372, soal fs-id1167832153132. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Intermediate Algebra 2e
+    authors: Lynn Marecek, Andrea Honeycutt Mathis
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-prealgebra-bundle/blob/77a933c672e9c48c746eb802d588a9a7ddfd6e0d/modules/m81372/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.SPL.BATAS_TERBUKA_DAN_TERTUTUP
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Diketahui titik A(0, 0), B(4, 9), C(−2, 1), D(−5, −3), dan E(5, 1). Satu titik yang bukan penyelesaian y > x − 3 adalah titik …
+  options:
+    - id: a
+      label: A
+    - id: b
+      label: B
+    - id: c
+      label: C
+    - id: d
+      label: E
+    - id: e
+      label: D
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - E
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.SPL.BATAS_TERBUKA_DAN_TERTUTUP
+  feedback:
+    correct: "Untuk E(5, 1): 1 > 5 − 3 berarti 1 > 2, salah. Empat titik lainnya memenuhi, misalnya A(0, 0): 0 > −3 benar."
+    incorrect: "Jawabannya E. Untuk E(5, 1): 1 > 5 − 3 berarti 1 > 2, salah. Empat titik lainnya memenuhi, misalnya A(0, 0): 0 > −3 benar."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

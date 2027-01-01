@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.BAR.Q.PENERAPAN_3
+familyCode: MAT.BAR.F.PENERAPAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Algebra and Trigonometry 2e, modul m49447, soal ti_11_04_05. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Algebra and Trigonometry 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m49447/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.BAR.PENERAPAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Seorang pekerja lepas mendapat Rp100.000 pada minggu pertama. Setiap minggu pendapatannya bertambah Rp12.500 dari minggu sebelumnya. Jumlah pendapatannya selama 12 minggu adalah …
+  options:
+    - id: a
+      label: Rp237.500
+    - id: b
+      label: Rp1.350.000
+    - id: c
+      label: Rp2.100.000
+    - id: d
+      label: Rp2.025.000
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: d
+  acceptedForms:
+    - Rp2.025.000
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.BAR.PENERAPAN
+  feedback:
+    correct: Ini deret aritmetika dengan a = 100.000, b = 12.500, dan n = 12. Jumlah = 12/2 × (2 × 100.000 + 11 × 12.500) = 6 × 337.500 = Rp2.025.000.
+    incorrect: Jawabannya Rp2.025.000. Ini deret aritmetika dengan a = 100.000, b = 12.500, dan n = 12. Jumlah = 12/2 × (2 × 100.000 + 11 × 12.500) = 6 × 337.500 = Rp2.025.000.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

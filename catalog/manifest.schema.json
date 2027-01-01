@@ -1424,6 +1424,45 @@
                   "maximum": 200
                 }
               }
+            },
+            "credit": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "title",
+                "authors",
+                "license",
+                "licenseUrl",
+                "url"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                },
+                "authors": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                "license": {
+                  "enum": [
+                    "CC BY 4.0",
+                    "CC BY 3.0"
+                  ]
+                },
+                "licenseUrl": {
+                  "type": "string",
+                  "pattern": "^https://creativecommons\\.org/licenses/by/",
+                  "maxLength": 200
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https://github\\.com/",
+                  "maxLength": 300
+                }
+              }
             }
           }
         },

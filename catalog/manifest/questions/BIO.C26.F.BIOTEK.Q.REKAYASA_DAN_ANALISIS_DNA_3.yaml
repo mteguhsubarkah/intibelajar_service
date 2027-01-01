@@ -1,0 +1,58 @@
+schemaVersion: 1
+code: BIO.C26.F.BIOTEK.Q.REKAYASA_DAN_ANALISIS_DNA_3
+familyCode: BIO.C26.F.BIOTEK.F.REKAYASA_DAN_ANALISIS_DNA_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Concepts of Biology, modul m45482, soal fs-idm19873408. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Concepts of Biology
+    authors: Samantha Fowler, Rebecca Roush, James Wise
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m45482/index.cnxml
+aliases: []
+concepts:
+  - concept: BIO.C26.F.BIOTEK.REKAYASA_DAN_ANALISIS_DNA
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Pada elektroforesis gel, potongan DNA yang bergerak paling jauh adalah potongan yang …
+  options:
+    - id: a
+      label: paling panjang
+    - id: b
+      label: paling pendek
+    - id: c
+      label: paling banyak gennya
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - paling pendek
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.F.BIOTEK.REKAYASA_DAN_ANALISIS_DNA
+  feedback:
+    correct: Potongan pendek lebih mudah melewati pori gel, jadi bergerak lebih jauh. Karena itu potongan yang panjangnya berbeda membentuk pita di posisi yang berbeda.
+    incorrect: Jawabannya paling pendek. Potongan pendek lebih mudah melewati pori gel, jadi bergerak lebih jauh. Karena itu potongan yang panjangnya berbeda membentuk pita di posisi yang berbeda.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

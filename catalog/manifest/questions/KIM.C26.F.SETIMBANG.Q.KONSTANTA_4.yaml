@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: KIM.C26.F.SETIMBANG.Q.KONSTANTA_4
+familyCode: KIM.C26.F.SETIMBANG.F.KONSTANTA_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 3
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Chemistry 2e, modul m68801, soal fs-idp343440336. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Chemistry 2e
+    authors: Paul Flowers, Klaus Theopold, Richard Langley, William R. Robinson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-chemistry-bundle/blob/32c719622fbb7a0ca729cd645c1df4cf4e7d5b3a/modules/m68801/index.cnxml
+aliases: []
+concepts:
+  - concept: KIM.C26.F.SETIMBANG.KONSTANTA_KESETIMBANGAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Sebanyak 0,72 mol PCl₅ dipanaskan dalam wadah 1,00 L. Pada kesetimbangan PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) terdapat 0,40 mol PCl₃ dan 0,40 mol Cl₂. Nilai Kc adalah …
+  options:
+    - id: a
+      label: 0,22
+    - id: b
+      label: 1,25
+    - id: c
+      label: 0,50
+    - id: d
+      label: 2,0
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 0,50
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.F.SETIMBANG.KONSTANTA_KESETIMBANGAN
+  feedback:
+    correct: "PCl₅ yang tersisa = 0,72 − 0,40 = 0,32 M. Kc = (0,40 × 0,40) : 0,32 = 0,50."
+    incorrect: "Jawabannya 0,50. PCl₅ yang tersisa = 0,72 − 0,40 = 0,32 M. Kc = (0,40 × 0,40) : 0,32 = 0,50."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

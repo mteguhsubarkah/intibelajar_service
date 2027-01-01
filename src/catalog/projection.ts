@@ -1,4 +1,4 @@
-import type { LessonBlock, QuestionBody } from './manifest.js';
+import type { LessonBlock, QuestionBody, QuestionCredit } from './manifest.js';
 // Public catalog projection (Slice 1 M3). Explicit allow-lists from rows to the OpenAPI schemas: a field
 // reaches a learner only if it is named here. Inputs never contain rubrics; read.ts does not select them (INV-05).
 
@@ -13,7 +13,7 @@ export interface ConceptRow { id: string; topic_id: string; code: string; legacy
   availability: string; is_hidden: boolean; is_capstone: boolean; grade: number | null }
 export interface QuestionRow { id: string; code: string; legacy_item_id: string | null; visibility: string; revision_id: string; item_type: string; body: QuestionBody;
   difficulty: number; estimated_minutes: number; concepts: { conceptId: string; topicId: string; role: 'PRIMARY'|'SUPPORTING'; assessable: boolean }[];
-  provenance?: { source?: string; note?: string; exam?: { name: string; year: number; number?: number } } | null }
+  provenance?: { source?: string; note?: string; exam?: { name: string; year: number; number?: number }; credit?: QuestionCredit } | null }
 export interface LessonRow { id: string; code: string; route_slug: string | null; practice_set: string | null; revision: number; title: string; estimated_minutes: number; blocks: LessonBlock[];
   conceptIds: string[]; checks: { id: string; ordinal: number; slide_index: number; required: boolean; question_id: string }[] }
 
@@ -49,11 +49,14 @@ export const conceptView = (c: ConceptRow, prerequisites: { conceptId: string; k
 
 /*
  * Asal soal untuk siswa, dari provenance revisi soal. Soal ujian asli (exam: nama, tahun, nomor) diberi label ujiannya;
+ * soal adaptasi dari sumber terbuka (credit) menyebut buku dan lisensinya, karena CC BY mewajibkan atribusi;
  * soal yang ditulis tim tampil sebagai "Soal IntiBelajar" saja, tanpa label gaya rujukan (keputusan guru, Des 2026).
  */
 export const questionSource = (p: QuestionRow['provenance']) => {
   const exam = p?.exam;
   if (exam?.name && Number.isInteger(exam.year)) return { kind: 'EXAM' as const, label: `${exam.name} ${exam.year}${exam.number ? ` · no. ${exam.number}` : ''}` };
+  const c = p?.credit;
+  if (c?.title && c.license) return { kind: 'OPEN' as const, label: `${c.title} · ${c.license}`, credit: { title: c.title, authors: c.authors, license: c.license, licenseUrl: c.licenseUrl, url: c.url } };
   return { kind: 'AUTHORED' as const, label: 'Soal IntiBelajar' };
 };
 

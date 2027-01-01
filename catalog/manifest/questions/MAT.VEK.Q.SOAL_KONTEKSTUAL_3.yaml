@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.VEK.Q.SOAL_KONTEKSTUAL_3
+familyCode: MAT.VEK.F.SOAL_KONTEKSTUAL_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari Siyavula Physical Science Grade 10 (CAPS), modul m38816, soal secfhsst_id999. Kunci dihitung ulang.
+  credit:
+    title: Siyavula Physical Science Grade 10 (CAPS)
+    authors: Free High School Science Texts Project
+    license: CC BY 3.0
+    licenseUrl: https://creativecommons.org/licenses/by/3.0/
+    url: https://github.com/cnx-user-books/cnxbook-siyavula-textbooks-grade-10-physical-science-caps/blob/16847999ef3f596001cdb55f42bca52a3e880e64/modules/m38816/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.VEK.SOAL_KONTEKSTUAL
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Bola digelindingkan ke dinding yang jaraknya 10 m. Setelah mengenai dinding, bola menggelinding kembali 2,5 m. Besar perpindahan bola dari titik awal adalah …
+  options:
+    - id: a
+      label: 7,5 m
+    - id: b
+      label: 2,5 m
+    - id: c
+      label: 10 m
+    - id: d
+      label: 12,5 m
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 7,5 m
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.VEK.SOAL_KONTEKSTUAL
+  feedback:
+    correct: "Ambil arah ke dinding sebagai positif: 10 − 2,5 = 7,5 m ke arah dinding. Nilai 12,5 m adalah jarak tempuhnya, bukan perpindahannya."
+    incorrect: "Jawabannya 7,5 m. Ambil arah ke dinding sebagai positif: 10 − 2,5 = 7,5 m ke arah dinding. Nilai 12,5 m adalah jarak tempuhnya, bukan perpindahannya."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

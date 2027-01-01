@@ -1,0 +1,62 @@
+schemaVersion: 1
+code: KIM.C26.F.STRUKTUR.Q.PERIODIK_3
+familyCode: KIM.C26.F.STRUKTUR.F.PERIODIK_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Chemistry 2e, modul m68735, soal fs-idp42367872. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Chemistry 2e
+    authors: Paul Flowers, Klaus Theopold, Richard Langley, William R. Robinson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-chemistry-bundle/blob/32c719622fbb7a0ca729cd645c1df4cf4e7d5b3a/modules/m68735/index.cnxml
+aliases: []
+concepts:
+  - concept: KIM.C26.F.STRUKTUR.TREN_PERIODIK
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Di antara unsur Mg, Sr, Si, Cl, dan I, yang jari-jari atomnya paling kecil adalah …
+  options:
+    - id: a
+      label: Mg
+    - id: b
+      label: Si
+    - id: c
+      label: Cl
+    - id: d
+      label: Sr
+    - id: e
+      label: I
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - Cl
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.F.STRUKTUR.TREN_PERIODIK
+  feedback:
+    correct: Jari-jari atom mengecil ke kanan dan membesar ke bawah. Mg, Si, dan Cl ada di periode 3, dan Cl paling kanan. Sr dan I ada di periode 5, jadi lebih besar.
+    incorrect: Jawabannya Cl. Jari-jari atom mengecil ke kanan dan membesar ke bawah. Mg, Si, dan Cl ada di periode 3, dan Cl paling kanan. Sr dan I ada di periode 5, jadi lebih besar.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.STP.Q.HISTOGRAM_3
+familyCode: MAT.STP.F.HISTOGRAM_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Statistics, modul m79601, soal fs-idp68031136. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Statistics
+    authors: Barbara Illowsky, Susan Dean
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-statistics/blob/7dea80ae2800386d470b11f6528962f9c4992d15/modules/m79601/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.STP.HISTOGRAM_DAN_DOT_PLOT
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Dari 50 atlet, 20 atlet menekuni 1 cabang olahraga, 22 atlet menekuni 2 cabang, dan 8 atlet menekuni 3 cabang. Pada histogram frekuensi relatif, tinggi batang untuk 2 cabang adalah …
+  options:
+    - id: a
+      label: 0,22
+    - id: b
+      label: 0,44
+    - id: c
+      label: 0,56
+    - id: d
+      label: "22"
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: b
+  acceptedForms:
+    - 0,44
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.STP.HISTOGRAM_DAN_DOT_PLOT
+  feedback:
+    correct: "Frekuensi relatif = frekuensi : banyak data = 22 : 50 = 0,44."
+    incorrect: "Jawabannya 0,44. Frekuensi relatif = frekuensi : banyak data = 22 : 50 = 0,44."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

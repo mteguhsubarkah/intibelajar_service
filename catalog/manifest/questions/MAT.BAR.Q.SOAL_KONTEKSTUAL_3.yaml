@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.BAR.Q.SOAL_KONTEKSTUAL_3
+familyCode: MAT.BAR.F.SOAL_KONTEKSTUAL_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Algebra and Trigonometry 2e, modul m49447, soal fs-id1165135187477. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Algebra and Trigonometry 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m49447/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.BAR.SOAL_KONTEKSTUAL
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Menjelang ujian, Kirana belajar 1 jam pada hari pertama. Setiap hari berikutnya ia menambah 30 menit. Lama belajarnya selama satu minggu (7 hari) adalah …
+  options:
+    - id: a
+      label: 17,5 jam
+    - id: b
+      label: 4 jam
+    - id: c
+      label: 14 jam
+    - id: d
+      label: 21 jam
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 17,5 jam
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.BAR.SOAL_KONTEKSTUAL
+  feedback:
+    correct: Deret aritmetika dengan a = 1, b = 0,5, dan n = 7. Jumlah = 7/2 × (2 × 1 + 6 × 0,5) = 3,5 × 5 = 17,5 jam.
+    incorrect: Jawabannya 17,5 jam. Deret aritmetika dengan a = 1, b = 0,5, dan n = 7. Jumlah = 7/2 × (2 × 1 + 6 × 0,5) = 3,5 × 5 = 17,5 jam.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,58 @@
+schemaVersion: 1
+code: BIO.C26.F.SEL.Q.ENZIM_DAN_METABOLISME_4
+familyCode: BIO.C26.F.SEL.F.ENZIM_DAN_METABOLISME_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Concepts of Biology, modul m45437, soal fs-id1171054770265. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Concepts of Biology
+    authors: Samantha Fowler, Rebecca Roush, James Wise
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m45437/index.cnxml
+aliases: []
+concepts:
+  - concept: BIO.C26.F.SEL.ENZIM_DAN_METABOLISME
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Sebuah enzim sudah mengatalisis satu reaksi sampai selesai. Jumlah enzim itu sekarang dibandingkan sebelum reaksi adalah …
+  options:
+    - id: a
+      label: berkurang
+    - id: b
+      label: bertambah
+    - id: c
+      label: tetap
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - tetap
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.F.SEL.ENZIM_DAN_METABOLISME
+  feedback:
+    correct: Enzim adalah katalis, jadi tidak habis dalam reaksi. Setelah melepas hasil reaksi, enzim yang sama dapat dipakai lagi.
+    incorrect: Jawabannya tetap. Enzim adalah katalis, jadi tidak habis dalam reaksi. Setelah melepas hasil reaksi, enzim yang sama dapat dipakai lagi.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

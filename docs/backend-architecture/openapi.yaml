@@ -4449,15 +4449,38 @@ components:
     QuestionSource:
       type: object
       additionalProperties: false
-      description: Where a question comes from, for the learner. EXAM = a real exam paper, labelled with its name, year and number when known (also prediction papers, named as such); AUTHORED = written by the IntiBelajar team, labelled "Soal IntiBelajar".
+      description: Where a question comes from, for the learner. EXAM = a real exam paper, labelled with its name, year and number when known (also prediction papers, named as such); AUTHORED = written by the IntiBelajar team, labelled "Soal IntiBelajar"; OPEN = translated and adapted from an openly licensed (CC BY) book, whose credit must be shown to the learner.
       required: [kind, label]
       properties:
         kind:
           type: string
-          enum: [EXAM, AUTHORED]
+          enum: [EXAM, AUTHORED, OPEN]
         label:
           type: string
           maxLength: 120
+        credit:
+          type: object
+          additionalProperties: false
+          description: Attribution the CC BY licence requires. Present only when kind is OPEN.
+          required: [title, authors, license, licenseUrl, url]
+          properties:
+            title:
+              type: string
+              maxLength: 100
+            authors:
+              type: string
+              maxLength: 200
+            license:
+              type: string
+              maxLength: 20
+            licenseUrl:
+              type: string
+              format: uri
+              maxLength: 200
+            url:
+              type: string
+              format: uri
+              maxLength: 300
     PracticeQuestionStatus:
       type: string
       enum:

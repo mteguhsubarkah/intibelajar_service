@@ -1,0 +1,58 @@
+schemaVersion: 1
+code: BIO.C26.F.SEL.Q.TRANSPORT_4
+familyCode: BIO.C26.F.SEL.F.TRANSPORT_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Biology 2e, modul m66375, soal fs-id1421748. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Biology 2e
+    authors: Mary Ann Clark, Jung Choi, Matthew Douglas
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-biology-bundle/blob/d2779c2edfb435e75047325434fe2fe93d5aa120/modules/m66375/index.cnxml
+aliases: []
+concepts:
+  - concept: BIO.C26.F.SEL.TRANSPORT_MEMBRAN
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Setiap siklus, pompa natrium-kalium mengeluarkan 3 Na⁺ dan memasukkan 2 K⁺. Akibatnya, muatan bagian dalam sel menjadi lebih …
+  options:
+    - id: a
+      label: negatif
+    - id: b
+      label: positif
+    - id: c
+      label: netral
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - negatif
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - BIO.C26.F.SEL.TRANSPORT_MEMBRAN
+  feedback:
+    correct: Setiap siklus, sel kehilangan 3 muatan positif tetapi hanya mendapat 2. Selisih satu muatan itu membuat bagian dalam sel lebih negatif.
+    incorrect: Jawabannya negatif. Setiap siklus, sel kehilangan 3 muatan positif tetapi hanya mendapat 2. Selisih satu muatan itu membuat bagian dalam sel lebih negatif.
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

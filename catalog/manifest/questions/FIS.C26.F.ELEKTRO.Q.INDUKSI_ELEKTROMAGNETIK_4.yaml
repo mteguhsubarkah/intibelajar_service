@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: FIS.C26.F.ELEKTRO.Q.INDUKSI_ELEKTROMAGNETIK_4
+familyCode: FIS.C26.F.ELEKTRO.F.INDUKSI_ELEKTROMAGNETIK_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 2
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Physics, modul m54456, soal fs-id1167063735162. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Physics
+    authors: Paul Peter Urone, Roger Hinrichs
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-physics/blob/56e71824e73e371c0d20eb68a77611aa438b5f89/modules/m54456/index.cnxml
+aliases: []
+concepts:
+  - concept: FIS.C26.F.ELEKTRO.INDUKSI_ELEKTROMAGNETIK
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Fluks magnet yang menembus sebuah kawat satu lilitan berhambatan 10 Ω berubah dari nol menjadi 10 Wb dalam 1,0 s. Besar arus induksinya adalah …
+  options:
+    - id: a
+      label: 1,0 A
+    - id: b
+      label: 0,1 A
+    - id: c
+      label: 10 A
+    - id: d
+      label: 100 A
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - 1,0 A
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - FIS.C26.F.ELEKTRO.INDUKSI_ELEKTROMAGNETIK
+  feedback:
+    correct: "GGL = 10 Wb : 1,0 s = 10 V. Arus = GGL : R = 10 : 10 = 1,0 A."
+    incorrect: "Jawabannya 1,0 A. GGL = 10 Wb : 1,0 s = 10 V. Arus = GGL : R = 10 : 10 = 1,0 A."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

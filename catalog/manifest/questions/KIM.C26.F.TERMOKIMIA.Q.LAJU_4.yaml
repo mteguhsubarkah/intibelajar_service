@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: KIM.C26.F.TERMOKIMIA.Q.LAJU_4
+familyCode: KIM.C26.F.TERMOKIMIA.F.LAJU_4
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 3
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Chemistry 2e, modul m68789, soal fs-idm238094880. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Chemistry 2e
+    authors: Paul Flowers, Klaus Theopold, Richard Langley, William R. Robinson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-chemistry-bundle/blob/32c719622fbb7a0ca729cd645c1df4cf4e7d5b3a/modules/m68789/index.cnxml
+aliases: []
+concepts:
+  - concept: KIM.C26.F.TERMOKIMIA.HUKUM_LAJU_DARI_DATA
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: "Data reaksi 2NO + Cl₂ → 2NOCl: (1) [NO] = 0,50, [Cl₂] = 0,50, v = 1,14; (2) [NO] = 1,00, [Cl₂] = 0,50, v = 4,56; (3) [NO] = 1,00, [Cl₂] = 1,00, v = 9,12. Hukum lajunya adalah …"
+  options:
+    - id: a
+      label: v = k[NO]²[Cl₂]
+    - id: b
+      label: v = k[NO][Cl₂]²
+    - id: c
+      label: v = k[NO][Cl₂]
+    - id: d
+      label: v = k[NO]²[Cl₂]²
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: a
+  acceptedForms:
+    - v = k[NO]²[Cl₂]
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - KIM.C26.F.TERMOKIMIA.HUKUM_LAJU_DARI_DATA
+  feedback:
+    correct: "Data 1 ke 2: [NO] dua kali, laju 4 kali, jadi orde NO = 2. Data 2 ke 3: [Cl₂] dua kali, laju 2 kali, jadi orde Cl₂ = 1."
+    incorrect: "Jawabannya v = k[NO]²[Cl₂]. Data 1 ke 2: [NO] dua kali, laju 4 kali, jadi orde NO = 2. Data 2 ke 3: [Cl₂] dua kali, laju 2 kali, jadi orde Cl₂ = 1."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran

@@ -1,0 +1,60 @@
+schemaVersion: 1
+code: MAT.KAL.Q.ATURAN_3
+familyCode: MAT.KAL.F.ATURAN_3
+visibility: PUBLIC_PRACTICE
+origin: AUTHORED
+itemType: MULTIPLE_CHOICE
+contextTag: PILOT
+difficulty: 1
+estimatedMinutes: 2
+provenance:
+  source: open:pilot
+  note: Diterjemahkan dan diadaptasi dari OpenStax Precalculus 2e, modul m49455, soal fs-id1165135701092. Kunci dihitung ulang.
+  credit:
+    title: OpenStax Precalculus 2e
+    authors: Jay Abramson
+    license: CC BY 4.0
+    licenseUrl: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/openstax/osbooks-college-algebra-bundle/blob/4922e46ebc04326979e19392ccc2384cb8b9076c/modules/m49455/index.cnxml
+aliases: []
+concepts:
+  - concept: MAT.KAL.ATURAN_TURUNAN_FUNGSI
+    role: PRIMARY
+    assessable: true
+body:
+  schemaVersion: 1
+  prompt: Turunan dari f(x) = 3x³ − x² + 2x + 5 adalah …
+  options:
+    - id: a
+      label: 9x² − 2x + 5
+    - id: b
+      label: 3x² − x + 2
+    - id: c
+      label: 9x² − 2x + 2
+    - id: d
+      label: 9x³ − 2x² + 2x
+  hints: []
+  answerFormat: OPTION
+rubric:
+  schemaVersion: 1
+  evaluator: option-v1
+  answer:
+    optionId: c
+  acceptedForms:
+    - 9x² − 2x + 2
+  solutionPaths: []
+  misconceptionMap: []
+  finalAnswerEvidence:
+    - MAT.KAL.ATURAN_TURUNAN_FUNGSI
+  feedback:
+    correct: "Turunkan tiap suku: 3x³ menjadi 9x², −x² menjadi −2x, 2x menjadi 2, dan konstanta 5 menjadi 0."
+    incorrect: "Jawabannya 9x² − 2x + 2. Turunkan tiap suku: 3x³ menjadi 9x², −x² menjadi −2x, 2x menjadi 2, dan konstanta 5 menjadi 0."
+review:
+  status: PROPOSED
+  decision: D7
+  fields:
+    - body
+    - rubric
+    - concepts
+  evidence:
+    - soal pilot ditulis penulis konten; kunci dan pembahasan perlu dicek guru mata pelajaran
