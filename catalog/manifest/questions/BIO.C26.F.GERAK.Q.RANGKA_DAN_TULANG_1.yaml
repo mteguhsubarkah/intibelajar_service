@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Tulang yang termasuk rangka aksial adalah …
+  prompt: Di antara tulang paha, tulang lengan atas, tulang betis, dan tulang belakang, yang termasuk rangka aksial adalah …
   options:
     - id: a
       label: tulang paha

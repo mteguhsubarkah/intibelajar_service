@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Contoh gelombang longitudinal adalah …
+  prompt: Di antara gelombang pada tali, gelombang cahaya, riak permukaan air, dan gelombang bunyi di udara, yang termasuk gelombang longitudinal adalah …
   options:
     - id: a
-      label: gelombang pada tali yang digoyangkan
+      label: tali
     - id: b
-      label: gelombang cahaya
+      label: cahaya
     - id: c
-      label: riak pada permukaan air
+      label: air
     - id: d
-      label: gelombang bunyi di udara
+      label: bunyi
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: d
   acceptedForms:
-    - gelombang bunyi di udara
+    - bunyi
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.D.GELOMBANG.GETARAN_DAN_GELOMBANG
   feedback:
     correct: Bunyi merambat sebagai rapatan dan renggangan yang searah dengan arah rambatnya.
-    incorrect: Jawabannya gelombang bunyi di udara. Bunyi merambat sebagai rapatan dan renggangan yang searah dengan arah rambatnya.
+    incorrect: Jawabannya bunyi. Bunyi merambat sebagai rapatan dan renggangan yang searah dengan arah rambatnya.
 review:
   status: PROPOSED
   decision: D7

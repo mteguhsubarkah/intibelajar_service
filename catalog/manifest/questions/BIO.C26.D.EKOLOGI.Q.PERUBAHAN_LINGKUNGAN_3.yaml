@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Tindakan siswa yang ikut mengurangi perubahan iklim adalah …
+  prompt: Di antara mematikan lampu yang tidak dipakai, memakai kantong plastik sekali pakai, menebang pohon, dan membakar sampah plastik, yang ikut mengurangi perubahan iklim adalah …
   options:
     - id: a
-      label: mematikan lampu yang tidak dipakai dan bersepeda ke sekolah
+      label: mematikan lampu
     - id: b
-      label: memakai kantong plastik sekali pakai
+      label: menebang pohon
     - id: c
-      label: menebang pohon di halaman
+      label: membakar sampah
     - id: d
-      label: membakar sampah plastik
+      label: kantong plastik
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - mematikan lampu yang tidak dipakai dan bersepeda ke sekolah
+    - mematikan lampu
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.D.EKOLOGI.PERUBAHAN_LINGKUNGAN
   feedback:
-    correct: Menghemat listrik dan bahan bakar mengurangi emisi karbon dioksida.
-    incorrect: Jawabannya mematikan lampu yang tidak dipakai dan bersepeda ke sekolah. Menghemat listrik dan bahan bakar mengurangi emisi karbon dioksida.
+    correct: Menghemat listrik mengurangi emisi karbon dioksida dari pembangkit.
+    incorrect: Jawabannya mematikan lampu. Menghemat listrik mengurangi emisi karbon dioksida dari pembangkit.
 review:
   status: PROPOSED
   decision: D7

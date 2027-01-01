@@ -94,7 +94,7 @@ const ENERGI: PilotTopic = {
       S('Terbarukan dan tidak terbarukan', ['Energi **terbarukan**: matahari, angin, air, panas bumi, biomassa. **Tidak terbarukan**: batu bara, minyak bumi, gas alam (bahan bakar fosil).', 'Pembakaran bahan bakar fosil melepaskan CO₂ yang memperkuat efek rumah kaca.'], [['fosil', 'menghasilkan CO₂']]),
       S('Pilih sesuai kondisi', ['Setiap sumber punya syarat: PLTS butuh sinar matahari, PLTB butuh angin stabil, **PLTMH (mikrohidro)** butuh aliran sungai yang deras sepanjang tahun.', 'Pertimbangkan ketersediaan, biaya, dan dampak lingkungan.'], [['sungai deras', 'PLTMH']], 'Jawaban terbaik bergantung pada sumber daya yang benar-benar ada di lokasi.'),
     ], [
-      Q('Sumber energi berikut yang termasuk energi terbarukan adalah …', ['batu bara', 'minyak bumi', 'gas alam', 'panas bumi'], 3, 'Panas bumi terus dihasilkan dari dalam bumi. Batu bara, minyak, dan gas adalah bahan bakar fosil.', 1, 'KM'),
+      Q('Di antara batu bara, minyak bumi, gas alam, dan gelombang laut, yang termasuk energi terbarukan adalah …', ['batu bara', 'minyak bumi', 'gas alam', 'gelombang laut'], 3, 'Gelombang laut terus terbentuk oleh angin. Batu bara, minyak, dan gas adalah bahan bakar fosil.', 1, 'KM'),
       Q('Sebuah desa terpencil di pegunungan memiliki sungai berarus deras sepanjang tahun dan belum terjangkau jaringan listrik. Pembangkit yang paling tepat adalah …', ['PLTU batu bara', 'PLTMH (mikrohidro)', 'PLTD solar', 'PLTN'], 1, 'Aliran sungai yang deras dan tetap cocok untuk mikrohidro: terbarukan, murah dioperasikan, dan sesuai skala desa.', 2, 'SNBT'),
     ], { capstone: true, min: 4 }),
   ],
@@ -274,7 +274,7 @@ const ELEKTRO: PilotTopic = {
       S('Spektrum dan kegunaannya', ['Urutan dari frekuensi terkecil: **gelombang radio, gelombang mikro, inframerah, cahaya tampak, ultraviolet, sinar-X, sinar gamma**.', 'Contoh kegunaan: gelombang radio untuk komunikasi, gelombang mikro untuk radar dan oven, inframerah untuk remote TV, sinar-X untuk foto tulang.'], undefined, 'Makin besar frekuensinya, makin pendek panjang gelombangnya dan makin besar energinya.'),
     ], [
       Q('Gelombang radio berfrekuensi 100 MHz merambat di udara dengan cepat rambat 3 × 10⁸ m/s. Panjang gelombangnya adalah …', ['0,3 m', '3 m', '30 m', '300 m'], 1, 'λ = c / f = 3 × 10⁸ / 10⁸ = 3 m.'),
-      Q('Urutan gelombang elektromagnetik dari frekuensi terkecil ke terbesar yang benar adalah …', ['radio, inframerah, ultraviolet, sinar-X', 'sinar-X, ultraviolet, inframerah, radio', 'inframerah, radio, sinar-X, ultraviolet', 'radio, ultraviolet, inframerah, sinar gamma'], 0, 'Urutan spektrum: radio, gelombang mikro, inframerah, cahaya tampak, ultraviolet, sinar-X, sinar gamma.'),
+      Q('Urutkan gelombang elektromagnetik ini dari frekuensi terkecil ke terbesar: sinar-X, radio, ultraviolet, inframerah.', ['radio, inframerah, ultraviolet, sinar-X', 'sinar-X, ultraviolet, inframerah, radio', 'inframerah, radio, sinar-X, ultraviolet', 'radio, ultraviolet, inframerah, sinar-X'], 0, 'Urutan spektrum: radio, gelombang mikro, inframerah, cahaya tampak, ultraviolet, sinar-X, sinar gamma.'),
       Q('Gelombang elektromagnetik yang dimanfaatkan untuk memotret struktur tulang adalah …', ['inframerah', 'sinar-X', 'gelombang mikro', 'ultraviolet'], 1, 'Sinar-X menembus jaringan lunak tetapi diserap tulang, sehingga bayangan tulang tampak pada foto rontgen.', 1),
     ], { capstone: true, min: 6 }),
   ],

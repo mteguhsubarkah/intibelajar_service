@@ -17,16 +17,14 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Reaksi P memiliki Ea = 40 kJ/mol dan reaksi Q memiliki Ea = 90 kJ/mol pada suhu yang sama. Pernyataan yang tepat adalah …
+  prompt: Reaksi P memiliki Ea = 40 kJ/mol dan reaksi Q memiliki Ea = 90 kJ/mol pada suhu yang sama. Yang berlangsung lebih cepat adalah reaksi …
   options:
     - id: a
-      label: reaksi P tidak memerlukan tumbukan
+      label: keduanya sama
     - id: b
-      label: reaksi P berlangsung lebih cepat
+      label: P
     - id: c
-      label: reaksi Q berlangsung lebih cepat
-    - id: d
-      label: laju keduanya sama
+      label: Q
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +33,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - reaksi P berlangsung lebih cepat
+    - P
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.F.LAJU.TEORI_TUMBUKAN
   feedback:
     correct: Dengan Ea lebih rendah, lebih banyak partikel P yang memiliki energi cukup untuk bereaksi.
-    incorrect: Jawabannya reaksi P berlangsung lebih cepat. Dengan Ea lebih rendah, lebih banyak partikel P yang memiliki energi cukup untuk bereaksi.
+    incorrect: Jawabannya P. Dengan Ea lebih rendah, lebih banyak partikel P yang memiliki energi cukup untuk bereaksi.
 review:
   status: PROPOSED
   decision: D7

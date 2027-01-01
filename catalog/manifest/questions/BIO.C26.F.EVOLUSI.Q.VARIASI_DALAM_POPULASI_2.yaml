@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Variasi berikut yang dapat diwariskan adalah …
+  prompt: Di antara otot besar karena latihan, kulit gelap karena berjemur, bekas luka, dan golongan darah, variasi yang dapat diwariskan adalah …
   options:
     - id: a
       label: otot besar karena latihan

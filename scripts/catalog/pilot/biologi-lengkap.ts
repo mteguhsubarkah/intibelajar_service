@@ -15,7 +15,7 @@ export const BIOLOGI_LENGKAP: Record<string, Content> = {
     S('Makin rendah takson', ['Makin rendah tingkat takson, makin banyak persamaan ciri anggotanya tetapi makin sedikit jumlah anggotanya.', 'Spesies adalah kelompok yang anggotanya dapat kawin dan menghasilkan keturunan fertil.'], undefined, 'Kucing rumah dan harimau satu famili (Felidae), tetapi berbeda genus.'),
   ], [
     Q('Takson yang anggotanya paling banyak memiliki persamaan ciri adalah …', ['spesies', 'kingdom', 'kelas', 'famili'], 0, 'Spesies adalah takson terendah, sehingga anggotanya paling mirip satu sama lain.', 1),
-    Q('Urutan takson yang benar dari tinggi ke rendah adalah …', ['kelas – ordo – famili – genus', 'ordo – kelas – genus – famili', 'famili – ordo – kelas – genus', 'genus – famili – ordo – kelas'], 0, 'Ordo berada di bawah kelas, famili di bawah ordo, dan genus di bawah famili.', 1),
+    Q('Urutkan takson ini dari tingkat tertinggi ke terendah: genus, kelas, famili, ordo.', ['kelas – ordo – famili – genus', 'ordo – kelas – genus – famili', 'famili – ordo – kelas – genus', 'genus – famili – ordo – kelas'], 0, 'Ordo berada di bawah kelas, famili di bawah ordo, dan genus di bawah famili.', 1),
     Q('Kuda dan keledai dapat kawin dan menghasilkan bagal yang mandul. Hal ini menunjukkan kuda dan keledai …', ['berbeda spesies', 'satu spesies', 'berbeda kingdom', 'berbeda filum'], 0, 'Anggota satu spesies menghasilkan keturunan fertil; bagal yang mandul menunjukkan induknya berbeda spesies.'),
   ]),
   'BIO.C26.E.KLASIFIKASI:C2': K([
@@ -47,7 +47,7 @@ export const BIOLOGI_LENGKAP: Record<string, Content> = {
     S('Organik dan anorganik', ['Berdasarkan sifatnya, limbah dibagi menjadi **organik** (mudah terurai, seperti sisa makanan dan daun) dan **anorganik** (sulit terurai, seperti plastik, kaca, dan logam).', 'Berdasarkan wujudnya, ada limbah padat, cair, dan gas.']),
     S('Limbah B3', ['**Limbah B3** (bahan berbahaya dan beracun) bersifat mudah meledak, mudah terbakar, beracun, korosif, atau infeksius. Contohnya baterai bekas, oli bekas, lampu neon, dan limbah medis.', 'Limbah B3 tidak boleh dicampur dengan sampah biasa dan harus diserahkan ke pengelola khusus.'], undefined, 'Plastik dapat bertahan ratusan tahun dan pecah menjadi mikroplastik.'),
   ], [
-    Q('Yang termasuk limbah organik adalah …', ['kulit buah', 'botol kaca', 'kaleng minuman', 'kantong plastik'], 0, 'Kulit buah berasal dari makhluk hidup dan mudah diuraikan mikroorganisme.', 1),
+    Q('Di antara kaleng minuman, kantong plastik, kulit buah, dan botol kaca, yang termasuk limbah organik adalah …', ['kulit buah', 'botol kaca', 'kaleng minuman', 'kantong plastik'], 0, 'Kulit buah berasal dari makhluk hidup dan mudah diuraikan mikroorganisme.', 1),
     Q('Baterai bekas tergolong limbah B3 karena …', ['mengandung logam berat yang beracun', 'mudah terurai', 'berasal dari tumbuhan', 'tidak berbahaya'], 0, 'Merkuri, kadmium, atau timbal dalam baterai dapat mencemari tanah dan air.'),
     Q('Cara penanganan oli bekas bengkel yang tepat adalah …', ['dikumpulkan dan diserahkan ke pengelola limbah B3 berizin', 'dibuang ke selokan', 'dicampur sampah rumah tangga', 'dibakar di tempat terbuka'], 0, 'Oli bekas termasuk limbah B3 yang harus dikelola khusus agar tidak mencemari air dan tanah.'),
   ]),
@@ -66,7 +66,7 @@ export const BIOLOGI_LENGKAP: Record<string, Content> = {
   ], [
     Q('Jaringan yang menyebabkan batang tumbuhan dikotil bertambah besar adalah …', ['kambium', 'meristem apikal', 'epidermis', 'parenkim'], 0, 'Kambium membelah ke arah dalam membentuk xilem dan ke arah luar membentuk floem, sehingga batang membesar.'),
     Q('Fungsi floem adalah …', ['mengangkut hasil fotosintesis ke seluruh tubuh tumbuhan', 'mengangkut air dari akar', 'melindungi permukaan daun', 'memperkuat batang'], 0, 'Floem membawa gula hasil fotosintesis dari daun ke bagian yang membutuhkan.', 1),
-    Q('Ciri batang monokotil adalah …', ['berkas pengangkut tersebar dan tidak berkambium', 'berkas pengangkut melingkar dengan kambium', 'memiliki lingkaran tahun', 'tidak memiliki xilem'], 0, 'Pada monokotil berkas pengangkut tersebar dan tidak ada kambium, sehingga batangnya tidak membesar seperti dikotil.'),
+    Q('Di antara jagung, mangga, jambu, dan jati, yang berkas pengangkut batangnya tersebar dan tidak berkambium adalah …', ['jagung', 'mangga', 'jambu', 'jati'], 0, 'Jagung adalah monokotil: berkas pengangkutnya tersebar dan tidak ada kambium. Mangga, jambu, dan jati adalah dikotil.'),
   ]),
   'BIO.C26.F.TUMBUHAN:C2': K([
     S('Akar, batang, daun', ['**Akar** menyerap air dan mineral serta menambatkan tumbuhan. Rambut akar memperluas permukaan penyerapan.', '**Batang** menyangga tubuh dan menjadi jalur pengangkutan; **daun** adalah tempat utama fotosintesis dan penguapan.']),
@@ -97,7 +97,7 @@ export const BIOLOGI_LENGKAP: Record<string, Content> = {
     S('Fungsi rangka', ['Rangka manusia menegakkan tubuh, melindungi organ (tengkorak melindungi otak, rusuk melindungi jantung dan paru-paru), menjadi tempat melekat otot, dan tempat pembentukan sel darah di sumsum merah.', 'Rangka dibagi menjadi **rangka aksial** (tengkorak, tulang belakang, rusuk) dan **rangka apendikular** (anggota gerak beserta gelangnya).']),
     S('Jenis tulang', ['**Tulang rawan** (kartilago) lentur, misalnya di daun telinga dan ujung hidung. **Tulang keras** kaku karena mengandung kalsium fosfat.', 'Pembentukan tulang keras dari tulang rawan disebut **osifikasi**, yang memerlukan kalsium dan vitamin D.'], undefined, 'Tulang pipa (lengan, paha) bertambah panjang di cakram epifisis selama masa pertumbuhan.'),
   ], [
-    Q('Tulang yang termasuk rangka aksial adalah …', ['tulang belakang', 'tulang paha', 'tulang lengan atas', 'tulang betis'], 0, 'Rangka aksial adalah sumbu tubuh: tengkorak, tulang belakang, dan rusuk.', 1),
+    Q('Di antara tulang paha, tulang lengan atas, tulang betis, dan tulang belakang, yang termasuk rangka aksial adalah …', ['tulang belakang', 'tulang paha', 'tulang lengan atas', 'tulang betis'], 0, 'Rangka aksial adalah sumbu tubuh: tengkorak, tulang belakang, dan rusuk.', 1),
     Q('Sel darah merah dibentuk di …', ['sumsum merah tulang', 'tulang rawan', 'sendi', 'otot'], 0, 'Sumsum merah di tulang pipih dan ujung tulang pipa adalah tempat pembentukan sel darah.'),
     Q('Proses pembentukan tulang keras dari tulang rawan disebut …', ['osifikasi', 'fermentasi', 'fotosintesis', 'difusi'], 0, 'Pada osifikasi, osteoblas mengendapkan kalsium sehingga tulang rawan mengeras.', 1),
   ]),
@@ -130,7 +130,7 @@ export const BIOLOGI_LENGKAP: Record<string, Content> = {
     S('Dua lapis pertahanan', ['**Pertahanan nonspesifik** melawan semua jenis patogen tanpa membedakan. Lapis pertamanya: kulit, selaput lendir, rambut hidung, air mata, dan asam lambung.', 'Lapis keduanya: **fagositosis** oleh sel darah putih (neutrofil dan makrofag), **inflamasi** (peradangan), dan demam.']),
     S('Inflamasi', ['Saat jaringan terluka, sel melepas **histamin** yang melebarkan pembuluh darah. Daerah luka menjadi merah, hangat, bengkak, dan nyeri.', 'Aliran darah yang meningkat membawa lebih banyak fagosit ke tempat infeksi.'], undefined, 'Nanah adalah kumpulan sel darah putih yang mati bersama patogen dan sel rusak.'),
   ], [
-    Q('Contoh pertahanan tubuh lapis pertama adalah …', ['kulit dan selaput lendir', 'antibodi', 'sel T pembunuh', 'vaksin'], 0, 'Kulit dan selaput lendir menghalangi patogen masuk sebelum respons di dalam tubuh bekerja.', 1),
+    Q('Di antara sel T pembunuh, vaksin, kulit, dan antibodi, yang termasuk pertahanan tubuh lapis pertama adalah …', ['kulit', 'sel T pembunuh', 'vaksin', 'antibodi'], 0, 'Kulit dan selaput lendir menghalangi patogen masuk sebelum respons di dalam tubuh bekerja.', 1),
     Q('Sel darah putih yang menelan dan mencerna patogen disebut …', ['fagosit', 'trombosit', 'eritrosit', 'sel plasma'], 0, 'Fagosit, seperti neutrofil dan makrofag, menelan patogen melalui fagositosis.'),
     Q('Daerah luka yang meradang tampak merah dan hangat karena …', ['pembuluh darah melebar akibat histamin', 'sel darah merah rusak', 'tidak ada aliran darah', 'antibodi menempel di kulit'], 0, 'Pelebaran pembuluh membuat lebih banyak darah mengalir ke daerah luka, sehingga terasa hangat dan kemerahan.'),
   ]),
@@ -212,8 +212,8 @@ export const BIOLOGI_LENGKAP: Record<string, Content> = {
     S('Mutagen', ['Mutasi dapat terjadi secara spontan atau dipicu **mutagen**: fisik (sinar UV, sinar X, radiasi radioaktif), kimia (zat dalam asap rokok, pestisida tertentu), dan biologi (beberapa virus).', 'Paparan sinar UV berlebihan dapat merusak DNA sel kulit dan meningkatkan risiko kanker kulit.']),
     S('Merugikan dan menguntungkan', ['Sebagian besar mutasi netral atau merugikan, misalnya kanker dan penyakit genetik.', 'Namun mutasi juga menjadi sumber **variasi** bagi evolusi dan dimanfaatkan dalam pemuliaan, misalnya varietas tanaman unggul hasil iradiasi.'], undefined, 'Tabir surya mengurangi paparan UV yang dapat menyebabkan mutasi pada sel kulit.'),
   ], [
-    Q('Yang termasuk mutagen fisik adalah …', ['sinar ultraviolet', 'asap rokok', 'virus hepatitis B', 'pestisida'], 0, 'Sinar UV adalah radiasi, sehingga termasuk mutagen fisik; pilihan lain adalah mutagen kimia atau biologi.', 1),
+    Q('Di antara sinar ultraviolet, asap rokok, virus hepatitis B, dan pestisida, yang termasuk mutagen fisik adalah …', ['sinar ultraviolet (UV)', 'asap rokok', 'virus hepatitis B', 'pestisida'], 0, 'Sinar UV adalah radiasi, sehingga termasuk mutagen fisik; yang lain adalah mutagen kimia atau biologi.', 1),
     Q('Mutasi dianggap penting bagi evolusi karena …', ['menjadi sumber variasi genetik baru', 'selalu menguntungkan', 'tidak dapat diwariskan', 'menghentikan seleksi alam'], 0, 'Variasi baru dari mutasi menjadi bahan yang diseleksi oleh alam.'),
-    Q('Pemanfaatan mutasi yang menguntungkan bagi manusia adalah …', ['pembuatan varietas padi unggul melalui iradiasi', 'munculnya kanker kulit', 'munculnya sindrom Down', 'kebalnya bakteri terhadap antibiotik'], 0, 'Iradiasi terkendali menghasilkan mutan yang kemudian diseleksi, misalnya padi yang lebih cepat panen.'),
+    Q('Benih padi disinari sinar gamma untuk memicu mutasi, lalu mutan yang unggul dipilih menjadi varietas baru. Cara memicu mutasi ini disebut …', ['iradiasi', 'hibridisasi', 'kloning', 'kultur jaringan'], 0, 'Iradiasi terkendali menghasilkan mutan yang kemudian diseleksi, misalnya padi yang lebih cepat panen.'),
   ]),
 };

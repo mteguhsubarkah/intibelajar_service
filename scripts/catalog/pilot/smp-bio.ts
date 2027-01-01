@@ -21,7 +21,7 @@ export const SMP_BIO: Record<string, Content> = {
     S('Mengapa mengelompokkan?', ['Klasifikasi memudahkan kita mengenali dan mempelajari makhluk hidup yang sangat beragam.', 'Dasarnya persamaan dan perbedaan ciri, misalnya bertulang belakang atau tidak, berbunga atau tidak, bersel satu atau bersel banyak.'], [['dasar klasifikasi', 'persamaan dan perbedaan ciri']]),
     S('Lima kingdom', ['**Monera** (bakteri, tanpa membran inti), **Protista** (bersel satu bermembran inti, misalnya amoeba dan alga), **Fungi** (jamur), **Plantae** (tumbuhan berklorofil), **Animalia** (hewan).', 'Hewan dibagi menjadi vertebrata (ikan, amfibi, reptil, burung, mamalia) dan invertebrata.'], [['vertebrata', 'bertulang belakang']], 'Mulailah dari ciri yang paling membedakan, lalu ke ciri yang lebih rinci.'),
   ], [
-    Q('Hewan berikut yang termasuk vertebrata adalah …', ['cacing tanah', 'katak', 'ubur-ubur', 'kupu-kupu'], 1, 'Katak memiliki tulang belakang (amfibi). Hewan lain invertebrata.', 1),
+    Q('Di antara ubur-ubur, kupu-kupu, cacing tanah, dan katak, yang termasuk vertebrata adalah …', ['cacing tanah', 'katak', 'ubur-ubur', 'kupu-kupu'], 1, 'Katak memiliki tulang belakang (amfibi). Hewan lain invertebrata.', 1),
     Q('Kingdom yang anggotanya tidak memiliki membran inti adalah …', ['Monera', 'Protista', 'Fungi', 'Plantae'], 0, 'Monera (bakteri) bersifat prokariotik, tanpa membran inti.'),
     Q('Kelelawar dikelompokkan ke dalam mamalia, bukan burung, karena …', ['dapat terbang', 'menyusui anaknya dan berambut', 'hidup di gua', 'aktif pada malam hari'], 1, 'Menyusui dan berambut adalah ciri khas mamalia; kemampuan terbang bukan dasar pengelompokan.'),
   ], 4),
@@ -88,8 +88,8 @@ export const SMP_BIO: Record<string, Content> = {
     S('Perubahan iklim', ['Gas rumah kaca (CO₂, metana) dari pembakaran bahan bakar fosil dan penebangan hutan memerangkap panas, sehingga suhu rata-rata Bumi naik.', 'Dampaknya: cuaca ekstrem, es kutub mencair, dan permukaan laut naik. Tindakan: hemat energi, menanam pohon, mengurangi sampah plastik.'], [['gas rumah kaca utama', 'CO₂']], 'Kurangi, gunakan ulang, daur ulang (reduce, reuse, recycle).'),
   ], [
     Q('Gas utama penyebab efek rumah kaca dari kendaraan bermotor adalah …', ['oksigen', 'karbon dioksida', 'nitrogen', 'hidrogen'], 1, 'Pembakaran bensin menghasilkan karbon dioksida yang memerangkap panas di atmosfer.', 1),
-    Q('Dampak pemanasan global adalah …', ['permukaan laut naik', 'es kutub bertambah', 'suhu Bumi turun', 'hujan selalu merata'], 0, 'Es kutub yang mencair dan air laut yang memuai membuat permukaan laut naik.', 1),
-    Q('Tindakan siswa yang ikut mengurangi perubahan iklim adalah …', ['membakar sampah plastik', 'mematikan lampu yang tidak dipakai dan bersepeda ke sekolah', 'memakai kantong plastik sekali pakai', 'menebang pohon di halaman'], 1, 'Menghemat listrik dan bahan bakar mengurangi emisi karbon dioksida.'),
+    Q('Akibat pemanasan global, permukaan air laut naik, turun, atau tetap?', ['naik', 'turun', 'tetap'], 0, 'Es kutub yang mencair dan air laut yang memuai membuat permukaan laut naik.', 1),
+    Q('Di antara mematikan lampu yang tidak dipakai, memakai kantong plastik sekali pakai, menebang pohon, dan membakar sampah plastik, yang ikut mengurangi perubahan iklim adalah …', ['kantong plastik', 'mematikan lampu', 'menebang pohon', 'membakar sampah'], 1, 'Menghemat listrik mengurangi emisi karbon dioksida dari pembangkit.'),
   ], 4),
   'BIO.C26.D.EKOLOGI:JEJARING': K([
     S('Rantai makanan', ['Rantai makanan menunjukkan urutan makan-dimakan: padi → tikus → ular → elang.', 'Produsen berada di awal, diikuti konsumen I, konsumen II, dan seterusnya. Pengurai menguraikan organisme yang mati.'], [['padi → tikus → ular → elang', 'produsen → konsumen I → II → III']]),
@@ -106,7 +106,7 @@ export const SMP_BIO: Record<string, Content> = {
   ], [
     Q('Pembawa sifat keturunan yang terdapat pada kromosom disebut …', ['gen', 'sel darah', 'hormon', 'enzim'], 0, 'Gen adalah bagian DNA pada kromosom yang membawa sifat.', 1),
     Q('Jumlah kromosom pada sel tubuh manusia adalah …', ['23', '46', '48', '92'], 1, 'Sel tubuh manusia memiliki 23 pasang atau 46 kromosom.', 1),
-    Q('Contoh variasi yang terutama dipengaruhi lingkungan adalah …', ['golongan darah', 'warna mata', 'kulit menggelap karena sering terkena sinar Matahari', 'bentuk cuping telinga'], 2, 'Kulit menggelap karena paparan sinar Matahari, bukan karena gen yang berubah.'),
+    Q('Di antara bentuk cuping telinga, golongan darah, warna mata, dan warna kulit yang menggelap setelah sering berjemur, variasi yang disebabkan lingkungan adalah …', ['bentuk cuping telinga', 'golongan darah', 'warna kulit', 'warna mata'], 2, 'Kulit menggelap karena paparan sinar Matahari, bukan karena gen yang berubah.'),
   ], 4),
   'BIO.C26.D.GENETIKA:C2': K([
     S('Bioteknologi konvensional', ['Bioteknologi konvensional memanfaatkan mikroorganisme untuk menghasilkan produk.', 'Ragi (*Saccharomyces*) → tapai dan roti. *Rhizopus* → tempe. *Lactobacillus* → yoghurt. *Acetobacter xylinum* → nata de coco.'], [['Rhizopus', 'tempe'], ['Lactobacillus', 'yoghurt']]),
@@ -162,7 +162,7 @@ export const SMP_BIO: Record<string, Content> = {
     S('Tumbuh atau berkembang?', ['**Pertumbuhan**: bertambahnya ukuran (tinggi, berat, volume) yang tidak dapat kembali; dapat diukur dengan angka.', '**Perkembangan**: proses menuju kedewasaan, misalnya kemampuan berpikir bertambah atau bunga menjadi buah; tidak diukur dengan angka.'], [['pertumbuhan', 'kuantitatif (dapat diukur)'], ['perkembangan', 'kualitatif (menuju dewasa)']]),
     S('Contoh', ['Tinggi badan bertambah 5 cm → pertumbuhan. Anak mulai bisa berbicara atau tumbuhan mulai berbunga → perkembangan.', 'Pada tumbuhan, pertumbuhan memanjang terjadi di jaringan meristem pada ujung akar dan ujung batang.'], [['pertumbuhan memanjang tumbuhan', 'meristem ujung akar dan batang']], 'Bisa diukur dengan penggaris atau timbangan → pertumbuhan.'),
   ], [
-    Q('Contoh pertumbuhan adalah …', ['bayi mulai bisa berbicara', 'tinggi badan anak bertambah', 'tumbuhan mulai berbunga', 'remaja mengalami menstruasi'], 1, 'Tinggi badan dapat diukur dan bertambah, jadi termasuk pertumbuhan.', 1),
+    Q('Di antara bertambahnya panjang lengan, munculnya bunga, menstruasi, dan mulai bisa berbicara, yang termasuk pertumbuhan (bukan perkembangan) adalah …', ['munculnya bunga', 'panjang lengan', 'menstruasi', 'bisa berbicara'], 1, 'Panjang lengan dapat diukur dan bertambah, jadi termasuk pertumbuhan.', 1),
     Q('Perbedaan pertumbuhan dan perkembangan adalah …', ['pertumbuhan dapat diukur, sedangkan perkembangan adalah proses menuju kedewasaan', 'pertumbuhan tidak dapat diukur', 'perkembangan selalu menambah ukuran', 'keduanya sama saja'], 0, 'Pertumbuhan bersifat kuantitatif, perkembangan bersifat kualitatif.'),
     Q('Pertumbuhan memanjang pada tumbuhan terjadi di daerah …', ['meristem ujung akar dan batang', 'daun tua', 'kulit batang', 'akar serabut saja'], 0, 'Sel-sel meristem di ujung akar dan batang terus membelah.'),
   ], 4),
@@ -171,7 +171,7 @@ export const SMP_BIO: Record<string, Content> = {
     S('Faktor eksternal', ['Faktor dari luar: nutrisi, air, cahaya, suhu, dan kelembapan.', 'Kecambah di tempat gelap tumbuh lebih cepat tinggi tetapi kurus dan pucat (etiolasi), karena auksin tidak terurai oleh cahaya.'], [['etiolasi', 'gelap → cepat tinggi, pucat']], 'Cahaya justru menghambat pemanjangan batang, tetapi diperlukan untuk fotosintesis.'),
   ], [
     Q('Kecambah yang tumbuh di tempat gelap menjadi lebih tinggi tetapi pucat. Peristiwa ini disebut …', ['fotosintesis', 'etiolasi', 'fototropisme', 'metamorfosis'], 1, 'Tanpa cahaya, auksin tidak terurai sehingga batang memanjang cepat, tetapi daun pucat karena kurang klorofil.'),
-    Q('Contoh faktor internal pertumbuhan adalah …', ['cahaya', 'air', 'hormon', 'suhu'], 2, 'Hormon dihasilkan dari dalam tubuh; cahaya, air, dan suhu adalah faktor eksternal.', 1),
+    Q('Di antara hormon, suhu, cahaya, dan air, yang termasuk faktor internal pertumbuhan adalah …', ['cahaya', 'air', 'hormon', 'suhu'], 2, 'Hormon dihasilkan dari dalam tubuh; cahaya, air, dan suhu adalah faktor eksternal.', 1),
     Q('Anak yang kekurangan gizi dapat terhambat pertumbuhannya. Hal ini menunjukkan pengaruh faktor …', ['gen', 'nutrisi (eksternal)', 'hormon', 'umur'], 1, 'Nutrisi berasal dari makanan, yaitu faktor dari luar tubuh.', 1),
   ]),
   'BIO.C26.D.TUMBUH:DAURHIDUP': K([

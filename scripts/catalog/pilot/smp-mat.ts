@@ -22,7 +22,7 @@ export const SMP_MAT: Record<string, Content> = {
     S('Bilangan rasional', ['Bilangan **rasional** dapat ditulis a/b dengan a dan b bulat, b ≠ 0. Contoh: 3, −2, 0,5 = 1/2, 0,333… = 1/3.', 'Bilangan seperti √2 dan π **tidak rasional**: desimalnya tidak berakhir dan tidak berulang.', 'Untuk membandingkan, ubah ke bentuk yang sama. −3/4 = −0,75 lebih kecil dari −0,7 karena letaknya lebih jauh di kiri garis bilangan.'], [['bilangan rasional', 'a/b, dengan b ≠ 0']]),
     S('Estimasi', ['Estimasi berarti membulatkan dulu supaya hitungan cepat dan hasil akhir bisa dicek.', 'Contoh: 49,8 × 3,1 ≈ 50 × 3 = 150. Hasil tepatnya 154,38, dekat dengan estimasi, jadi masuk akal.'], [['estimasi', 'bulatkan, lalu hitung']], 'Bandingkan jawaban akhirmu dengan estimasi; kalau jauh berbeda, cek lagi hitungannya.'),
   ], [
-    Q('Bilangan berikut yang **bukan** bilangan rasional adalah …', ['0,25', '−7', '√2', '2/3'], 2, '√2 tidak dapat ditulis sebagai pecahan a/b; desimalnya tidak berakhir dan tidak berulang. Bilangan lain dapat ditulis a/b.', 1),
+    Q('Di antara −7, √2, 2/3, dan 0,25, yang **bukan** bilangan rasional adalah …', ['0,25', '−7', '√2', '2/3'], 2, '√2 tidak dapat ditulis sebagai pecahan a/b; desimalnya tidak berakhir dan tidak berulang. Bilangan lain dapat ditulis a/b.', 1),
     Q('Urutan bilangan −0,7; −3/4; 1/2; 0,45 dari yang terkecil adalah …', ['−3/4; −0,7; 0,45; 1/2', '−0,7; −3/4; 0,45; 1/2', '−3/4; −0,7; 1/2; 0,45', '0,45; 1/2; −0,7; −3/4'], 0, '−3/4 = −0,75 lebih kecil dari −0,7, dan 0,45 lebih kecil dari 1/2 = 0,5.'),
     Q('Ani membeli 3 buku seharga Rp19.800 per buku. Estimasi total harga yang paling masuk akal adalah …', ['sekitar Rp40.000', 'sekitar Rp60.000', 'sekitar Rp80.000', 'sekitar Rp6.000'], 1, 'Rp19.800 dibulatkan menjadi Rp20.000; 3 × Rp20.000 = Rp60.000.', 1),
   ], 4),
@@ -57,7 +57,7 @@ export const SMP_MAT: Record<string, Content> = {
   ], [
     Q('Harga 4 pensil Rp10.000. Harga 10 pensil yang sama adalah …', ['Rp20.000', 'Rp25.000', 'Rp40.000', 'Rp4.000'], 1, 'Harga satu pensil Rp2.500, jadi 10 pensil Rp25.000.', 1),
     Q('Sebuah mobil menghabiskan 6 liter bensin untuk menempuh 72 km. Untuk menempuh 120 km dibutuhkan … liter.', ['8', '9', '10', '12'], 2, '72 km : 6 L = 12 km per liter, lalu 120 : 12 = 10 liter.'),
-    Q('Pasangan besaran berikut yang merupakan perbandingan senilai adalah …', ['banyak pekerja dan lama pekerjaan selesai', 'kecepatan dan waktu tempuh untuk jarak yang sama', 'banyak barang dan total harga', 'banyak siswa dan jatah kue per siswa dari kue yang sama'], 2, 'Makin banyak barang, makin besar total harganya dengan perbandingan tetap. Pasangan lain berbalik nilai.', 1),
+    Q('Jika banyak barang yang dibeli menjadi 3 kali, total harganya juga menjadi 3 kali. Hubungan ini disebut perbandingan …', ['berbalik nilai', 'bertingkat', 'senilai', 'skala'], 2, 'Makin banyak barang, makin besar total harganya dengan perbandingan tetap, jadi senilai.', 1),
   ], 4),
   // Inti /coba (14 November 2026): soal peta ke sekolah menghasilkan waktu dalam jam desimal yang perlu diubah ke menit.
   'MAT.C26.D.RASIO:WAKTU': K([
@@ -132,7 +132,7 @@ export const SMP_MAT: Record<string, Content> = {
   ], [
     Q('Jika f(x) = 3x − 4, nilai f(5) adalah …', ['11', '19', '1', '−11'], 0, 'f(5) = 3 × 5 − 4 = 11.', 1),
     Q('Gradien garis yang melalui titik (1, 2) dan (4, 11) adalah …', ['3', '1/3', '9', '2'], 0, 'm = (11 − 2)/(4 − 1) = 9/3 = 3.'),
-    Q('Relasi berikut yang merupakan fungsi adalah …', ['{(1, a), (1, b), (2, c)}', '{(1, a), (2, a), (3, b)}', '{(2, a), (2, b), (3, c)}', '{(3, a), (3, b), (4, a)}'], 1, 'Setiap anggota domain (1, 2, 3) punya tepat satu pasangan. Pada pilihan lain ada anggota domain yang punya dua pasangan.'),
+    Q('Diketahui relasi P = {(2, a), (2, b), (3, c)}, Q = {(1, a), (2, a), (3, b)}, dan R = {(1, a), (1, b), (2, c)}. Yang merupakan fungsi adalah relasi …', ['P', 'Q', 'R', 'semuanya'], 1, 'Pada Q, setiap anggota domain (1, 2, 3) punya tepat satu pasangan. Pada P, 2 punya dua pasangan; pada R, 1 punya dua pasangan.'),
   ], 4),
   'MAT.C26.D.FUNGSI:C2': K([
     S('Dua persamaan, dua variabel', ['SPLDV terdiri dari dua persamaan linear dengan dua variabel, misalnya x + y = 10 dan x − y = 2.', 'Penyelesaiannya pasangan (x, y) yang memenuhi **kedua** persamaan sekaligus: (6, 4).'], [['SPLDV', 'a₁x + b₁y = c₁ dan a₂x + b₂y = c₂']]),
@@ -164,14 +164,14 @@ export const SMP_MAT: Record<string, Content> = {
     S('Tripel dan penerapan', ['Tripel Pythagoras yang sering dipakai: (3, 4, 5), (5, 12, 13), (8, 15, 17), dan kelipatannya.', 'Tangga 5 m bersandar dengan kaki 3 m dari dinding, maka tingginya √(25 − 9) = √16 = 4 m.'], [['sisi tegak', '√(c² − a²)']], 'Pastikan dulu mana sisi miringnya sebelum memasukkan angka ke rumus.'),
   ], [
     Q('Sebuah segitiga siku-siku memiliki sisi tegak 6 cm dan 8 cm. Panjang sisi miringnya adalah …', ['10 cm', '14 cm', '12 cm', '√28 cm'], 0, '√(6² + 8²) = √(36 + 64) = √100 = 10 cm.', 1),
-    Q('Tiga bilangan berikut yang dapat menjadi panjang sisi segitiga siku-siku adalah …', ['4, 5, 6', '6, 8, 12', '9, 12, 15', '5, 11, 12'], 2, '9² + 12² = 81 + 144 = 225 = 15². Pilihan lain tidak memenuhi a² + b² = c².'),
+    Q('Di antara (6, 8, 12), (9, 12, 15), (5, 11, 12), dan (4, 5, 6), yang dapat menjadi panjang sisi segitiga siku-siku adalah …', ['4, 5, 6', '6, 8, 12', '9, 12, 15', '5, 11, 12'], 2, '9² + 12² = 81 + 144 = 225 = 15². Pilihan lain tidak memenuhi a² + b² = c².'),
     Q('Tangga sepanjang 13 m bersandar pada dinding. Kaki tangga berjarak 5 m dari dinding. Tinggi ujung tangga dari lantai adalah …', ['8 m', '12 m', '18 m', '√194 m'], 1, 'Tangga adalah sisi miring: √(13² − 5²) = √(169 − 25) = √144 = 12 m.'),
   ]),
   'MAT.C26.D.GEOMETRI:KONGRUEN': K([
     S('Kongruen dan sebangun', ['**Kongruen**: bentuk dan ukurannya sama persis; sisi-sisi yang bersesuaian sama panjang.', '**Sebangun**: bentuknya sama, ukurannya boleh berbeda. Setiap bangun yang kongruen pasti sebangun, tetapi tidak sebaliknya.'], [['kongruen', 'sebangun dengan faktor skala 1']]),
     S('Syarat segitiga kongruen', ['Cukup salah satu syarat: **s-s-s** (tiga sisi), **s-sd-s** (dua sisi dan sudut yang diapitnya), atau **sd-s-sd** (dua sudut dan sisi di antaranya).'], [['syarat kongruen', 's-s-s, s-sd-s, sd-s-sd']], 'Tiga sudut yang sama saja hanya menjamin sebangun, belum kongruen.'),
   ], [
-    Q('Pernyataan berikut yang benar adalah …', ['setiap dua bangun yang sebangun pasti kongruen', 'setiap dua bangun yang kongruen pasti sebangun', 'dua persegi panjang selalu sebangun', 'dua segitiga dengan sudut-sudut sama pasti kongruen'], 1, 'Kongruen berarti bentuk dan ukuran sama, jadi pasti sebangun. Sebaliknya belum tentu.'),
+    Q('Dua ubin dari cetakan yang sama dapat ditumpuk hingga tepat berimpit. Hubungan kedua ubin itu disebut …', ['sebangun', 'kongruen', 'sejajar', 'tegak lurus'], 1, 'Tepat berimpit berarti bentuk dan ukurannya sama, jadi kongruen. Jika hanya bentuknya yang sama, kedua bangun disebut sebangun.'),
     Q('Dua segitiga memiliki tiga pasang sudut yang sama besar. Kedua segitiga itu pasti …', ['kongruen', 'sebangun', 'sama luas', 'sama keliling'], 1, 'Sudut-sudut yang sama menjamin bentuknya sama (sebangun), tetapi ukurannya bisa berbeda.'),
     Q('Pada segitiga ABC dan DEF diketahui AB = DE dan ∠B = ∠E. Agar kedua segitiga kongruen dengan syarat s-sd-s, harus diketahui juga …', ['BC = EF', 'AC = DF', '∠A = ∠D', '∠C = ∠F'], 0, 'Syarat s-sd-s memerlukan sudut yang diapit dua sisi. ∠B diapit oleh AB dan BC, jadi perlu BC = EF.', 3),
   ]),

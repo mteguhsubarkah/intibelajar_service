@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Hewan berikut yang termasuk vertebrata adalah …
+  prompt: Di antara ubur-ubur, kupu-kupu, cacing tanah, dan katak, yang termasuk vertebrata adalah …
   options:
     - id: a
       label: ubur-ubur

@@ -17,10 +17,10 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Yang termasuk mutagen fisik adalah …
+  prompt: Di antara sinar ultraviolet, asap rokok, virus hepatitis B, dan pestisida, yang termasuk mutagen fisik adalah …
   options:
     - id: a
-      label: sinar ultraviolet
+      label: sinar ultraviolet (UV)
     - id: b
       label: asap rokok
     - id: c
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - sinar ultraviolet
+    - sinar ultraviolet (UV)
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.F.MUTASI.PENYEBAB_DAN_DAMPAK_MUTASI
   feedback:
-    correct: Sinar UV adalah radiasi, sehingga termasuk mutagen fisik; pilihan lain adalah mutagen kimia atau biologi.
-    incorrect: Jawabannya sinar ultraviolet. Sinar UV adalah radiasi, sehingga termasuk mutagen fisik; pilihan lain adalah mutagen kimia atau biologi.
+    correct: Sinar UV adalah radiasi, sehingga termasuk mutagen fisik; yang lain adalah mutagen kimia atau biologi.
+    incorrect: Jawabannya sinar ultraviolet (UV). Sinar UV adalah radiasi, sehingga termasuk mutagen fisik; yang lain adalah mutagen kimia atau biologi.
 review:
   status: PROPOSED
   decision: D7

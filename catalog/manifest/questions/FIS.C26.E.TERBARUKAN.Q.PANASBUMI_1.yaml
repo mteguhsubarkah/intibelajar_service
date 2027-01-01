@@ -17,32 +17,30 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Kelebihan PLTP dibanding PLTS adalah …
+  prompt: Di antara PLTP (panas bumi) dan PLTS (surya), yang dapat menghasilkan listrik terus-menerus siang dan malam adalah …
   options:
     - id: a
-      label: tidak menghasilkan uap
+      label: PLTP (panas bumi)
     - id: b
-      label: dapat menghasilkan listrik terus-menerus, siang dan malam
+      label: PLTS (surya)
     - id: c
-      label: tidak memerlukan turbin
-    - id: d
-      label: dapat dibangun di mana saja
+      label: keduanya
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: b
+    optionId: a
   acceptedForms:
-    - dapat menghasilkan listrik terus-menerus, siang dan malam
+    - PLTP (panas bumi)
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.E.TERBARUKAN.PANAS_BUMI_DAN_BIOENERGI
   feedback:
     correct: Sumber panasnya berasal dari dalam Bumi dan tidak bergantung pada cahaya Matahari.
-    incorrect: Jawabannya dapat menghasilkan listrik terus-menerus, siang dan malam. Sumber panasnya berasal dari dalam Bumi dan tidak bergantung pada cahaya Matahari.
+    incorrect: Jawabannya PLTP (panas bumi). Sumber panasnya berasal dari dalam Bumi dan tidak bergantung pada cahaya Matahari.
 review:
   status: PROPOSED
   decision: D7

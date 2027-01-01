@@ -16,13 +16,13 @@ const BIODIVERSITAS: PilotTopic = {
     ], [
       Q('Bunga mawar berwarna merah, putih, dan kuning menunjukkan keanekaragaman tingkat …', ['gen', 'spesies', 'ekosistem', 'bioma'], 0, 'Semuanya mawar dari spesies yang sama; perbedaan warnanya berasal dari variasi gen.', 1),
       Q('Harimau, singa, dan kucing yang tergolong satu famili Felidae menunjukkan keanekaragaman tingkat …', ['gen', 'spesies', 'ekosistem', 'populasi'], 1, 'Ketiganya spesies berbeda dalam satu famili, jadi keanekaragaman tingkat spesies.', 1),
-      Q('Contoh keanekaragaman tingkat ekosistem adalah …', ['variasi warna kulit manusia', 'mangga harum manis dan mangga golek', 'hutan hujan tropis, padang rumput, dan terumbu karang', 'kelapa gading dan kelapa hijau'], 2, 'Yang dibandingkan adalah lingkungan utuh beserta makhluk hidupnya, yaitu ekosistem.'),
+      Q('Sebuah wilayah memiliki hutan hujan tropis, padang rumput, dan terumbu karang. Keanekaragaman hayati ini termasuk tingkat …', ['gen', 'spesies', 'ekosistem', 'populasi'], 2, 'Yang dibandingkan adalah lingkungan utuh beserta makhluk hidupnya, yaitu ekosistem.'),
     ], { min: 4 }),
     C('C2', 'Strategi konservasi', [
       S('In situ dan ex situ', ['**In situ**: perlindungan di habitat aslinya, misalnya taman nasional, cagar alam, suaka margasatwa.', '**Ex situ**: perlindungan di luar habitat asli, misalnya kebun raya, kebun binatang, bank biji, penangkaran.'], [['in situ', 'di habitat asli'], ['ex situ', 'di luar habitat asli']]),
       S('Contoh di Indonesia', ['Taman Nasional **Ujung Kulon** melindungi badak jawa; Taman Nasional **Komodo** melindungi komodo (hewan endemik NTT). Kebun Raya Bogor adalah konservasi ex situ.'], [['endemik', 'hanya ada di daerah tertentu']], 'Kata kunci "taman nasional" atau "cagar alam" ⇒ in situ.'),
     ], [
-      Q('Contoh konservasi in situ adalah …', ['Kebun Raya Bogor', 'Taman Nasional Ujung Kulon untuk badak jawa', 'Kebun Binatang Ragunan', 'bank biji tanaman pangan'], 1, 'Taman nasional melindungi badak jawa di habitat aslinya, jadi in situ. Pilihan lain di luar habitat asli.', 1),
+      Q('Di antara Kebun Raya Bogor, Taman Nasional Gunung Leuser, Kebun Binatang Ragunan, dan bank biji, tempat konservasi in situ adalah …', ['Kebun Raya Bogor', 'Gunung Leuser', 'Ragunan', 'bank biji'], 1, 'Taman Nasional Gunung Leuser melindungi orangutan sumatra di habitat aslinya, jadi in situ. Tempat lain berada di luar habitat asli.', 1),
       Q('Hewan endemik Indonesia yang dilindungi di habitat aslinya di Nusa Tenggara Timur adalah …', ['komodo', 'harimau benggala', 'panda raksasa', 'gajah afrika'], 0, 'Komodo hanya hidup secara alami di beberapa pulau di NTT dan dilindungi di Taman Nasional Komodo.', 1, 'KM'),
     ], { min: 4 }),
     C('IDENTIFIKASI', 'Kunci determinasi', [
@@ -66,7 +66,7 @@ const MIKROBA: PilotTopic = {
       S('Ciri jamur', ['Jamur **eukariotik**, **heterotrof** (tidak berklorofil), dinding selnya tersusun atas **kitin**. Tubuhnya berupa benang **hifa** yang membentuk **miselium**, kecuali ragi yang bersel satu.'], [['dinding sel jamur', 'kitin'], ['heterotrof', 'tidak membuat makanan sendiri']]),
       S('Peran jamur', ['*Saccharomyces cerevisiae* (ragi) → roti dan tapai. *Rhizopus* → tempe. Jamur merang dan tiram → bahan pangan. *Penicillium notatum* → antibiotik penisilin.', 'Merugikan: panu, kutu air, dan racun aflatoksin dari *Aspergillus flavus*.'], [['Rhizopus', 'tempe'], ['Saccharomyces', 'roti dan tapai']], 'Jamur ≠ tumbuhan: tidak berklorofil dan dinding selnya kitin, bukan selulosa.'),
     ], [
-      Q('Ragi (Saccharomyces cerevisiae) dimanfaatkan dalam pembuatan …', ['tempe', 'roti dan tapai', 'yoghurt', 'nata de coco'], 1, 'Ragi memfermentasi gula menjadi CO₂ dan alkohol: CO₂ mengembangkan roti, alkohol memberi rasa tapai.', 1),
+      Q('Di antara tempe, donat, yoghurt, dan nata de coco, yang dibuat dengan bantuan ragi (Saccharomyces cerevisiae) adalah …', ['tempe', 'donat', 'yoghurt', 'nata de coco'], 1, 'Ragi memfermentasi gula menjadi CO₂ yang mengembangkan adonan donat. Tempe memakai jamur Rhizopus; yoghurt dan nata de coco memakai bakteri.', 1),
       Q('Dinding sel jamur tersusun atas …', ['selulosa', 'peptidoglikan', 'kitin', 'pektin'], 2, 'Dinding sel jamur mengandung kitin. Selulosa pada tumbuhan, peptidoglikan pada bakteri.', 1),
       Q('Jamur bersifat heterotrof, artinya jamur …', ['dapat berfotosintesis', 'tidak dapat membuat makanan sendiri', 'hidup di tempat kering', 'berkembang biak secara seksual saja'], 1, 'Jamur tidak memiliki klorofil sehingga memperoleh makanan dari organisme lain atau sisa organik.', 1),
     ], { capstone: true, min: 5 }),
@@ -209,7 +209,7 @@ const BIOTEK: PilotTopic = {
       S('Manfaat', ['Tanaman **transgenik** tahan hama (misalnya jagung Bt) mengurangi penggunaan pestisida. Obat seperti insulin dan vaksin rekombinan menjadi lebih mudah diproduksi.'], [['transgenik', 'organisme dengan gen sisipan']]),
       S('Dampak dan etika', ['Kekhawatiran: gen sisipan **menyebar ke tumbuhan liar**, hama menjadi resisten, berkurangnya keanekaragaman varietas lokal, dan isu keamanan pangan.', 'Karena itu produk transgenik harus melalui uji keamanan hayati sebelum dilepas.'], [['risiko', 'penyebaran gen ke alam']], 'Evaluasi yang baik menimbang manfaat dan risiko, tidak hanya salah satunya.'),
     ], [
-      Q('Contoh penerapan bioteknologi modern adalah …', ['pembuatan tempe', 'pembuatan yoghurt', 'jagung transgenik tahan hama', 'pembuatan tapai'], 2, 'Tanaman transgenik dibuat dengan rekayasa genetika (bioteknologi modern). Tempe, yoghurt, dan tapai adalah bioteknologi konvensional.', 1),
+      Q('Di antara tempe, yoghurt, jagung transgenik tahan hama, dan tapai, yang dihasilkan dengan bioteknologi modern adalah …', ['tempe', 'yoghurt', 'jagung', 'tapai'], 2, 'Tanaman transgenik dibuat dengan rekayasa genetika (bioteknologi modern). Tempe, yoghurt, dan tapai adalah bioteknologi konvensional.', 1),
       Q('Kekhawatiran utama penanaman tanaman transgenik di alam terbuka adalah …', ['tanaman menjadi lebih kecil', 'gen sisipan dapat menyebar ke tumbuhan liar dan mengganggu ekosistem', 'tanaman tidak dapat berfotosintesis', 'hasil panen pasti menurun'], 1, 'Penyerbukan silang dapat memindahkan gen sisipan ke kerabat liar dengan dampak yang sulit dikendalikan.', 2, 'SNBT'),
     ], { capstone: true, min: 5 }),
   ],

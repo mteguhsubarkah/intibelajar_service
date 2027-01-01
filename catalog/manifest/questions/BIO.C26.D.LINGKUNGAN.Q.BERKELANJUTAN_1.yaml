@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Contoh tindakan **reduce** adalah …
+  prompt: Membawa botol minum sendiri agar tidak membeli air kemasan mencegah sampah muncul sejak awal. Dalam prinsip 3R, tindakan ini disebut …
   options:
     - id: a
-      label: mengubah botol bekas menjadi pot tanaman
+      label: reuse
     - id: b
-      label: menjual kardus bekas ke pengepul untuk didaur ulang
+      label: recycle
     - id: c
-      label: membakar sampah plastik di halaman
+      label: pengomposan
     - id: d
-      label: membawa botol minum sendiri agar tidak membeli air kemasan
+      label: reduce
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: d
   acceptedForms:
-    - membawa botol minum sendiri agar tidak membeli air kemasan
+    - reduce
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.D.LINGKUNGAN.GAYA_HIDUP_BERKELANJUTAN
   feedback:
-    correct: Reduce berarti mencegah sampah muncul. Pot dari botol adalah reuse, kardus ke pengepul adalah recycle.
-    incorrect: Jawabannya membawa botol minum sendiri agar tidak membeli air kemasan. Reduce berarti mencegah sampah muncul. Pot dari botol adalah reuse, kardus ke pengepul adalah recycle.
+    correct: Reduce berarti mencegah sampah muncul. Memakai lagi barang bekas adalah reuse, mengolahnya menjadi bahan baru adalah recycle.
+    incorrect: Jawabannya reduce. Reduce berarti mencegah sampah muncul. Memakai lagi barang bekas adalah reuse, mengolahnya menjadi bahan baru adalah recycle.
 review:
   status: PROPOSED
   decision: D7

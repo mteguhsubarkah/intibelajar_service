@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pernyataan yang benar tentang partikel zat padat adalah …
+  prompt: Partikel suatu zat tersusun rapat dan hanya bergetar di tempatnya. Wujud zat itu adalah …
   options:
     - id: a
-      label: tersusun rapat dan hanya bergetar di tempatnya
+      label: padat
     - id: b
-      label: bergerak bebas ke segala arah
+      label: cair
     - id: c
-      label: berjauhan satu sama lain
+      label: gas
     - id: d
-      label: tidak memiliki gaya tarik
+      label: plasma
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - tersusun rapat dan hanya bergetar di tempatnya
+    - padat
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.D.PARTIKEL.WUJUD_ZAT_DAN_SUSUNAN_PARTIKEL
   feedback:
     correct: Gaya tarik yang kuat menahan partikel padat di posisinya, sehingga partikel hanya bergetar.
-    incorrect: Jawabannya tersusun rapat dan hanya bergetar di tempatnya. Gaya tarik yang kuat menahan partikel padat di posisinya, sehingga partikel hanya bergetar.
+    incorrect: Jawabannya padat. Gaya tarik yang kuat menahan partikel padat di posisinya, sehingga partikel hanya bergetar.
 review:
   status: PROPOSED
   decision: D7

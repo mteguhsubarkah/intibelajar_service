@@ -13,7 +13,7 @@ export const SMP_FIS: Record<string, Content> = {
     S('Besaran pokok dan turunan', ['Besaran pokok punya satuan SI dasar: panjang (meter), massa (kilogram), waktu (sekon), suhu (kelvin), kuat arus (ampere), jumlah zat (mol), intensitas cahaya (kandela).', 'Besaran turunan disusun dari besaran pokok, misalnya luas (m²), kecepatan (m/s), dan massa jenis (kg/m³).'], [['kecepatan', 'm/s'], ['massa jenis', 'kg/m³']]),
     S('Konversi satuan', ['Pada tangga satuan km–hm–dam–m–dm–cm–mm, turun satu anak tangga berarti dikali 10.', 'Contoh: 2,5 km = 2.500 m; 72 km/jam = 72.000 m : 3.600 s = 20 m/s.', 'Volume: 1 L = 1.000 mL, dan 1 mL sama dengan 1 cm³. Jadi air 20 mL bervolume 20 cm³.'], [['km/jam → m/s', 'bagi 3,6'], ['volume', '1 mL = 1 cm³']], 'Tuliskan satuan di setiap langkah supaya kesalahan konversi cepat terlihat.'),
   ], [
-    Q('Kelompok besaran berikut yang semuanya besaran pokok adalah …', ['panjang, massa, waktu', 'panjang, luas, volume', 'massa, berat, gaya', 'suhu, kecepatan, waktu'], 0, 'Luas, volume, berat, gaya, dan kecepatan adalah besaran turunan.', 1),
+    Q('Di antara panjang, luas, volume, dan gaya, yang termasuk besaran pokok adalah …', ['panjang', 'luas', 'volume', 'gaya'], 0, 'Panjang adalah besaran pokok. Luas, volume, dan gaya adalah besaran turunan.', 1),
     Q('Satuan SI untuk massa jenis adalah …', ['kg/m³', 'g/cm', 'N/m²', 'kg·m'], 0, 'Massa jenis = massa : volume, jadi satuannya kg/m³.', 1),
     Q('Kecepatan 54 km/jam sama dengan …', ['15 m/s', '5,4 m/s', '150 m/s', '30 m/s'], 0, '54 : 3,6 = 15 m/s.'),
   ], 4),
@@ -123,7 +123,7 @@ export const SMP_FIS: Record<string, Content> = {
   ], [
     Q('Sebuah bandul bergetar 30 kali dalam 15 sekon. Frekuensinya adalah …', ['2 Hz', '0,5 Hz', '45 Hz', '15 Hz'], 0, 'f = 30 : 15 = 2 Hz. Periodenya 0,5 s.', 1),
     Q('Gelombang dengan panjang gelombang 2 m dan frekuensi 5 Hz memiliki cepat rambat …', ['10 m/s', '2,5 m/s', '0,4 m/s', '7 m/s'], 0, 'v = λ × f = 2 × 5 = 10 m/s.', 1),
-    Q('Contoh gelombang longitudinal adalah …', ['gelombang bunyi di udara', 'gelombang pada tali yang digoyangkan', 'gelombang cahaya', 'riak pada permukaan air'], 0, 'Bunyi merambat sebagai rapatan dan renggangan yang searah dengan arah rambatnya.'),
+    Q('Di antara gelombang pada tali, gelombang cahaya, riak permukaan air, dan gelombang bunyi di udara, yang termasuk gelombang longitudinal adalah …', ['bunyi', 'tali', 'cahaya', 'air'], 0, 'Bunyi merambat sebagai rapatan dan renggangan yang searah dengan arah rambatnya.'),
   ]),
   'FIS.C26.D.GELOMBANG:BUNYI': K([
     S('Bunyi', ['Bunyi adalah gelombang longitudinal yang memerlukan medium, sehingga tidak dapat merambat di ruang hampa.', 'Tinggi nada ditentukan frekuensi; kuat bunyi ditentukan amplitudo. Telinga manusia mendengar 20–20.000 Hz (audiosonik); di bawahnya infrasonik, di atasnya ultrasonik.'], [['audiosonik', '20 – 20.000 Hz']]),
@@ -196,7 +196,7 @@ export const SMP_FIS: Record<string, Content> = {
     S('Pembangkit listrik dan perubahan energinya', ['PLTS: energi cahaya → energi listrik (sel surya). PLTB: energi kinetik angin → energi listrik. PLTA: energi potensial air → energi kinetik → energi listrik. PLTP: panas bumi → uap → energi listrik.', 'Kecuali PLTS, pembangkit itu memutar generator: kumparan dan magnet mengubah energi gerak menjadi energi listrik.'], [['PLTA', 'potensial → kinetik → listrik'], ['PLTS', 'cahaya → listrik']], 'Pilih sumber energi sesuai kondisi daerah: sungai deras untuk mikrohidro, sinar matahari melimpah untuk PLTS.'),
   ], [
     Q('Perubahan energi pada pembangkit listrik tenaga air (PLTA) yang benar adalah …', ['energi potensial → energi kinetik → energi listrik', 'energi kimia → energi panas → energi listrik', 'energi cahaya → energi listrik', 'energi panas → energi potensial → energi listrik'], 0, 'Air di bendungan menyimpan energi potensial, berubah menjadi energi kinetik saat mengalir, lalu memutar turbin dan generator menjadi energi listrik.', 1),
-    Q('Sumber energi berikut yang tidak dapat diperbarui adalah …', ['angin', 'cahaya matahari', 'batu bara', 'biomassa'], 2, 'Batu bara adalah bahan bakar fosil yang terbentuk jutaan tahun, jadi tidak dapat diperbarui.', 1),
+    Q('Di antara angin, cahaya matahari, batu bara, dan biomassa, sumber energi yang tidak dapat diperbarui adalah …', ['angin', 'cahaya matahari', 'batu bara', 'biomassa'], 2, 'Batu bara adalah bahan bakar fosil yang terbentuk jutaan tahun, jadi tidak dapat diperbarui.', 1),
     { ...Q('Sebuah panel surya menghasilkan daya 100 W selama 5 jam. Energi itu cukup untuk menyalakan sebuah lampu 10 W selama …', ['5 jam', '10 jam', '50 jam', '500 jam'], 2, 'Energi = 100 W × 5 jam = 500 Wh. Lampu 10 W menyala 500 : 10 = 50 jam.'), also: ['DAYA'] },
   ]),
   // ---------- Bumi dan tata surya ----------
@@ -255,7 +255,7 @@ export const SMP_FIS: Record<string, Content> = {
   ], [
     Q('Titik di permukaan Bumi yang tepat berada di atas sumber gempa disebut …', ['hiposentrum', 'episentrum', 'magma', 'palung'], 1, 'Hiposentrum adalah sumber gempa di dalam Bumi; episentrum berada tepat di atasnya.', 1),
     Q('Gempa yang paling mungkin memicu tsunami adalah gempa …', ['di dasar laut yang menggeser dasar laut secara vertikal', 'di daerah pegunungan', 'akibat ledakan kecil', 'di gurun pasir'], 0, 'Pergeseran vertikal dasar laut mendorong kolom air di atasnya dan membentuk gelombang besar.'),
-    Q('Manfaat gunung api bagi manusia adalah …', ['tanah yang subur dan energi panas bumi', 'menghentikan gempa', 'mencegah tsunami', 'menurunkan suhu Bumi'], 0, 'Abu vulkanik menyuburkan tanah, dan panas dari magma dapat dimanfaatkan sebagai energi panas bumi.', 1),
+    Q('Abu letusan gunung api mengandung banyak mineral. Dalam jangka panjang, tanah di sekitarnya menjadi …', ['subur', 'tandus', 'asin', 'kedap air'], 0, 'Mineral dari abu vulkanik menyuburkan tanah, sehingga banyak lahan pertanian berada di sekitar gunung api.', 1),
   ]),
   'FIS.C26.D.KEBUMIAN:MITIGASI': K([
     S('Sebelum dan saat bencana', ['Mitigasi adalah upaya mengurangi risiko bencana.', 'Sebelum bencana: kenali jalur evakuasi, siapkan tas siaga, dan bangun rumah tahan gempa. Saat gempa: merunduk, berlindung di bawah meja, dan berpegangan; jauhi kaca.'], [['saat gempa', 'merunduk, berlindung, berpegangan']]),
@@ -263,6 +263,6 @@ export const SMP_FIS: Record<string, Content> = {
   ], [
     Q('Saat terjadi gempa di dalam kelas, tindakan yang paling tepat adalah …', ['berlari keluar sambil berdesakan di tangga', 'berlindung di bawah meja sambil melindungi kepala', 'berdiri di dekat jendela kaca', 'menyalakan kompor'], 1, 'Berlindung di bawah meja melindungi kepala dari benda yang jatuh; berdesakan dan dekat kaca berbahaya.', 1),
     Q('Di pantai terasa gempa kuat, lalu air laut tiba-tiba surut. Tindakan yang tepat adalah …', ['mendekati pantai untuk melihat', 'segera evakuasi ke tempat tinggi', 'menunggu sirene berbunyi', 'memotret air laut'], 1, 'Air laut yang surut tiba-tiba adalah tanda alami tsunami; jangan menunggu peringatan lain.', 1),
-    Q('Contoh mitigasi bencana gempa yang dilakukan sebelum bencana terjadi adalah …', ['membangun rumah tahan gempa', 'menolong korban', 'mendirikan tenda pengungsian', 'membagikan makanan'], 0, 'Mitigasi bertujuan mengurangi risiko sebelum bencana; pilihan lain dilakukan sesudah bencana.'),
+    Q('Di antara membangun rumah tahan gempa, menolong korban, mendirikan tenda pengungsian, dan membagikan makanan, yang dilakukan sebelum gempa terjadi adalah …', ['rumah tahan gempa', 'menolong korban', 'tenda pengungsian', 'membagikan makanan'], 0, 'Membangun rumah tahan gempa mengurangi risiko sebelum bencana; tindakan lain dilakukan sesudah bencana.'),
   ]),
 };

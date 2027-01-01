@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Contoh faktor internal pertumbuhan adalah …
+  prompt: Di antara hormon, suhu, cahaya, dan air, yang termasuk faktor internal pertumbuhan adalah …
   options:
     - id: a
       label: hormon

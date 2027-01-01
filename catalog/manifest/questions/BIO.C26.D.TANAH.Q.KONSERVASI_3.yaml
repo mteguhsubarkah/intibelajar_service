@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Tindakan yang paling menjaga kesuburan tanah dalam jangka panjang adalah …
+  prompt: Di antara menggilir jenis tanaman, memberi pupuk kimia sebanyak-banyaknya, membakar sisa panen, dan menanam satu jenis tanaman terus-menerus, yang menjaga kesuburan tanah dalam jangka panjang adalah …
   options:
     - id: a
-      label: menggilir jenis tanaman dan memberi kompos
+      label: menggilir tanaman
     - id: b
-      label: memberi pupuk kimia sebanyak-banyaknya setiap musim
+      label: pupuk kimia
     - id: c
-      label: membakar sisa panen di lahan
+      label: membakar sisa panen
     - id: d
-      label: menanam satu jenis tanaman terus-menerus
+      label: satu jenis tanaman
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - menggilir jenis tanaman dan memberi kompos
+    - menggilir tanaman
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.D.TANAH.KERUSAKAN_DAN_KONSERVASI_TANAH
   feedback:
-    correct: Rotasi tanaman dan kompos mengembalikan hara dan memperbaiki struktur tanah; pupuk kimia berlebihan dan pembakaran merusaknya.
-    incorrect: Jawabannya menggilir jenis tanaman dan memberi kompos. Rotasi tanaman dan kompos mengembalikan hara dan memperbaiki struktur tanah; pupuk kimia berlebihan dan pembakaran merusaknya.
+    correct: Menggilir tanaman menjaga hara dan struktur tanah; pupuk kimia berlebihan dan pembakaran merusaknya.
+    incorrect: Jawabannya menggilir tanaman. Menggilir tanaman menjaga hara dan struktur tanah; pupuk kimia berlebihan dan pembakaran merusaknya.
 review:
   status: PROPOSED
   decision: D7

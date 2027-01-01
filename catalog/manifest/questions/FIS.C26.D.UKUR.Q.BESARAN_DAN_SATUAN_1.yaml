@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Kelompok besaran berikut yang semuanya besaran pokok adalah …
+  prompt: Di antara panjang, luas, volume, dan gaya, yang termasuk besaran pokok adalah …
   options:
     - id: a
-      label: massa, berat, gaya
+      label: volume
     - id: b
-      label: suhu, kecepatan, waktu
+      label: gaya
     - id: c
-      label: panjang, massa, waktu
+      label: panjang
     - id: d
-      label: panjang, luas, volume
+      label: luas
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - panjang, massa, waktu
+    - panjang
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.D.UKUR.BESARAN_DAN_SATUAN
   feedback:
-    correct: Luas, volume, berat, gaya, dan kecepatan adalah besaran turunan.
-    incorrect: Jawabannya panjang, massa, waktu. Luas, volume, berat, gaya, dan kecepatan adalah besaran turunan.
+    correct: Panjang adalah besaran pokok. Luas, volume, dan gaya adalah besaran turunan.
+    incorrect: Jawabannya panjang. Panjang adalah besaran pokok. Luas, volume, dan gaya adalah besaran turunan.
 review:
   status: PROPOSED
   decision: D7

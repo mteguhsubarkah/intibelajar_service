@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pernyataan berikut yang benar adalah …
+  prompt: Dua ubin dari cetakan yang sama dapat ditumpuk hingga tepat berimpit. Hubungan kedua ubin itu disebut …
   options:
     - id: a
-      label: setiap dua bangun yang kongruen pasti sebangun
+      label: kongruen
     - id: b
-      label: dua persegi panjang selalu sebangun
+      label: sejajar
     - id: c
-      label: dua segitiga dengan sudut-sudut sama pasti kongruen
+      label: tegak lurus
     - id: d
-      label: setiap dua bangun yang sebangun pasti kongruen
+      label: sebangun
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - setiap dua bangun yang kongruen pasti sebangun
+    - kongruen
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.GEOMETRI.KONGRUEN_DAN_SEBANGUN
   feedback:
-    correct: Kongruen berarti bentuk dan ukuran sama, jadi pasti sebangun. Sebaliknya belum tentu.
-    incorrect: Jawabannya setiap dua bangun yang kongruen pasti sebangun. Kongruen berarti bentuk dan ukuran sama, jadi pasti sebangun. Sebaliknya belum tentu.
+    correct: Tepat berimpit berarti bentuk dan ukurannya sama, jadi kongruen. Jika hanya bentuknya yang sama, kedua bangun disebut sebangun.
+    incorrect: Jawabannya kongruen. Tepat berimpit berarti bentuk dan ukurannya sama, jadi kongruen. Jika hanya bentuknya yang sama, kedua bangun disebut sebangun.
 review:
   status: PROPOSED
   decision: D7

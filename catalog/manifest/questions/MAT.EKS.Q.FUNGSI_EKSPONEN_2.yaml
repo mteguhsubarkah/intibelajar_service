@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Fungsi manakah yang menggambarkan peluruhan?
+  prompt: Di antara f(x) = 5 · (1,2)ˣ, g(x) = 5 · (0,8)ˣ, h(x) = 0,8 · 5ˣ, dan k(x) = 2ˣ + 5, yang menggambarkan peluruhan adalah fungsi …
   options:
     - id: a
-      label: f(x) = 5 · (1,2)ˣ
+      label: f
     - id: b
-      label: f(x) = 5 · (0,8)ˣ
+      label: g
     - id: c
-      label: f(x) = 0,8 · 5ˣ
+      label: h
     - id: d
-      label: f(x) = 2ˣ + 5
+      label: k
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - f(x) = 5 · (0,8)ˣ
+    - g
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.EKS.FUNGSI_EKSPONEN
   feedback:
-    correct: Peluruhan terjadi bila basis pangkatnya di antara 0 dan 1. Hanya 5 · (0,8)ˣ yang basisnya 0,8.
-    incorrect: Jawabannya f(x) = 5 · (0,8)ˣ. Peluruhan terjadi bila basis pangkatnya di antara 0 dan 1. Hanya 5 · (0,8)ˣ yang basisnya 0,8.
+    correct: Peluruhan terjadi bila basis pangkatnya di antara 0 dan 1. Hanya g(x) = 5 · (0,8)ˣ yang basisnya 0,8.
+    incorrect: Jawabannya g. Peluruhan terjadi bila basis pangkatnya di antara 0 dan 1. Hanya g(x) = 5 · (0,8)ˣ yang basisnya 0,8.
 review:
   status: PROPOSED
   decision: D7

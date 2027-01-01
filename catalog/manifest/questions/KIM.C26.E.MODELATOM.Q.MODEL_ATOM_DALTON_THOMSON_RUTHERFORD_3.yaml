@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Kelemahan model atom Dalton adalah …
+  prompt: Dalton menganggap atom tidak dapat dibagi lagi. Anggapan ini gugur setelah Thomson menemukan partikel bermuatan negatif di dalam atom, yaitu …
   options:
     - id: a
-      label: tidak menjelaskan bahwa atom penyusun unsur
+      label: proton
     - id: b
-      label: menganggap atom sebagian besar ruang kosong
+      label: neutron
     - id: c
-      label: menganggap elektron berada di kulit
+      label: inti atom
     - id: d
-      label: tidak dapat menjelaskan adanya elektron dan sifat listrik atom
+      label: elektron
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: d
   acceptedForms:
-    - tidak dapat menjelaskan adanya elektron dan sifat listrik atom
+    - elektron
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.E.MODELATOM.MODEL_ATOM_DALTON_THOMSON_RUTHERFORD
   feedback:
     correct: Dalton menganggap atom tidak bisa dibagi, padahal kemudian ditemukan elektron, proton, dan neutron.
-    incorrect: Jawabannya tidak dapat menjelaskan adanya elektron dan sifat listrik atom. Dalton menganggap atom tidak bisa dibagi, padahal kemudian ditemukan elektron, proton, dan neutron.
+    incorrect: Jawabannya elektron. Dalton menganggap atom tidak bisa dibagi, padahal kemudian ditemukan elektron, proton, dan neutron.
 review:
   status: PROPOSED
   decision: D7

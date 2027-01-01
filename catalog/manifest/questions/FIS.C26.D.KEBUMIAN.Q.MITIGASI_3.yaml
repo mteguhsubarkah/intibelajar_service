@@ -17,14 +17,14 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Contoh mitigasi bencana gempa yang dilakukan sebelum bencana terjadi adalah …
+  prompt: Di antara membangun rumah tahan gempa, menolong korban, mendirikan tenda pengungsian, dan membagikan makanan, yang dilakukan sebelum gempa terjadi adalah …
   options:
     - id: a
-      label: membangun rumah tahan gempa
+      label: rumah tahan gempa
     - id: b
       label: menolong korban
     - id: c
-      label: mendirikan tenda pengungsian
+      label: tenda pengungsian
     - id: d
       label: membagikan makanan
   hints: []
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - membangun rumah tahan gempa
+    - rumah tahan gempa
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.D.KEBUMIAN.MITIGASI_BENCANA_GEOLOGI
   feedback:
-    correct: Mitigasi bertujuan mengurangi risiko sebelum bencana; pilihan lain dilakukan sesudah bencana.
-    incorrect: Jawabannya membangun rumah tahan gempa. Mitigasi bertujuan mengurangi risiko sebelum bencana; pilihan lain dilakukan sesudah bencana.
+    correct: Membangun rumah tahan gempa mengurangi risiko sebelum bencana; tindakan lain dilakukan sesudah bencana.
+    incorrect: Jawabannya rumah tahan gempa. Membangun rumah tahan gempa mengurangi risiko sebelum bencana; tindakan lain dilakukan sesudah bencana.
 review:
   status: PROPOSED
   decision: D7

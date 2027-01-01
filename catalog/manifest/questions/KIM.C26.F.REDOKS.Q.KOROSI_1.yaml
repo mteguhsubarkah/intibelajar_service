@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Paku yang paling cepat berkarat adalah paku yang diletakkan di …
+  prompt: Empat paku disimpan dalam minyak goreng, udara kering, air matang yang ditutup minyak, dan air garam terbuka. Paku yang paling cepat berkarat ada di dalam …
   options:
     - id: a
       label: minyak goreng
     - id: b
-      label: udara kering dalam wadah tertutup berisi kapur tohor
+      label: udara kering
     - id: c
-      label: air yang sudah dididihkan dan ditutup minyak
+      label: air matang
     - id: d
-      label: air garam terbuka
+      label: air garam
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: d
   acceptedForms:
-    - air garam terbuka
+    - air garam
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.F.REDOKS.KOROSI_DAN_PENCEGAHANNYA
   feedback:
     correct: Air garam menyediakan air, oksigen, dan ion yang mempercepat korosi.
-    incorrect: Jawabannya air garam terbuka. Air garam menyediakan air, oksigen, dan ion yang mempercepat korosi.
+    incorrect: Jawabannya air garam. Air garam menyediakan air, oksigen, dan ion yang mempercepat korosi.
 review:
   status: PROPOSED
   decision: D7

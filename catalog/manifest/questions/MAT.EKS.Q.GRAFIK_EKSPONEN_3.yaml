@@ -17,16 +17,14 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pernyataan yang benar tentang grafik y = (1/2)ˣ adalah …
+  prompt: Dari kiri ke kanan, grafik y = (1/2)ˣ naik, turun, atau mendatar?
   options:
     - id: a
-      label: naik dari kiri ke kanan
+      label: naik
     - id: b
-      label: turun dari kiri ke kanan
+      label: turun
     - id: c
-      label: berupa garis lurus
-    - id: d
-      label: memotong sumbu x di (1, 0)
+      label: mendatar
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +33,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - turun dari kiri ke kanan
+    - turun
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.EKS.GRAFIK_FUNGSI_EKSPONEN
   feedback:
     correct: Basis 1/2 berada di antara 0 dan 1, jadi grafiknya turun. Grafik eksponen tidak pernah memotong sumbu x.
-    incorrect: Jawabannya turun dari kiri ke kanan. Basis 1/2 berada di antara 0 dan 1, jadi grafiknya turun. Grafik eksponen tidak pernah memotong sumbu x.
+    incorrect: Jawabannya turun. Basis 1/2 berada di antara 0 dan 1, jadi grafiknya turun. Grafik eksponen tidak pernah memotong sumbu x.
 review:
   status: PROPOSED
   decision: D7

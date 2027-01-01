@@ -17,16 +17,14 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Histogram pendapatan warga menceng ke kanan (ekor panjang di sebelah kanan). Pernyataan yang paling tepat adalah …
+  prompt: Histogram nilai ujian menceng ke kiri (ekor panjang di sebelah kiri). Di antara rata-rata dan median, yang lebih besar adalah …
   options:
     - id: a
-      label: rata-rata lebih kecil dari median
+      label: rata-rata (mean)
     - id: b
-      label: rata-rata lebih besar dari median
+      label: median
     - id: c
-      label: rata-rata sama dengan median
-    - id: d
-      label: modus lebih besar dari rata-rata
+      label: keduanya sama
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +33,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - rata-rata lebih besar dari median
+    - median
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.STP.HISTOGRAM_DAN_DOT_PLOT
   feedback:
-    correct: Beberapa nilai sangat besar di ekor kanan menarik rata-rata ke atas, sehingga rata-rata > median.
-    incorrect: Jawabannya rata-rata lebih besar dari median. Beberapa nilai sangat besar di ekor kanan menarik rata-rata ke atas, sehingga rata-rata > median.
+    correct: Beberapa nilai sangat kecil di ekor kiri menarik rata-rata ke bawah, sehingga median > rata-rata.
+    incorrect: Jawabannya median. Beberapa nilai sangat kecil di ekor kiri menarik rata-rata ke bawah, sehingga median > rata-rata.
 review:
   status: PROPOSED
   decision: D7

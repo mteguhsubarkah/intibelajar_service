@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Bilangan berikut yang **bukan** bilangan rasional adalah …
+  prompt: Di antara −7, √2, 2/3, dan 0,25, yang **bukan** bilangan rasional adalah …
   options:
     - id: a
       label: −7

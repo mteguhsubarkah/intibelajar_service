@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Tindakan berikut yang termasuk mitigasi perubahan iklim adalah …
+  prompt: Di antara menanam padi tahan kekeringan, mengganti lampu pijar dengan lampu LED, meninggikan rumah di daerah banjir, dan membangun tanggul laut, yang termasuk mitigasi (bukan adaptasi) perubahan iklim adalah …
   options:
     - id: a
-      label: menanam padi tahan kekeringan
+      label: tanggul laut
     - id: b
-      label: mengganti lampu pijar dengan lampu LED
+      label: lampu LED
     - id: c
-      label: meninggikan rumah di daerah rawan banjir
+      label: padi tahan kekeringan
     - id: d
-      label: membangun tanggul laut
+      label: meninggikan rumah
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - mengganti lampu pijar dengan lampu LED
+    - lampu LED
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.E.IKLIM.MITIGASI_DAN_ADAPTASI
   feedback:
-    correct: Lampu LED memakai listrik lebih sedikit, sehingga emisi dari pembangkit berkurang; tiga pilihan lain adalah adaptasi.
-    incorrect: Jawabannya mengganti lampu pijar dengan lampu LED. Lampu LED memakai listrik lebih sedikit, sehingga emisi dari pembangkit berkurang; tiga pilihan lain adalah adaptasi.
+    correct: Lampu LED memakai listrik lebih sedikit, sehingga emisi dari pembangkit berkurang; tiga tindakan lain adalah adaptasi.
+    incorrect: Jawabannya lampu LED. Lampu LED memakai listrik lebih sedikit, sehingga emisi dari pembangkit berkurang; tiga tindakan lain adalah adaptasi.
 review:
   status: PROPOSED
   decision: D7

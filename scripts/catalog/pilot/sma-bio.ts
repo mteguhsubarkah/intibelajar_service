@@ -104,7 +104,7 @@ export const SMA_BIO: Record<string, Content> = {
     S('Variasi yang diwariskan', ['Variasi akibat lingkungan saja, misalnya otot yang membesar karena latihan, **tidak diwariskan** ke keturunan.', 'Hanya variasi pada gen, terutama yang terjadi di sel kelamin, yang dapat diturunkan dan menjadi bahan evolusi.'], [['bahan evolusi', 'variasi genetik yang diwariskan']], 'Tanpa variasi genetik, seleksi alam tidak punya apa pun untuk dipilih.'),
   ], [
     Q('Sumber utama munculnya alel baru dalam populasi adalah …', ['mutasi', 'latihan fisik', 'pengaruh makanan', 'perubahan cuaca harian'], 0, 'Mutasi mengubah urutan DNA sehingga dapat memunculkan alel yang belum pernah ada.', 1),
-    Q('Variasi berikut yang dapat diwariskan adalah …', ['golongan darah', 'otot besar karena latihan', 'kulit gelap karena berjemur', 'bekas luka'], 0, 'Golongan darah ditentukan gen; variasi lainnya disebabkan lingkungan dan tidak diwariskan.', 1),
+    Q('Di antara otot besar karena latihan, kulit gelap karena berjemur, bekas luka, dan golongan darah, variasi yang dapat diwariskan adalah …', ['golongan darah', 'otot besar karena latihan', 'kulit gelap karena berjemur', 'bekas luka'], 0, 'Golongan darah ditentukan gen; variasi lainnya disebabkan lingkungan dan tidak diwariskan.', 1),
     Q('Pindah silang (crossing over) saat meiosis meningkatkan variasi karena …', ['menghasilkan kombinasi alel baru pada kromosom', 'menambah jumlah kromosom', 'menghapus gen yang merugikan', 'mengubah semua gen menjadi dominan'], 0, 'Pertukaran segmen antarkromosom homolog menghasilkan kombinasi alel yang berbeda dari induknya.'),
   ], 4),
   'BIO.C26.F.EVOLUSI:SELEKSI': K([

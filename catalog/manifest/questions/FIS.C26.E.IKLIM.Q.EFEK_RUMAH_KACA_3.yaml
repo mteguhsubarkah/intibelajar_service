@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pernyataan yang tepat tentang efek rumah kaca adalah …
+  prompt: Efek rumah kaca alami membuat Bumi layak huni. Suhu Bumi kini terus naik karena tambahan gas rumah kaca yang terutama berasal dari aktivitas …
   options:
     - id: a
-      label: efek rumah kaca disebabkan oleh lubang ozon
+      label: tumbuhan
     - id: b
-      label: efek rumah kaca mendinginkan Bumi
+      label: laut
     - id: c
-      label: efek alaminya membuat Bumi layak huni, tetapi tambahan gas dari manusia menaikkan suhu
+      label: manusia
     - id: d
-      label: efek rumah kaca seluruhnya disebabkan manusia
+      label: gunung api
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - efek alaminya membuat Bumi layak huni, tetapi tambahan gas dari manusia menaikkan suhu
+    - manusia
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.E.IKLIM.EFEK_RUMAH_KACA
   feedback:
     correct: Tanpa gas rumah kaca alami Bumi akan jauh lebih dingin; yang menjadi masalah adalah tambahan emisi dari aktivitas manusia.
-    incorrect: Jawabannya efek alaminya membuat Bumi layak huni, tetapi tambahan gas dari manusia menaikkan suhu. Tanpa gas rumah kaca alami Bumi akan jauh lebih dingin; yang menjadi masalah adalah tambahan emisi dari aktivitas manusia.
+    incorrect: Jawabannya manusia. Tanpa gas rumah kaca alami Bumi akan jauh lebih dingin; yang menjadi masalah adalah tambahan emisi dari aktivitas manusia.
 review:
   status: PROPOSED
   decision: D7

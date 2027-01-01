@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Fungsi berikut yang merupakan fungsi satu-satu pada himpunan bilangan real adalah …
+  prompt: Di antara f(x) = x², g(x) = |x|, h(x) = 2x + 3, dan k(x) = cos x, yang satu-satu pada himpunan bilangan real adalah fungsi …
   options:
     - id: a
-      label: f(x) = x²
+      label: f
     - id: b
-      label: f(x) = |x|
+      label: g
     - id: c
-      label: f(x) = 2x + 3
+      label: h
     - id: d
-      label: f(x) = cos x
+      label: k
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - f(x) = 2x + 3
+    - h
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.INV.FUNGSI_SATU_SATU
   feedback:
-    correct: Fungsi linear 2x + 3 selalu naik, sehingga setiap y berasal dari tepat satu x. Fungsi lain memberi nilai sama untuk x berbeda.
-    incorrect: Jawabannya f(x) = 2x + 3. Fungsi linear 2x + 3 selalu naik, sehingga setiap y berasal dari tepat satu x. Fungsi lain memberi nilai sama untuk x berbeda.
+    correct: Fungsi linear h(x) = 2x + 3 selalu naik, sehingga setiap y berasal dari tepat satu x. Fungsi lain memberi nilai sama untuk x berbeda.
+    incorrect: Jawabannya h. Fungsi linear h(x) = 2x + 3 selalu naik, sehingga setiap y berasal dari tepat satu x. Fungsi lain memberi nilai sama untuk x berbeda.
 review:
   status: PROPOSED
   decision: D7

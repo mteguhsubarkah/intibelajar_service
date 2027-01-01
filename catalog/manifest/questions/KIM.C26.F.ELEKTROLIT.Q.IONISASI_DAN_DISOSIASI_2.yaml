@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Zat berikut yang larut dalam air tanpa menghasilkan ion adalah …
+  prompt: Di antara glukosa, NaOH, HCl, dan KCl, zat yang larut dalam air tanpa menghasilkan ion adalah …
   options:
     - id: a
       label: glukosa

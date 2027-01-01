@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pemanfaatan mutasi yang menguntungkan bagi manusia adalah …
+  prompt: Benih padi disinari sinar gamma untuk memicu mutasi, lalu mutan yang unggul dipilih menjadi varietas baru. Cara memicu mutasi ini disebut …
   options:
     - id: a
-      label: munculnya sindrom Down
+      label: kloning
     - id: b
-      label: kebalnya bakteri terhadap antibiotik
+      label: kultur jaringan
     - id: c
-      label: pembuatan varietas padi unggul melalui iradiasi
+      label: iradiasi
     - id: d
-      label: munculnya kanker kulit
+      label: hibridisasi
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - pembuatan varietas padi unggul melalui iradiasi
+    - iradiasi
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.F.MUTASI.PENYEBAB_DAN_DAMPAK_MUTASI
   feedback:
     correct: Iradiasi terkendali menghasilkan mutan yang kemudian diseleksi, misalnya padi yang lebih cepat panen.
-    incorrect: Jawabannya pembuatan varietas padi unggul melalui iradiasi. Iradiasi terkendali menghasilkan mutan yang kemudian diseleksi, misalnya padi yang lebih cepat panen.
+    incorrect: Jawabannya iradiasi. Iradiasi terkendali menghasilkan mutan yang kemudian diseleksi, misalnya padi yang lebih cepat panen.
 review:
   status: PROPOSED
   decision: D7

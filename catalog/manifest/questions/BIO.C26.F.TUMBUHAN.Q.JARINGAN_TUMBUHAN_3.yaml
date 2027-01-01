@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Ciri batang monokotil adalah …
+  prompt: Di antara jagung, mangga, jambu, dan jati, yang berkas pengangkut batangnya tersebar dan tidak berkambium adalah …
   options:
     - id: a
-      label: tidak memiliki xilem
+      label: jati
     - id: b
-      label: berkas pengangkut tersebar dan tidak berkambium
+      label: jagung
     - id: c
-      label: berkas pengangkut melingkar dengan kambium
+      label: mangga
     - id: d
-      label: memiliki lingkaran tahun
+      label: jambu
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - berkas pengangkut tersebar dan tidak berkambium
+    - jagung
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.F.TUMBUHAN.JARINGAN_TUMBUHAN
   feedback:
-    correct: Pada monokotil berkas pengangkut tersebar dan tidak ada kambium, sehingga batangnya tidak membesar seperti dikotil.
-    incorrect: Jawabannya berkas pengangkut tersebar dan tidak berkambium. Pada monokotil berkas pengangkut tersebar dan tidak ada kambium, sehingga batangnya tidak membesar seperti dikotil.
+    correct: "Jagung adalah monokotil: berkas pengangkutnya tersebar dan tidak ada kambium. Mangga, jambu, dan jati adalah dikotil."
+    incorrect: "Jawabannya jagung. Jagung adalah monokotil: berkas pengangkutnya tersebar dan tidak ada kambium. Mangga, jambu, dan jati adalah dikotil."
 review:
   status: PROPOSED
   decision: D7

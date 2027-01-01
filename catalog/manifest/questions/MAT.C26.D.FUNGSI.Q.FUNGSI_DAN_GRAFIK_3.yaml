@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Relasi berikut yang merupakan fungsi adalah …
+  prompt: Diketahui relasi P = {(2, a), (2, b), (3, c)}, Q = {(1, a), (2, a), (3, b)}, dan R = {(1, a), (1, b), (2, c)}. Yang merupakan fungsi adalah relasi …
   options:
     - id: a
-      label: "{(2, a), (2, b), (3, c)}"
+      label: R
     - id: b
-      label: "{(3, a), (3, b), (4, a)}"
+      label: semuanya
     - id: c
-      label: "{(1, a), (1, b), (2, c)}"
+      label: P
     - id: d
-      label: "{(1, a), (2, a), (3, b)}"
+      label: Q
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: d
   acceptedForms:
-    - "{(1, a), (2, a), (3, b)}"
+    - Q
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.FUNGSI.FUNGSI_DAN_GRAFIK
   feedback:
-    correct: Setiap anggota domain (1, 2, 3) punya tepat satu pasangan. Pada pilihan lain ada anggota domain yang punya dua pasangan.
-    incorrect: Jawabannya {(1, a), (2, a), (3, b)}. Setiap anggota domain (1, 2, 3) punya tepat satu pasangan. Pada pilihan lain ada anggota domain yang punya dua pasangan.
+    correct: Pada Q, setiap anggota domain (1, 2, 3) punya tepat satu pasangan. Pada P, 2 punya dua pasangan; pada R, 1 punya dua pasangan.
+    incorrect: Jawabannya Q. Pada Q, setiap anggota domain (1, 2, 3) punya tepat satu pasangan. Pada P, 2 punya dua pasangan; pada R, 1 punya dua pasangan.
 review:
   status: PROPOSED
   decision: D7

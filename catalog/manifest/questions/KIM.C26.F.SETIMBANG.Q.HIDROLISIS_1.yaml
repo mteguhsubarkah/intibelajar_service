@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pasangan zat berikut yang dapat membentuk larutan penyangga adalah …
+  prompt: "Larutan penyangga dibuat dari CH₃COOH dan salah satu garam ini: NaCl, CH₃COONa, NaNO₃, atau Na₂SO₄. Garam yang tepat adalah …"
   options:
     - id: a
-      label: HCl dan NaCl
+      label: NaCl
     - id: b
-      label: CH₃COOH dan CH₃COONa
+      label: CH₃COONa
     - id: c
-      label: NaOH dan NaCl
+      label: NaNO₃
     - id: d
-      label: HNO₃ dan KNO₃
+      label: Na₂SO₄
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - CH₃COOH dan CH₃COONa
+    - CH₃COONa
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.F.SETIMBANG.HIDROLISIS_DAN_PENYANGGA
   feedback:
     correct: Penyangga terdiri dari asam lemah (CH₃COOH) dan basa konjugasinya (CH₃COO⁻ dari CH₃COONa).
-    incorrect: Jawabannya CH₃COOH dan CH₃COONa. Penyangga terdiri dari asam lemah (CH₃COOH) dan basa konjugasinya (CH₃COO⁻ dari CH₃COONa).
+    incorrect: Jawabannya CH₃COONa. Penyangga terdiri dari asam lemah (CH₃COOH) dan basa konjugasinya (CH₃COO⁻ dari CH₃COONa).
 review:
   status: PROPOSED
   decision: D7

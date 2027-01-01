@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pernyataan yang tepat tentang perubahan iklim adalah …
+  prompt: Perubahan iklim membuat sebagian daerah dilanda hujan ekstrem, sedangkan daerah lain sangat lama tidak mendapat hujan. Bencana di daerah yang lama tidak mendapat hujan itu adalah …
   options:
     - id: a
-      label: dapat menyebabkan kekeringan di satu daerah dan hujan ekstrem di daerah lain
+      label: kekeringan
     - id: b
-      label: hanya membuat semua tempat menjadi lebih panas secara merata
+      label: banjir
     - id: c
-      label: tidak berpengaruh pada pertanian
+      label: gempa bumi
     - id: d
-      label: hanya terjadi di wilayah kutub
+      label: tsunami
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - dapat menyebabkan kekeringan di satu daerah dan hujan ekstrem di daerah lain
+    - kekeringan
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.E.IKLIM.DAMPAK_PERUBAHAN_IKLIM
   feedback:
     correct: Pemanasan mengubah pola sirkulasi atmosfer, sehingga dampaknya berbeda di setiap wilayah.
-    incorrect: Jawabannya dapat menyebabkan kekeringan di satu daerah dan hujan ekstrem di daerah lain. Pemanasan mengubah pola sirkulasi atmosfer, sehingga dampaknya berbeda di setiap wilayah.
+    incorrect: Jawabannya kekeringan. Pemanasan mengubah pola sirkulasi atmosfer, sehingga dampaknya berbeda di setiap wilayah.
 review:
   status: PROPOSED
   decision: D7

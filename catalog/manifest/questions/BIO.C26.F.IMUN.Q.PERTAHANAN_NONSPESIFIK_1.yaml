@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Contoh pertahanan tubuh lapis pertama adalah …
+  prompt: Di antara sel T pembunuh, vaksin, kulit, dan antibodi, yang termasuk pertahanan tubuh lapis pertama adalah …
   options:
     - id: a
-      label: sel T pembunuh
-    - id: b
       label: vaksin
-    - id: c
-      label: kulit dan selaput lendir
-    - id: d
+    - id: b
       label: antibodi
+    - id: c
+      label: kulit
+    - id: d
+      label: sel T pembunuh
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - kulit dan selaput lendir
+    - kulit
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.F.IMUN.PERTAHANAN_NONSPESIFIK
   feedback:
     correct: Kulit dan selaput lendir menghalangi patogen masuk sebelum respons di dalam tubuh bekerja.
-    incorrect: Jawabannya kulit dan selaput lendir. Kulit dan selaput lendir menghalangi patogen masuk sebelum respons di dalam tubuh bekerja.
+    incorrect: Jawabannya kulit. Kulit dan selaput lendir menghalangi patogen masuk sebelum respons di dalam tubuh bekerja.
 review:
   status: PROPOSED
   decision: D7

@@ -17,32 +17,30 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: "Nilai kelompok A: 70, 72, 75, 78, 80. Nilai kelompok B: 50, 60, 75, 90, 100. Pernyataan yang benar adalah …"
+  prompt: "Nilai kelompok A: 70, 72, 75, 78, 80. Nilai kelompok B: 50, 60, 75, 90, 100. Rata-rata keduanya sama. Yang nilainya lebih menyebar adalah kelompok …"
   options:
     - id: a
-      label: Nilai kelompok A lebih menyebar karena datanya rapat.
+      label: keduanya sama
     - id: b
-      label: Kedua kelompok punya jangkauan yang sama.
+      label: B
     - id: c
-      label: Rata-rata keduanya sama, tetapi nilai kelompok B lebih menyebar.
-    - id: d
-      label: Rata-rata kelompok B lebih besar karena ada nilai 100.
+      label: A
   hints: []
   answerFormat: OPTION
 rubric:
   schemaVersion: 1
   evaluator: option-v1
   answer:
-    optionId: c
+    optionId: b
   acceptedForms:
-    - Rata-rata keduanya sama, tetapi nilai kelompok B lebih menyebar.
+    - B
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.DATA.UKURAN_PENYEBARAN_DATA
   feedback:
     correct: "Kedua rata-rata = 375 : 5 = 75. Jangkauan A = 10, jangkauan B = 50, jadi B lebih menyebar."
-    incorrect: "Jawabannya Rata-rata keduanya sama, tetapi nilai kelompok B lebih menyebar.. Kedua rata-rata = 375 : 5 = 75. Jangkauan A = 10, jangkauan B = 50, jadi B lebih menyebar."
+    incorrect: "Jawabannya B. Kedua rata-rata = 375 : 5 = 75. Jangkauan A = 10, jangkauan B = 50, jadi B lebih menyebar."
 review:
   status: PROPOSED
   decision: D7

@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Sumber energi berikut yang termasuk energi terbarukan adalah …
+  prompt: Di antara batu bara, minyak bumi, gas alam, dan gelombang laut, yang termasuk energi terbarukan adalah …
   options:
     - id: a
       label: batu bara
@@ -26,7 +26,7 @@ body:
     - id: c
       label: gas alam
     - id: d
-      label: panas bumi
+      label: gelombang laut
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: d
   acceptedForms:
-    - panas bumi
+    - gelombang laut
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.E.ENERGI.EVALUASI_PILIHAN_ENERGI
   feedback:
-    correct: Panas bumi terus dihasilkan dari dalam bumi. Batu bara, minyak, dan gas adalah bahan bakar fosil.
-    incorrect: Jawabannya panas bumi. Panas bumi terus dihasilkan dari dalam bumi. Batu bara, minyak, dan gas adalah bahan bakar fosil.
+    correct: Gelombang laut terus terbentuk oleh angin. Batu bara, minyak, dan gas adalah bahan bakar fosil.
+    incorrect: Jawabannya gelombang laut. Gelombang laut terus terbentuk oleh angin. Batu bara, minyak, dan gas adalah bahan bakar fosil.
 review:
   status: PROPOSED
   decision: D7

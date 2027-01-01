@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Contoh penerapan bioteknologi modern adalah …
+  prompt: Di antara tempe, yoghurt, jagung transgenik tahan hama, dan tapai, yang dihasilkan dengan bioteknologi modern adalah …
   options:
     - id: a
-      label: pembuatan tempe
+      label: tempe
     - id: b
-      label: pembuatan yoghurt
+      label: yoghurt
     - id: c
-      label: jagung transgenik tahan hama
+      label: jagung
     - id: d
-      label: pembuatan tapai
+      label: tapai
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - jagung transgenik tahan hama
+    - jagung
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.F.BIOTEK.EVALUASI_MANFAAT_DAN_DAMPAK
   feedback:
     correct: Tanaman transgenik dibuat dengan rekayasa genetika (bioteknologi modern). Tempe, yoghurt, dan tapai adalah bioteknologi konvensional.
-    incorrect: Jawabannya jagung transgenik tahan hama. Tanaman transgenik dibuat dengan rekayasa genetika (bioteknologi modern). Tempe, yoghurt, dan tapai adalah bioteknologi konvensional.
+    incorrect: Jawabannya jagung. Tanaman transgenik dibuat dengan rekayasa genetika (bioteknologi modern). Tempe, yoghurt, dan tapai adalah bioteknologi konvensional.
 review:
   status: PROPOSED
   decision: D7

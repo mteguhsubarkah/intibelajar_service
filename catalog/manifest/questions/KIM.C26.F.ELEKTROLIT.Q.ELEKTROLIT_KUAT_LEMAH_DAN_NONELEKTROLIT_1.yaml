@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Kelompok zat berikut yang semuanya elektrolit kuat adalah …
+  prompt: Di antara KNO₃, CH₃COOH, urea, dan gula, yang termasuk elektrolit kuat adalah …
   options:
     - id: a
-      label: NH₄OH, HF, gula
+      label: urea
     - id: b
-      label: HCl, alkohol, NaCl
+      label: gula
     - id: c
-      label: HCl, NaOH, KNO₃
+      label: KNO₃
     - id: d
-      label: CH₃COOH, NaCl, urea
+      label: CH₃COOH
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - HCl, NaOH, KNO₃
+    - KNO₃
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.F.ELEKTROLIT.ELEKTROLIT_KUAT_LEMAH_DAN_NONELEKTROLIT
   feedback:
-    correct: HCl (asam kuat), NaOH (basa kuat), dan KNO₃ (garam) terionisasi sempurna dalam air.
-    incorrect: Jawabannya HCl, NaOH, KNO₃. HCl (asam kuat), NaOH (basa kuat), dan KNO₃ (garam) terionisasi sempurna dalam air.
+    correct: KNO₃ adalah garam yang terionisasi sempurna dalam air. CH₃COOH elektrolit lemah, sedangkan urea dan gula nonelektrolit.
+    incorrect: Jawabannya KNO₃. KNO₃ adalah garam yang terionisasi sempurna dalam air. CH₃COOH elektrolit lemah, sedangkan urea dan gula nonelektrolit.
 review:
   status: PROPOSED
   decision: D7

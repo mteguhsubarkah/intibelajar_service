@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Contoh perubahan kimia adalah …
+  prompt: Di antara kertas dilipat, air menguap, es mencair, dan petasan meledak, yang termasuk perubahan kimia adalah …
   options:
     - id: a
-      label: kertas dilipat
+      label: air
     - id: b
-      label: air menguap
+      label: es
     - id: c
-      label: es mencair
+      label: kertas
     - id: d
-      label: besi berkarat
+      label: petasan
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: d
   acceptedForms:
-    - besi berkarat
+    - petasan
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.D.MATERI.PERUBAHAN_DAN_PEMISAHAN
   feedback:
-    correct: Karat adalah zat baru (besi oksida). Pilihan lain hanya mengubah bentuk atau wujud.
-    incorrect: Jawabannya besi berkarat. Karat adalah zat baru (besi oksida). Pilihan lain hanya mengubah bentuk atau wujud.
+    correct: Petasan yang meledak menghasilkan zat baru berupa gas dan abu. Pilihan lain hanya mengubah bentuk atau wujud.
+    incorrect: Jawabannya petasan. Petasan yang meledak menghasilkan zat baru berupa gas dan abu. Pilihan lain hanya mengubah bentuk atau wujud.
 review:
   status: PROPOSED
   decision: D7

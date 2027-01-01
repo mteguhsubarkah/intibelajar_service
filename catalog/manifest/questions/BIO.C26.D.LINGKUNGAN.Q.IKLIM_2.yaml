@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Salah satu dampak pemanasan global adalah …
+  prompt: Di antara turunnya suhu Bumi, hilangnya musim hujan di seluruh dunia, naiknya permukaan air laut, dan bertambahnya es di kutub, yang merupakan dampak pemanasan global adalah …
   options:
     - id: a
-      label: turunnya suhu rata-rata Bumi
+      label: musim hujan
     - id: b
-      label: hilangnya musim hujan di seluruh dunia
+      label: es di kutub
     - id: c
-      label: naiknya permukaan air laut
+      label: air laut
     - id: d
-      label: bertambahnya lapisan es di kutub
+      label: suhu Bumi
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - naiknya permukaan air laut
+    - air laut
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM
   feedback:
     correct: Suhu naik membuat es mencair dan air laut memuai, sehingga permukaan laut naik.
-    incorrect: Jawabannya naiknya permukaan air laut. Suhu naik membuat es mencair dan air laut memuai, sehingga permukaan laut naik.
+    incorrect: Jawabannya air laut. Suhu naik membuat es mencair dan air laut memuai, sehingga permukaan laut naik.
 review:
   status: PROPOSED
   decision: D7

@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Contoh pertumbuhan adalah …
+  prompt: Di antara bertambahnya panjang lengan, munculnya bunga, menstruasi, dan mulai bisa berbicara, yang termasuk pertumbuhan (bukan perkembangan) adalah …
   options:
     - id: a
-      label: tinggi badan anak bertambah
+      label: panjang lengan
     - id: b
-      label: tumbuhan mulai berbunga
+      label: menstruasi
     - id: c
-      label: remaja mengalami menstruasi
+      label: bisa berbicara
     - id: d
-      label: bayi mulai bisa berbicara
+      label: munculnya bunga
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - tinggi badan anak bertambah
+    - panjang lengan
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.D.TUMBUH.PERTUMBUHAN_DAN_PERKEMBANGAN
   feedback:
-    correct: Tinggi badan dapat diukur dan bertambah, jadi termasuk pertumbuhan.
-    incorrect: Jawabannya tinggi badan anak bertambah. Tinggi badan dapat diukur dan bertambah, jadi termasuk pertumbuhan.
+    correct: Panjang lengan dapat diukur dan bertambah, jadi termasuk pertumbuhan.
+    incorrect: Jawabannya panjang lengan. Panjang lengan dapat diukur dan bertambah, jadi termasuk pertumbuhan.
 review:
   status: PROPOSED
   decision: D7

@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Kebiasaan yang paling mengurangi jejak karbon harian seorang siswa adalah …
+  prompt: Di antara mobil pribadi, bus, sepeda, dan taksi, kendaraan ke sekolah dengan jejak karbon paling kecil adalah …
   options:
     - id: a
-      label: membeli makanan baru setiap kali bosan
+      label: taksi
     - id: b
-      label: naik sepeda atau angkutan umum ke sekolah
+      label: sepeda
     - id: c
-      label: diantar mobil pribadi setiap hari
+      label: mobil pribadi
     - id: d
-      label: membiarkan lampu kamar menyala saat pergi
+      label: bus
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - naik sepeda atau angkutan umum ke sekolah
+    - sepeda
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.D.LINGKUNGAN.GAYA_HIDUP_BERKELANJUTAN
   feedback:
-    correct: Bersepeda dan angkutan umum menghasilkan CO₂ jauh lebih sedikit per orang.
-    incorrect: Jawabannya naik sepeda atau angkutan umum ke sekolah. Bersepeda dan angkutan umum menghasilkan CO₂ jauh lebih sedikit per orang.
+    correct: Sepeda tidak memakai bahan bakar, jadi hampir tidak menghasilkan CO₂.
+    incorrect: Jawabannya sepeda. Sepeda tidak memakai bahan bakar, jadi hampir tidak menghasilkan CO₂.
 review:
   status: PROPOSED
   decision: D7

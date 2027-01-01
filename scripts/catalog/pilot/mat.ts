@@ -65,7 +65,7 @@ const SPL: PilotTopic = {
       S('Daerah penyelesaian', ['Setiap pertidaksamaan membagi bidang menjadi dua. **Daerah penyelesaian sistem** adalah irisan semua daerah yang memenuhi.', 'Titik pojok daerah itu adalah titik potong garis-garis batas.'], [['titik pojok', 'perpotongan garis batas']]),
       S('Mencari titik potong', ['Selesaikan dua persamaan garis dengan eliminasi atau substitusi.', 'Contoh: x + y = 6 dan x − y = 2 ⇒ 2x = 8 ⇒ x = 4, y = 2.'], [['x + y = 6, x − y = 2', '(4, 2)']], 'Sebuah titik ada di daerah penyelesaian jika memenuhi semua pertidaksamaan sekaligus.'),
     ], [
-      Q('Titik manakah yang memenuhi sistem x + y ≤ 6, x − y ≥ 0, x ≥ 0, y ≥ 0?', ['(4, 1)', '(1, 4)', '(5, 3)', '(0, 7)'], 0, '(4, 1): 4 + 1 = 5 ≤ 6 dan 4 − 1 = 3 ≥ 0. Titik lain melanggar salah satu kendala.'),
+      Q('Di antara titik (4, 1), (1, 4), (5, 3), dan (0, 7), yang memenuhi sistem x + y ≤ 6, x − y ≥ 0, x ≥ 0, y ≥ 0 adalah …', ['(4, 1)', '(1, 4)', '(5, 3)', '(0, 7)'], 0, '(4, 1): 4 + 1 = 5 ≤ 6 dan 4 − 1 = 3 ≥ 0. Titik lain melanggar salah satu kendala.'),
       Q('Titik potong garis x + y = 6 dan x − y = 2 adalah …', ['(4, 2)', '(2, 4)', '(3, 3)', '(6, 0)'], 0, 'Jumlahkan kedua persamaan: 2x = 8 ⇒ x = 4, lalu y = 2.', 1),
     ], { min: 4 }),
     C('BATAS', 'Batas terbuka & tertutup', [
@@ -109,7 +109,7 @@ const STP: PilotTopic = {
       S('Bentuk sebaran', ['Histogram **simetris**: rata-rata ≈ median. **Menceng ke kanan** (ekor panjang di kanan): rata-rata > median. Menceng ke kiri: rata-rata < median.'], [['menceng kanan', 'rata-rata > median']], 'Ekor menarik rata-rata ke arahnya; median lebih tahan.'),
     ], [
       Q('Nilai ulangan: 6 diperoleh 3 siswa, 7 diperoleh 5 siswa, dan 8 diperoleh 2 siswa. Rata-rata nilainya adalah …', ['6,9', '7', '7,1', '6,5'], 0, '(6 × 3 + 7 × 5 + 8 × 2)/10 = 69/10 = 6,9.', 1),
-      Q('Histogram pendapatan warga menceng ke kanan (ekor panjang di sebelah kanan). Pernyataan yang paling tepat adalah …', ['rata-rata lebih kecil dari median', 'rata-rata lebih besar dari median', 'rata-rata sama dengan median', 'modus lebih besar dari rata-rata'], 1, 'Beberapa nilai sangat besar di ekor kanan menarik rata-rata ke atas, sehingga rata-rata > median.', 2, 'SNBT'),
+      Q('Histogram nilai ujian menceng ke kiri (ekor panjang di sebelah kiri). Di antara rata-rata dan median, yang lebih besar adalah …', ['rata-rata (mean)', 'median', 'keduanya sama'], 1, 'Beberapa nilai sangat kecil di ekor kiri menarik rata-rata ke bawah, sehingga median > rata-rata.', 2, 'SNBT'),
     ], { min: 4 }),
     C('PENCAR', 'Diagram pencar', [
       S('Membaca hubungan', ['Diagram pencar memplot pasangan data (x, y). Titik naik dari kiri bawah ke kanan atas: **korelasi positif**. Turun: **korelasi negatif**. Tersebar acak: tidak ada korelasi.'], [['naik', 'korelasi positif'], ['turun', 'korelasi negatif']]),
@@ -145,7 +145,7 @@ const BNG: PilotTopic = {
       S('Majemuk vs tunggal', ['Untuk modal, bunga, dan waktu yang sama (lebih dari satu periode), bunga majemuk selalu **lebih besar** karena bunga ikut berbunga.', 'Dari contoh tadi, bunga tunggal hanya memberi Rp12.000.000.'], [['tunggal', 'Mₙ = M(1 + in)'], ['majemuk', 'Mₙ = M(1 + i)ⁿ']], 'Bunga majemuk = barisan geometri dengan rasio (1 + i).'),
     ], [
       Q('Modal Rp10.000.000 dibungakan dengan bunga majemuk 10% per tahun. Besar modal setelah 2 tahun adalah …', ['Rp12.000.000', 'Rp12.100.000', 'Rp12.210.000', 'Rp11.000.000'], 1, '10.000.000 × (1,1)² = 10.000.000 × 1,21 = Rp12.100.000.'),
-      Q('Dua tabungan bermodal sama, satu dengan bunga tunggal 10% dan satu dengan bunga majemuk 10% per tahun. Setelah 2 tahun, pernyataan yang benar adalah …', ['keduanya sama besar', 'bunga majemuk lebih besar', 'bunga tunggal lebih besar', 'tidak bisa dibandingkan'], 1, 'Pada tahun kedua, bunga majemuk juga menghitung bunga dari bunga tahun pertama, jadi hasilnya lebih besar.', 1, 'KM'),
+      Q('Dua tabungan bermodal sama, satu dengan bunga tunggal 10% dan satu dengan bunga majemuk 10% per tahun. Setelah 2 tahun, saldo yang lebih besar adalah tabungan dengan bunga …', ['tunggal', 'majemuk', 'keduanya sama'], 1, 'Pada tahun kedua, bunga majemuk juga menghitung bunga dari bunga tahun pertama, jadi hasilnya lebih besar.', 1, 'KM'),
     ], { min: 5 }),
     C('NILAI_KINI', 'Nilai kini & mendatang', [
       S('Nilai mendatang', ['**Nilai mendatang** (future value) adalah nilai uang di masa depan: **FV = PV(1 + i)ⁿ**.', 'Contoh: Rp4.000.000, 5% per tahun, 2 tahun ⇒ 4.000.000 × 1,1025 = Rp4.410.000.'], [['FV', 'PV(1 + i)ⁿ']]),
@@ -194,7 +194,7 @@ const INV: PilotTopic = {
       S('Satu hasil, satu asal', ['Fungsi **satu-satu** (injektif): setiap nilai y berasal dari paling banyak satu nilai x.', '**Uji garis horizontal**: jika setiap garis mendatar memotong grafik paling banyak sekali, fungsinya satu-satu.'], [['injektif', 'x₁ ≠ x₂ ⇒ f(x₁) ≠ f(x₂)']]),
       S('Membatasi domain', ['f(x) = x² tidak satu-satu karena f(2) = f(−2) = 4. Dengan domain **x ≥ 0**, f menjadi satu-satu.', 'Hanya fungsi satu-satu (pada domainnya) yang mempunyai invers berupa fungsi.'], [['x² pada x ≥ 0', 'satu-satu']], 'Fungsi linear dengan gradien tidak nol selalu satu-satu.'),
     ], [
-      Q('Fungsi berikut yang merupakan fungsi satu-satu pada himpunan bilangan real adalah …', ['f(x) = x²', 'f(x) = |x|', 'f(x) = 2x + 3', 'f(x) = cos x'], 2, 'Fungsi linear 2x + 3 selalu naik, sehingga setiap y berasal dari tepat satu x. Fungsi lain memberi nilai sama untuk x berbeda.', 1),
+      Q('Di antara f(x) = x², g(x) = |x|, h(x) = 2x + 3, dan k(x) = cos x, yang satu-satu pada himpunan bilangan real adalah fungsi …', ['f', 'g', 'h', 'k'], 2, 'Fungsi linear h(x) = 2x + 3 selalu naik, sehingga setiap y berasal dari tepat satu x. Fungsi lain memberi nilai sama untuk x berbeda.', 1),
       Q('Fungsi f(x) = x² dengan domain x ≥ 0 …', ['satu-satu, karena setiap y berasal dari satu x', 'bukan satu-satu, karena f(2) = f(−2)', 'bukan fungsi', 'satu-satu hanya untuk x bulat'], 0, 'Dengan domain x ≥ 0, nilai negatif tidak termasuk, sehingga setiap y ≥ 0 berasal dari satu x saja.'),
     ], { min: 4 }),
     C('INVERS', 'Menentukan & memeriksa invers', [

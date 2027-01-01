@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Perubahan wujud berikut yang melepaskan kalor adalah …
+  prompt: Di antara membeku, mencair, menguap, dan menyublim, perubahan wujud yang melepaskan kalor adalah …
   options:
     - id: a
       label: membeku

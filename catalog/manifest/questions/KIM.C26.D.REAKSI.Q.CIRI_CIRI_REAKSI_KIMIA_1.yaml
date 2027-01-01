@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Tanda terjadinya reaksi kimia adalah …
+  prompt: Di antara es yang mencair, kertas yang digunting, apel yang menjadi cokelat setelah dibelah, dan gula yang larut, yang mengalami reaksi kimia adalah …
   options:
     - id: a
-      label: benda berpindah tempat
+      label: gula
     - id: b
-      label: terbentuk gas atau endapan
+      label: apel
     - id: c
-      label: benda berubah ukuran
+      label: es
     - id: d
-      label: zat berubah wujud saja
+      label: kertas
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - terbentuk gas atau endapan
+    - apel
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.D.REAKSI.CIRI_CIRI_REAKSI_KIMIA
   feedback:
-    correct: Gas atau endapan baru menunjukkan terbentuknya zat baru.
-    incorrect: Jawabannya terbentuk gas atau endapan. Gas atau endapan baru menunjukkan terbentuknya zat baru.
+    correct: Warna cokelat pada apel menandakan terbentuknya zat baru. Es, kertas, dan gula hanya berubah wujud atau bentuk.
+    incorrect: Jawabannya apel. Warna cokelat pada apel menandakan terbentuknya zat baru. Es, kertas, dan gula hanya berubah wujud atau bentuk.
 review:
   status: PROPOSED
   decision: D7

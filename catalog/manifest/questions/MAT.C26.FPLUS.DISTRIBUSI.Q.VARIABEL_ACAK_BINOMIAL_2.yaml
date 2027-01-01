@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Percobaan berikut yang BUKAN percobaan binomial adalah …
+  prompt: Di antara menebak 5 soal pilihan ganda, menembak sasaran 8 kali dengan peluang kena tetap 0,7, mengambil 3 kartu tanpa pengembalian lalu menghitung kartu As, dan melempar koin 10 kali, yang BUKAN percobaan binomial adalah …
   options:
     - id: a
-      label: menebak 5 soal pilihan ganda dan menghitung yang benar
+      label: sasaran
     - id: b
-      label: menembak sasaran 8 kali dengan peluang kena tetap 0,7
+      label: koin
     - id: c
-      label: mengambil 3 kartu satu per satu tanpa pengembalian dan menghitung kartu As
+      label: kartu
     - id: d
-      label: melempar koin 10 kali dan menghitung sisi gambar
+      label: soal pilihan ganda
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - mengambil 3 kartu satu per satu tanpa pengembalian dan menghitung kartu As
+    - kartu
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.FPLUS.DISTRIBUSI.VARIABEL_ACAK_BINOMIAL
   feedback:
     correct: Tanpa pengembalian, peluang mendapat As berubah setelah setiap pengambilan, jadi p tidak tetap dan percobaannya tidak saling bebas.
-    incorrect: Jawabannya mengambil 3 kartu satu per satu tanpa pengembalian dan menghitung kartu As. Tanpa pengembalian, peluang mendapat As berubah setelah setiap pengambilan, jadi p tidak tetap dan percobaannya tidak saling bebas.
+    incorrect: Jawabannya kartu. Tanpa pengembalian, peluang mendapat As berubah setelah setiap pengambilan, jadi p tidak tetap dan percobaannya tidak saling bebas.
 review:
   status: PROPOSED
   decision: D7

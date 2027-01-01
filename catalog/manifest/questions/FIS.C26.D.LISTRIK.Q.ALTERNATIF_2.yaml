@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Sumber energi berikut yang tidak dapat diperbarui adalah …
+  prompt: Di antara angin, cahaya matahari, batu bara, dan biomassa, sumber energi yang tidak dapat diperbarui adalah …
   options:
     - id: a
       label: angin

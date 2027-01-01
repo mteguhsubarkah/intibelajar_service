@@ -14,7 +14,7 @@ const ATOM: PilotTopic = {
       S('Molekul unsur dan molekul senyawa', ['**Molekul unsur** tersusun atas atom sejenis (O₂, N₂). **Molekul senyawa** tersusun atas atom berbeda jenis (H₂O, CO₂).'], [['O₂', 'molekul unsur'], ['H₂O', 'molekul senyawa']], 'Logam seperti Fe ditulis sebagai atom, bukan molekul.'),
     ], [
       Q('Ion Na⁺ terbentuk ketika atom natrium …', ['menerima 1 elektron', 'melepas 1 elektron', 'menerima 1 proton', 'melepas 1 neutron'], 1, 'Muatan positif muncul karena atom kehilangan elektron; Na melepas 1 elektron menjadi Na⁺.', 1, 'KM'),
-      Q('Zat berikut yang merupakan molekul senyawa adalah …', ['O₂', 'H₂O', 'N₂', 'Fe'], 1, 'H₂O tersusun atas atom H dan O yang berbeda jenis. O₂ dan N₂ adalah molekul unsur, Fe adalah atom logam.', 1, 'KM'),
+      Q('Di antara Cl₂, CH₄, N₂, dan Fe, yang merupakan molekul senyawa adalah …', ['Cl₂', 'CH₄', 'N₂', 'Fe'], 1, 'CH₄ tersusun atas atom C dan H yang berbeda jenis. Cl₂ dan N₂ adalah molekul unsur, Fe adalah atom logam.', 1, 'KM'),
     ], { min: 4 }),
     C('C2', 'Rumus kimia', [
       S('Rumus senyawa ion', ['Jumlah muatan positif dan negatif harus **nol**. Silangkan angka muatan sebagai indeks.', 'Contoh: Al³⁺ dan O²⁻ ⇒ Al₂O₃ (2 × 3 = 6 dan 3 × 2 = 6).'], [['Al³⁺ + O²⁻', 'Al₂O₃']]),
@@ -88,7 +88,7 @@ const STRUKTUR: PilotTopic = {
       S('Energi ionisasi dan keelektronegatifan', ['Keduanya berlawanan dengan jari-jari: makin besar ke kanan, makin kecil ke bawah.', 'Unsur paling elektronegatif adalah **fluorin (F)**.'], [['keelektronegatifan tertinggi', 'F']], 'Atom kecil memegang elektronnya lebih kuat.'),
     ], [
       Q('Dalam satu periode dari kiri ke kanan, jari-jari atom …', ['makin besar', 'makin kecil', 'tetap', 'naik lalu turun'], 1, 'Muatan inti bertambah sedangkan jumlah kulit tetap, sehingga elektron ditarik lebih dekat.', 1),
-      Q('Di antara unsur berikut, yang memiliki keelektronegatifan paling besar adalah …', ['Na', 'Cl', 'F', 'I'], 2, 'Keelektronegatifan makin besar ke kanan dan ke atas; F berada di kanan atas (tanpa gas mulia).'),
+      Q('Di antara natrium (Na), oksigen (O), belerang (S), dan karbon (C), unsur yang keelektronegatifannya paling besar adalah …', ['natrium (Na)', 'belerang (S)', 'oksigen (O)', 'karbon (C)'], 2, 'Keelektronegatifan makin besar ke kanan dan ke atas; O berada di kanan C dan di atas S.'),
     ], { min: 4 }),
     C('C2', 'Ikatan & gaya antarmolekul', [
       S('Ion atau kovalen', ['**Ikatan ion**: serah-terima elektron, biasanya logam + nonlogam (NaCl). **Ikatan kovalen**: pemakaian bersama pasangan elektron, nonlogam + nonlogam (H₂O, CO₂).'], [['logam + nonlogam', 'ikatan ion'], ['nonlogam + nonlogam', 'ikatan kovalen']]),
@@ -175,7 +175,7 @@ const SETIMBANG: PilotTopic = {
       S('Larutan penyangga', ['Penyangga mempertahankan pH saat ditambah sedikit asam, basa, atau air. Isinya **asam lemah + basa konjugasinya** (CH₃COOH + CH₃COONa) atau basa lemah + asam konjugasinya.', 'pH penyangga asam: **[H⁺] = Ka × (mol asam / mol garam)**.'], [['[H⁺]', 'Ka × n asam / n garam']]),
       S('Hidrolisis garam', ['Garam dari **asam kuat + basa lemah** (NH₄Cl) bersifat **asam**. Garam dari **asam lemah + basa kuat** (CH₃COONa) bersifat **basa**. Garam dari asam kuat + basa kuat (NaCl) netral.'], [['NH₄Cl', 'asam'], ['CH₃COONa', 'basa']], 'Sifat garam mengikuti induk yang kuat.'),
     ], [
-      Q('Pasangan zat berikut yang dapat membentuk larutan penyangga adalah …', ['HCl dan NaCl', 'CH₃COOH dan CH₃COONa', 'NaOH dan NaCl', 'HNO₃ dan KNO₃'], 1, 'Penyangga terdiri dari asam lemah (CH₃COOH) dan basa konjugasinya (CH₃COO⁻ dari CH₃COONa).'),
+      Q('Larutan penyangga dibuat dari CH₃COOH dan salah satu garam ini: NaCl, CH₃COONa, NaNO₃, atau Na₂SO₄. Garam yang tepat adalah …', ['NaCl', 'CH₃COONa', 'NaNO₃', 'Na₂SO₄'], 1, 'Penyangga terdiri dari asam lemah (CH₃COOH) dan basa konjugasinya (CH₃COO⁻ dari CH₃COONa).'),
       Q('Larutan berisi 0,1 mol CH₃COOH dan 0,1 mol CH₃COONa (Ka = 10⁻⁵). pH larutan tersebut adalah …', ['3', '5', '7', '9'], 1, '[H⁺] = 10⁻⁵ × 0,1/0,1 = 10⁻⁵, jadi pH = 5.'),
       Q('Larutan garam NH₄Cl dalam air bersifat …', ['asam', 'basa', 'netral', 'amfoter'], 0, 'NH₄Cl berasal dari basa lemah NH₃ dan asam kuat HCl, sehingga larutannya asam.', 1),
     ], { capstone: true, min: 6 }),

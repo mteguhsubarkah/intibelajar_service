@@ -49,7 +49,7 @@ export const SMA_MAT: Record<string, Content> = {
   ], [
     Q('Garis regresi nilai ujian (y) terhadap lama belajar dalam jam (x) adalah ŷ = 45 + 6x. Makna angka 6 adalah …', ['setiap tambahan 1 jam belajar, nilai naik rata-rata 6 poin', 'nilai siswa yang tidak belajar adalah 6', 'rata-rata lama belajar 6 jam', 'koefisien korelasinya 0,6'], 0, '6 adalah gradien, yaitu perubahan rata-rata ŷ untuk setiap kenaikan x sebesar 1 jam.', 1),
     Q('Sebuah data memiliki x̄ = 5, ȳ = 32, dan gradien regresi b = 4. Persamaan garis regresinya adalah …', ['ŷ = 12 + 4x', 'ŷ = 32 + 4x', 'ŷ = 4 + 12x', 'ŷ = 28 + 4x'], 0, 'a = ȳ − b · x̄ = 32 − 4 · 5 = 12, jadi ŷ = 12 + 4x.'),
-    Q('Garis regresi ŷ = 80 − 2,5x memodelkan sisa baterai (%) terhadap lama pemakaian (jam). Pernyataan yang benar adalah …', ['setiap jam pemakaian, sisa baterai turun rata-rata 2,5%', 'setiap jam, baterai bertambah 2,5%', 'baterai habis tepat setelah 80 jam', 'baterai mula-mula 2,5%'], 0, 'Gradien −2,5 berarti ŷ turun 2,5 untuk setiap kenaikan x sebesar 1 jam.'),
+    Q('Garis regresi ŷ = 80 − 2,5x memodelkan sisa baterai (%) terhadap lama pemakaian (jam). Setiap jam pemakaian, sisa baterai turun rata-rata sebesar …', ['2,5%', '80%', '25%', '77,5%'], 0, 'Gradien −2,5 berarti ŷ turun 2,5 untuk setiap kenaikan x sebesar 1 jam.'),
   ]),
   'MAT.C26.F.REGRESI:PREDIKSI': K([
     S('Memprediksi dengan garis regresi', ['Substitusikan nilai x ke garis regresi untuk mendapat prediksi ŷ.', '**Interpolasi**: x di dalam rentang data, prediksinya lebih dapat dipercaya. **Ekstrapolasi**: x di luar rentang data, polanya belum tentu berlanjut.'], [['interpolasi', 'x di dalam rentang data'], ['ekstrapolasi', 'x di luar rentang data']]),
@@ -73,7 +73,7 @@ export const SMA_MAT: Record<string, Content> = {
     S('Peluang binomial', ['**P(X = k) = C(n, k) · pᵏ · (1 − p)ⁿ⁻ᵏ**, dengan C(n, k) = n! / (k!(n − k)!).', 'Contoh: koin dilempar 4 kali, peluang tepat 2 gambar = C(4, 2) · (½)² · (½)² = 6/16 = 3/8.'], [['P(X = k)', 'C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ']], 'C(n, k) menghitung banyak urutan; pᵏ(1 − p)ⁿ⁻ᵏ adalah peluang satu urutan tertentu.'),
   ], [
     Q('Sebuah dadu dilempar 3 kali. Peluang muncul mata 6 tepat satu kali adalah …', ['25/72', '1/6', '25/216', '1/216'], 0, 'P = C(3, 1) · (1/6) · (5/6)² = 3 · 25/216 = 75/216 = 25/72.'),
-    Q('Percobaan berikut yang BUKAN percobaan binomial adalah …', ['mengambil 3 kartu satu per satu tanpa pengembalian dan menghitung kartu As', 'melempar koin 10 kali dan menghitung sisi gambar', 'menebak 5 soal pilihan ganda dan menghitung yang benar', 'menembak sasaran 8 kali dengan peluang kena tetap 0,7'], 0, 'Tanpa pengembalian, peluang mendapat As berubah setelah setiap pengambilan, jadi p tidak tetap dan percobaannya tidak saling bebas.'),
+    Q('Di antara menebak 5 soal pilihan ganda, menembak sasaran 8 kali dengan peluang kena tetap 0,7, mengambil 3 kartu tanpa pengembalian lalu menghitung kartu As, dan melempar koin 10 kali, yang BUKAN percobaan binomial adalah …', ['kartu', 'soal pilihan ganda', 'sasaran', 'koin'], 0, 'Tanpa pengembalian, peluang mendapat As berubah setelah setiap pengambilan, jadi p tidak tetap dan percobaannya tidak saling bebas.'),
     Q('Peluang seorang pemain mencetak gol dari tendangan penalti adalah 0,8. Jika ia menendang 3 penalti, peluang ketiganya gol adalah …', ['0,512', '0,8', '0,24', '0,096'], 0, 'P(X = 3) = C(3, 3) · 0,8³ · 0,2⁰ = 0,512.', 1),
   ], 6),
   'MAT.C26.FPLUS.DISTRIBUSI:PARAMETER': K([

@@ -17,12 +17,12 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Ragi (Saccharomyces cerevisiae) dimanfaatkan dalam pembuatan …
+  prompt: Di antara tempe, donat, yoghurt, dan nata de coco, yang dibuat dengan bantuan ragi (Saccharomyces cerevisiae) adalah …
   options:
     - id: a
       label: tempe
     - id: b
-      label: roti dan tapai
+      label: donat
     - id: c
       label: yoghurt
     - id: d
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - roti dan tapai
+    - donat
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.E.MIKROBA.CIRI_DAN_PERAN_JAMUR
   feedback:
-    correct: "Ragi memfermentasi gula menjadi CO₂ dan alkohol: CO₂ mengembangkan roti, alkohol memberi rasa tapai."
-    incorrect: "Jawabannya roti dan tapai. Ragi memfermentasi gula menjadi CO₂ dan alkohol: CO₂ mengembangkan roti, alkohol memberi rasa tapai."
+    correct: Ragi memfermentasi gula menjadi CO₂ yang mengembangkan adonan donat. Tempe memakai jamur Rhizopus; yoghurt dan nata de coco memakai bakteri.
+    incorrect: Jawabannya donat. Ragi memfermentasi gula menjadi CO₂ yang mengembangkan adonan donat. Tempe memakai jamur Rhizopus; yoghurt dan nata de coco memakai bakteri.
 review:
   status: PROPOSED
   decision: D7

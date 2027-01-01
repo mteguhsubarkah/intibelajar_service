@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Larutan berikut yang memiliki titik didih paling tinggi adalah …
+  prompt: Di antara larutan NaCl 0,1 m, glukosa 0,2 m, urea 0,1 m, dan CaCl₂ 0,1 m, yang titik didihnya paling tinggi adalah larutan …
   options:
     - id: a
-      label: NaCl 0,1 m
+      label: NaCl
     - id: b
-      label: glukosa 0,2 m
+      label: glukosa
     - id: c
-      label: urea 0,1 m
+      label: urea
     - id: d
-      label: CaCl₂ 0,1 m
+      label: CaCl₂
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: d
   acceptedForms:
-    - CaCl₂ 0,1 m
+    - CaCl₂
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.F.KOLIGATIF.FAKTOR_VAN_T_HOFF
   feedback:
     correct: "Bandingkan m × i: CaCl₂ 0,1 × 3 = 0,3; NaCl 0,1 × 2 = 0,2; glukosa 0,2 × 1 = 0,2; urea 0,1. Yang terbesar CaCl₂."
-    incorrect: "Jawabannya CaCl₂ 0,1 m. Bandingkan m × i: CaCl₂ 0,1 × 3 = 0,3; NaCl 0,1 × 2 = 0,2; glukosa 0,2 × 1 = 0,2; urea 0,1. Yang terbesar CaCl₂."
+    incorrect: "Jawabannya CaCl₂. Bandingkan m × i: CaCl₂ 0,1 × 3 = 0,3; NaCl 0,1 × 2 = 0,2; glukosa 0,2 × 1 = 0,2; urea 0,1. Yang terbesar CaCl₂."
 review:
   status: PROPOSED
   decision: D7

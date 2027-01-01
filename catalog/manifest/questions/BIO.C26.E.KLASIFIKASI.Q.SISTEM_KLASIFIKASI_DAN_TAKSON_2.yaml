@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Urutan takson yang benar dari tinggi ke rendah adalah …
+  prompt: "Urutkan takson ini dari tingkat tertinggi ke terendah: genus, kelas, famili, ordo."
   options:
     - id: a
       label: kelas – ordo – famili – genus

@@ -16,14 +16,14 @@ export const KIMIA_LENGKAP: Record<string, Content> = {
   ], [
     Q('Zat yang bentuknya berubah sesuai wadah tetapi volumenya tetap adalah zat …', ['cair', 'padat', 'gas', 'plasma'], 0, 'Partikel zat cair dapat bergeser tetapi tetap berdekatan, sehingga volumenya tidak berubah.', 1),
     Q('Gas mudah dimampatkan karena …', ['jarak antarpartikelnya besar', 'partikelnya tidak bergerak', 'gaya tarik antarpartikelnya paling kuat', 'partikelnya tersusun teratur'], 0, 'Ruang kosong di antara partikel gas banyak, sehingga partikel bisa didorong saling mendekat.'),
-    Q('Pernyataan yang benar tentang partikel zat padat adalah …', ['tersusun rapat dan hanya bergetar di tempatnya', 'bergerak bebas ke segala arah', 'berjauhan satu sama lain', 'tidak memiliki gaya tarik'], 0, 'Gaya tarik yang kuat menahan partikel padat di posisinya, sehingga partikel hanya bergetar.', 1),
+    Q('Partikel suatu zat tersusun rapat dan hanya bergetar di tempatnya. Wujud zat itu adalah …', ['padat', 'cair', 'gas', 'plasma'], 0, 'Gaya tarik yang kuat menahan partikel padat di posisinya, sehingga partikel hanya bergetar.', 1),
   ]),
   'KIM.C26.D.PARTIKEL:C2': K([
     S('Enam perubahan wujud', ['**Mencair** (padat → cair) dan **menguap** (cair → gas) memerlukan kalor. **Membeku** (cair → padat) dan **mengembun** (gas → cair) melepaskan kalor.', '**Menyublim** (padat → gas langsung) memerlukan kalor, sedangkan **mengkristal** atau deposisi (gas → padat) melepaskan kalor.']),
     S('Contoh sehari-hari', ['Kapur barus yang mengecil di lemari adalah peristiwa menyublim. Embun pada gelas berisi es adalah uap air yang mengembun.', 'Selama mencair atau mendidih, suhu zat murni tetap walaupun kalor terus diberikan.', 'Saat berubah wujud, jumlah partikelnya tetap, jadi **massanya juga tetap**. Es 90 g yang mencair menjadi air 90 g.'], undefined, 'Perubahan wujud adalah perubahan fisika: zatnya tetap sama.'),
   ], [
     Q('Butiran air di luar gelas berisi es terbentuk karena peristiwa …', ['pengembunan uap air dari udara', 'penguapan air dari dalam gelas', 'pembekuan air', 'penyubliman es'], 0, 'Uap air di udara mendingin saat menyentuh permukaan gelas yang dingin, lalu berubah menjadi cair.', 1),
-    Q('Perubahan wujud berikut yang melepaskan kalor adalah …', ['membeku', 'mencair', 'menguap', 'menyublim'], 0, 'Saat membeku, partikel melepas energi sehingga dapat tersusun lebih rapat.'),
+    Q('Di antara membeku, mencair, menguap, dan menyublim, perubahan wujud yang melepaskan kalor adalah …', ['membeku', 'mencair', 'menguap', 'menyublim'], 0, 'Saat membeku, partikel melepas energi sehingga dapat tersusun lebih rapat.'),
     Q('Kapur barus di lemari lama-kelamaan habis tanpa meninggalkan cairan. Peristiwa ini adalah …', ['menyublim', 'mencair', 'membeku', 'mengembun'], 0, 'Kapur barus berubah langsung dari padat menjadi gas tanpa melewati wujud cair.', 1),
   ]),
   'KIM.C26.D.PARTIKEL:MASSAJENIS': K([
@@ -56,7 +56,7 @@ export const KIMIA_LENGKAP: Record<string, Content> = {
     S('Tabel periodik', ['Pada **tabel periodik**, unsur diurutkan berdasarkan nomor atom. Baris disebut **periode**; kolom disebut **golongan**.', 'Unsur dalam satu golongan memiliki sifat kimia yang mirip, misalnya natrium dan kalium sama-sama logam yang sangat reaktif.'], undefined, 'Co (kobalt) adalah unsur, sedangkan CO (karbon monoksida) adalah senyawa.'),
   ], [
     Q('Lambang unsur besi adalah …', ['Fe', 'Be', 'B', 'Ir'], 0, 'Lambang besi berasal dari nama Latinnya, ferrum.', 1),
-    Q('Unsur berikut yang termasuk logam adalah …', ['tembaga (Cu)', 'belerang (S)', 'oksigen (O)', 'karbon (C)'], 0, 'Tembaga mengilap dan menghantarkan listrik serta panas dengan baik, ciri khas logam.', 1),
+    Q('Di antara karbon (C), tembaga (Cu), belerang (S), dan oksigen (O), yang termasuk logam adalah …', ['tembaga (Cu)', 'belerang (S)', 'oksigen (O)', 'karbon (C)'], 0, 'Tembaga mengilap dan menghantarkan listrik serta panas dengan baik, ciri khas logam.', 1),
     Q('Natrium dan kalium terletak dalam satu golongan. Hal ini berarti keduanya …', ['memiliki sifat kimia yang mirip', 'memiliki nomor atom yang sama', 'merupakan nonlogam', 'memiliki massa yang sama'], 0, 'Unsur dalam satu golongan menunjukkan sifat kimia yang mirip, misalnya sama-sama bereaksi hebat dengan air.'),
   ]),
   // ---------- Hukum dasar kimia (kelas 10) ----------
@@ -115,7 +115,7 @@ export const KIMIA_LENGKAP: Record<string, Content> = {
   ], [
     Q('Pembuatan biodiesel dari minyak jelantah sesuai prinsip kimia hijau karena …', ['memanfaatkan limbah sebagai bahan baku terbarukan', 'memakai bahan bakar fosil', 'menghasilkan lebih banyak limbah', 'memerlukan pelarut beracun'], 0, 'Minyak jelantah yang semula limbah diolah menjadi bahan bakar, sehingga limbah berkurang dan bahan bakunya terbarukan.'),
     Q('Plastik dari pati singkong lebih ramah lingkungan karena …', ['mudah terurai dan bahan bakunya terbarukan', 'tidak dapat terurai', 'dibuat dari minyak bumi', 'lebih awet di tempat sampah'], 0, 'Pati berasal dari tanaman yang dapat ditanam ulang, dan plastiknya dapat diuraikan mikroorganisme.', 1),
-    Q('Tindakan siswa di sekolah yang paling sesuai dengan prinsip pencegahan limbah adalah …', ['membawa botol minum isi ulang', 'membakar sampah plastik di halaman', 'membuang sisa larutan praktikum ke selokan', 'membeli air dalam botol plastik setiap hari'], 0, 'Botol isi ulang mencegah sampah plastik terbentuk sejak awal; membakar sampah dan membuang larutan ke selokan justru mencemari.'),
+    Q('Di antara membawa botol isi ulang, membakar sampah plastik, membuang sisa larutan praktikum ke selokan, dan membeli air kemasan setiap hari, yang sesuai dengan prinsip pencegahan limbah adalah …', ['botol isi ulang', 'membakar sampah plastik', 'membuang sisa larutan', 'membeli air kemasan'], 0, 'Botol isi ulang mencegah sampah plastik terbentuk sejak awal; membakar sampah dan membuang larutan ke selokan justru mencemari.'),
   ]),
   // ---------- Perkembangan model atom (kelas 10) ----------
   'KIM.C26.E.MODELATOM:C1': K([
@@ -124,7 +124,7 @@ export const KIMIA_LENGKAP: Record<string, Content> = {
   ], [
     Q('Model atom yang menggambarkan atom seperti roti kismis dikemukakan oleh …', ['Thomson', 'Dalton', 'Rutherford', 'Bohr'], 0, 'Thomson menggambarkan elektron tersebar dalam bola bermuatan positif, mirip kismis dalam roti.', 1),
     Q('Sebagian besar sinar alfa menembus lempeng emas tanpa dibelokkan. Kesimpulan Rutherford dari hasil ini adalah …', ['sebagian besar atom berupa ruang kosong', 'atom adalah bola pejal', 'elektron bermuatan positif', 'inti atom berukuran besar'], 0, 'Jika sinar alfa lewat tanpa hambatan, berarti sebagian besar ruang dalam atom kosong.'),
-    Q('Kelemahan model atom Dalton adalah …', ['tidak dapat menjelaskan adanya elektron dan sifat listrik atom', 'tidak menjelaskan bahwa atom penyusun unsur', 'menganggap atom sebagian besar ruang kosong', 'menganggap elektron berada di kulit'], 0, 'Dalton menganggap atom tidak bisa dibagi, padahal kemudian ditemukan elektron, proton, dan neutron.'),
+    Q('Dalton menganggap atom tidak dapat dibagi lagi. Anggapan ini gugur setelah Thomson menemukan partikel bermuatan negatif di dalam atom, yaitu …', ['elektron', 'proton', 'neutron', 'inti atom'], 0, 'Dalton menganggap atom tidak bisa dibagi, padahal kemudian ditemukan elektron, proton, dan neutron.'),
   ]),
   'KIM.C26.E.MODELATOM:C2': K([
     S('Kulit elektron', ['**Bohr**: elektron mengelilingi inti pada lintasan (kulit) tertentu dengan energi tertentu, tanpa memancarkan energi.', 'Kulit diberi nama K, L, M, N, dan seterusnya dari yang terdekat dengan inti. Kulit ke-n menampung paling banyak 2n² elektron.'], [['kapasitas kulit ke-n', '2n²']]),
@@ -190,7 +190,7 @@ export const KIMIA_LENGKAP: Record<string, Content> = {
   ], [
     Q('Tumbukan efektif adalah tumbukan yang …', ['menghasilkan reaksi karena energinya cukup dan arahnya tepat', 'terjadi paling sering', 'terjadi antara partikel sejenis', 'tidak memerlukan energi'], 0, 'Hanya tumbukan dengan energi minimal sebesar Ea dan orientasi yang tepat yang mengubah pereaksi menjadi produk.', 1),
     Q('Energi aktivasi adalah …', ['energi minimum yang diperlukan agar tumbukan menghasilkan reaksi', 'energi yang dilepas reaksi', 'energi kinetik rata-rata partikel', 'energi ikatan produk'], 0, 'Ea adalah batas energi yang harus dilampaui partikel yang bertumbukan.'),
-    Q('Reaksi P memiliki Ea = 40 kJ/mol dan reaksi Q memiliki Ea = 90 kJ/mol pada suhu yang sama. Pernyataan yang tepat adalah …', ['reaksi P berlangsung lebih cepat', 'reaksi Q berlangsung lebih cepat', 'laju keduanya sama', 'reaksi P tidak memerlukan tumbukan'], 0, 'Dengan Ea lebih rendah, lebih banyak partikel P yang memiliki energi cukup untuk bereaksi.'),
+    Q('Reaksi P memiliki Ea = 40 kJ/mol dan reaksi Q memiliki Ea = 90 kJ/mol pada suhu yang sama. Yang berlangsung lebih cepat adalah reaksi …', ['P', 'Q', 'keduanya sama'], 0, 'Dengan Ea lebih rendah, lebih banyak partikel P yang memiliki energi cukup untuk bereaksi.'),
   ]),
   'KIM.C26.F.LAJU:FAKTOR': K([
     S('Konsentrasi dan luas permukaan', ['**Konsentrasi** yang lebih tinggi berarti lebih banyak partikel per volume, sehingga tumbukan lebih sering.', '**Luas permukaan** yang lebih besar (zat berupa serbuk) membuat lebih banyak partikel terpapar, sehingga tumbukan juga lebih sering.']),

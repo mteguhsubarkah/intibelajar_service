@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Kelompok berikut yang semuanya besaran pokok dengan satuan SI yang benar adalah …
+  prompt: Suhu adalah besaran pokok. Satuan SI untuk suhu adalah …
   options:
     - id: a
-      label: massa (kg), kecepatan (m/s), waktu (s)
+      label: derajat Celsius (°C)
     - id: b
-      label: panjang (cm), suhu (°C), kuat arus (A)
+      label: joule (J)
     - id: c
-      label: massa (kg), waktu (s), suhu (K)
+      label: kelvin (K)
     - id: d
-      label: gaya (N), panjang (m), waktu (s)
+      label: kalori (kal)
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - massa (kg), waktu (s), suhu (K)
+    - kelvin (K)
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.D.UKUR.BESARAN_DAN_SATUAN
   feedback:
-    correct: Kecepatan dan gaya adalah besaran turunan, sedangkan satuan SI panjang adalah meter dan suhu adalah kelvin.
-    incorrect: Jawabannya massa (kg), waktu (s), suhu (K). Kecepatan dan gaya adalah besaran turunan, sedangkan satuan SI panjang adalah meter dan suhu adalah kelvin.
+    correct: Satuan SI suhu adalah kelvin. Derajat Celsius dipakai sehari-hari, sedangkan joule dan kalori adalah satuan energi.
+    incorrect: Jawabannya kelvin (K). Satuan SI suhu adalah kelvin. Derajat Celsius dipakai sehari-hari, sedangkan joule dan kalori adalah satuan energi.
 review:
   status: PROPOSED
   decision: D7

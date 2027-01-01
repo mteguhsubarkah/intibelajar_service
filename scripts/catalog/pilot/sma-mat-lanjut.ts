@@ -173,7 +173,7 @@ export const SMA_MAT_LANJUT: Record<string, Content> = {
   ], [
     Q('Tabel f(x) untuk x = 2,9; 2,99; 2,999 adalah 5,8; 5,98; 5,998 dan untuk x = 3,1; 3,01; 3,001 adalah 6,2; 6,02; 6,002. Nilai lim x→3 f(x) adalah …', ['6', '5,998', '3', 'tidak ada'], 0, 'Dari kiri dan dari kanan, nilai f(x) sama-sama mendekati 6.', 1),
     Q('Fungsi f(x) = x + 1 untuk x < 1 dan f(x) = 2x untuk x ≥ 1. Nilai lim x→1 f(x) adalah …', ['2', '1', '3', 'tidak ada'], 0, 'Limit kiri 1 + 1 = 2 dan limit kanan 2 · 1 = 2 sama, sehingga limitnya 2.'),
-    Q('Fungsi g(x) = 3 untuk x < 0 dan g(x) = −3 untuk x ≥ 0. Pernyataan yang benar adalah …', ['lim x→0 g(x) tidak ada', 'lim x→0 g(x) = 0', 'lim x→0 g(x) = 3', 'lim x→0 g(x) = −3'], 0, 'Limit kiri 3 berbeda dengan limit kanan −3, jadi limit di x = 0 tidak ada.'),
+    Q('Fungsi g(x) = 3 untuk x < 0 dan g(x) = −3 untuk x ≥ 0. Nilai lim x→0 g(x) adalah …', ['tidak ada', '3', '−3', '0'], 0, 'Limit kiri 3 berbeda dengan limit kanan −3, jadi limit di x = 0 tidak ada.'),
   ]),
   'MAT.C26.FPLUS.LIMIT:C2': K([
     S('Substitusi langsung', ['Untuk fungsi polinomial, limit di x = a cukup dihitung f(a). Contoh: lim x→2 (x² + 3x) = 4 + 6 = 10.', 'Jika substitusi menghasilkan bentuk tak tentu 0/0, ubah dulu bentuk fungsinya.'], [['polinomial', 'lim x→a f(x) = f(a)']]),

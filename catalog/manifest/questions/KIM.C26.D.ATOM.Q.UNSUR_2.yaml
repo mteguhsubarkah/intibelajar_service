@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Unsur berikut yang termasuk logam adalah …
+  prompt: Di antara karbon (C), tembaga (Cu), belerang (S), dan oksigen (O), yang termasuk logam adalah …
   options:
     - id: a
       label: karbon (C)

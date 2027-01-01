@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pernyataan yang benar tentang efek rumah kaca adalah …
+  prompt: Permukaan Bumi yang hangat memancarkan panas. Sebagian panas itu ditahan gas tertentu di atmosfer sehingga suhu Bumi naik. Peristiwa ini disebut …
   options:
     - id: a
-      label: gas rumah kaca memantulkan semua sinar Matahari kembali ke angkasa
+      label: hujan asam
     - id: b
-      label: efek rumah kaca hanya terjadi di dalam rumah kaca tanaman
+      label: penipisan ozon
     - id: c
-      label: efek rumah kaca membuat lapisan ozon makin tebal
+      label: pelapukan
     - id: d
-      label: gas tertentu di atmosfer menahan panas dari permukaan Bumi sehingga suhu Bumi naik
+      label: efek rumah kaca
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: d
   acceptedForms:
-    - gas tertentu di atmosfer menahan panas dari permukaan Bumi sehingga suhu Bumi naik
+    - efek rumah kaca
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.D.LINGKUNGAN.PEMANASAN_GLOBAL_DAN_PERUBAHAN_IKLIM
   feedback:
     correct: Gas rumah kaca menyerap dan menahan panas yang dipancarkan permukaan Bumi.
-    incorrect: Jawabannya gas tertentu di atmosfer menahan panas dari permukaan Bumi sehingga suhu Bumi naik. Gas rumah kaca menyerap dan menahan panas yang dipancarkan permukaan Bumi.
+    incorrect: Jawabannya efek rumah kaca. Gas rumah kaca menyerap dan menahan panas yang dipancarkan permukaan Bumi.
 review:
   status: PROPOSED
   decision: D7

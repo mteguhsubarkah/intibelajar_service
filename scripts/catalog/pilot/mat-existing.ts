@@ -45,7 +45,7 @@ const EKS: PilotExisting[] = [
     S('Tumbuh atau meluruh', ['Bila **b > 1**, nilainya tumbuh (contoh 2ˣ). Bila **0 < b < 1**, nilainya meluruh (contoh (0,8)ˣ).', 'Contoh: f(x) = 3 · 2ˣ, maka f(3) = 3 · 8 = 24.'], [['b > 1', 'pertumbuhan'], ['0 < b < 1', 'peluruhan']]),
   ], [
     Q('Jika f(x) = 2^(x+1), nilai f(3) adalah …', ['8', '16', '32', '7'], 1, 'f(3) = 2^(3+1) = 2⁴ = 16.', 1),
-    Q('Fungsi manakah yang menggambarkan peluruhan?', ['f(x) = 5 · (1,2)ˣ', 'f(x) = 5 · (0,8)ˣ', 'f(x) = 0,8 · 5ˣ', 'f(x) = 2ˣ + 5'], 1, 'Peluruhan terjadi bila basis pangkatnya di antara 0 dan 1. Hanya 5 · (0,8)ˣ yang basisnya 0,8.'),
+    Q('Di antara f(x) = 5 · (1,2)ˣ, g(x) = 5 · (0,8)ˣ, h(x) = 0,8 · 5ˣ, dan k(x) = 2ˣ + 5, yang menggambarkan peluruhan adalah fungsi …', ['f', 'g', 'h', 'k'], 1, 'Peluruhan terjadi bila basis pangkatnya di antara 0 dan 1. Hanya g(x) = 5 · (0,8)ˣ yang basisnya 0,8.'),
     Q('Fungsi f(x) = a · bˣ (b > 0) memenuhi f(0) = 4 dan f(2) = 36. Nilai b adalah …', ['3', '9', '4', '6'], 0, 'f(0) = a = 4. f(2) = 4b² = 36, jadi b² = 9 dan b = 3.', 2, 'SNBT'),
   ]),
   E('GRAFIK_FUNGSI_EKSPONEN', 'GRAFIK_EKSPONEN', 'Grafik Fungsi Eksponen', [
@@ -54,7 +54,7 @@ const EKS: PilotExisting[] = [
   ], [
     Q('Grafik y = 2ˣ memotong sumbu y di titik …', ['(0, 0)', '(0, 1)', '(1, 0)', '(0, 2)'], 1, 'Saat x = 0, y = 2⁰ = 1. Jadi titik potongnya (0, 1).', 1),
     Q('Asimtot datar grafik y = 3ˣ − 4 adalah …', ['y = 0', 'y = −4', 'y = 4', 'x = −4'], 1, '3ˣ mendekati 0 untuk x sangat kecil, jadi y mendekati −4. Asimtotnya y = −4.'),
-    Q('Pernyataan yang benar tentang grafik y = (1/2)ˣ adalah …', ['naik dari kiri ke kanan', 'turun dari kiri ke kanan', 'berupa garis lurus', 'memotong sumbu x di (1, 0)'], 1, 'Basis 1/2 berada di antara 0 dan 1, jadi grafiknya turun. Grafik eksponen tidak pernah memotong sumbu x.'),
+    Q('Dari kiri ke kanan, grafik y = (1/2)ˣ naik, turun, atau mendatar?', ['naik', 'turun', 'mendatar'], 1, 'Basis 1/2 berada di antara 0 dan 1, jadi grafiknya turun. Grafik eksponen tidak pernah memotong sumbu x.'),
   ]),
   E('DEFINISI_LOGARITMA', 'DEFINISI_LOGARITMA', 'Definisi Logaritma', [
     S('Logaritma = mencari pangkat', ['**ᵃlog b = c** artinya **aᶜ = b**. Logaritma menjawab: "a dipangkatkan berapa supaya hasilnya b?"', 'Syarat: a > 0, a ≠ 1, dan b > 0.'], [['ᵃlog b = c', 'aᶜ = b'], ['²log 8', '3']]),
@@ -177,7 +177,7 @@ const VEK: PilotExisting[] = [
     S('Skalar dan vektor', ['**Skalar** hanya punya besar (massa, suhu, waktu). **Vektor** punya besar dan **arah** (perpindahan, kecepatan, gaya).', 'Vektor digambar sebagai anak panah: panjangnya menyatakan besar, ujungnya menyatakan arah.'], [['vektor', 'besar + arah']]),
     S('Kapan dua vektor sama?', ['Dua vektor **sama** bila besar dan arahnya sama, walaupun letaknya berbeda. Vektor yang besarnya sama tapi arahnya berlawanan disebut **vektor negatif**.'], [['−a', 'besar sama, arah berlawanan']], 'Menggeser anak panah tanpa memutarnya tidak mengubah vektornya.'),
   ], [
-    Q('Manakah yang termasuk besaran vektor?', ['massa', 'suhu', 'perpindahan', 'waktu'], 2, 'Perpindahan memiliki besar dan arah. Massa, suhu, dan waktu hanya memiliki besar.', 1, 'KM'),
+    Q('Di antara massa, suhu, perpindahan, dan waktu, yang termasuk besaran vektor adalah …', ['massa', 'suhu', 'perpindahan', 'waktu'], 2, 'Perpindahan memiliki besar dan arah. Massa, suhu, dan waktu hanya memiliki besar.', 1, 'KM'),
     Q('Dua vektor dikatakan sama jika …', ['letak titik pangkalnya sama', 'besar dan arahnya sama', 'besarnya sama saja', 'arahnya berlawanan'], 1, 'Vektor ditentukan oleh besar dan arah; letaknya tidak berpengaruh.', 1, 'KM'),
   ], 4),
   V('NOTASI_VEKTOR', 'NOTASI', 'Notasi Vektor', [

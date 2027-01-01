@@ -13,16 +13,16 @@ export const SMP_KIM: Record<string, Content> = {
     S('Zat tunggal: unsur dan senyawa', ['**Unsur** adalah zat tunggal yang tidak dapat diuraikan lagi secara kimia, misalnya besi (Fe) dan oksigen (O₂).', '**Senyawa** adalah gabungan dua unsur atau lebih dengan perbandingan tetap, misalnya air (H₂O) dan garam dapur (NaCl). Sifat senyawa berbeda dari sifat unsur penyusunnya.'], [['air', 'H₂O'], ['garam dapur', 'NaCl']]),
     S('Campuran', ['Campuran tersusun dari beberapa zat tanpa perbandingan tetap, dan sifat zat penyusunnya masih ada.', '**Homogen**: tampak menyatu (larutan gula, udara). **Heterogen**: komponennya masih terlihat (pasir dan air, salad buah).'], [['campuran', 'komposisi berubah-ubah']], 'Rumus kimianya tetap → senyawa. Komposisinya bisa berubah-ubah → campuran.'),
   ], [
-    Q('Kelompok zat berikut yang semuanya unsur adalah …', ['besi, oksigen, emas', 'air, garam, gula', 'udara, sirup, besi', 'emas, air, tembaga'], 0, 'Besi, oksigen, dan emas tidak dapat diuraikan lagi. Air, garam, dan gula adalah senyawa; udara dan sirup campuran.', 1),
+    Q('Di antara besi, air, gula, dan udara, yang termasuk unsur adalah …', ['besi', 'air', 'gula', 'udara'], 0, 'Besi tidak dapat diuraikan lagi menjadi zat lain, jadi termasuk unsur. Air dan gula adalah senyawa; udara adalah campuran.', 1),
     Q('Air laut tergolong …', ['unsur', 'senyawa', 'campuran homogen', 'campuran heterogen'], 2, 'Air laut berisi air dan berbagai garam terlarut tanpa perbandingan tetap, dan tampak menyatu.'),
-    Q('Ciri senyawa adalah …', ['sifatnya sama dengan unsur penyusunnya', 'tersusun dari unsur-unsur dengan perbandingan tetap', 'dapat dipisahkan dengan penyaringan', 'komposisinya berubah-ubah'], 1, 'Senyawa selalu tersusun dengan perbandingan tetap dan sifatnya baru, berbeda dari unsur penyusunnya.'),
+    Q('Zat tunggal yang tersusun dari dua unsur atau lebih dengan perbandingan tetap disebut …', ['unsur', 'senyawa', 'campuran homogen', 'campuran heterogen'], 1, 'Senyawa selalu tersusun dengan perbandingan tetap dan sifatnya baru, berbeda dari unsur penyusunnya.'),
   ], 4),
   'KIM.C26.D.MATERI:C2': K([
     S('Perubahan fisika', ['Perubahan fisika tidak menghasilkan zat baru; biasanya hanya bentuk, ukuran, atau wujudnya yang berubah.', 'Contoh: es mencair, kertas digunting, gula larut dalam air, lilin meleleh.'], [['perubahan fisika', 'tidak ada zat baru']]),
     S('Perubahan kimia', ['Perubahan kimia menghasilkan zat baru dengan sifat berbeda: kayu terbakar, besi berkarat, nasi basi, kue dipanggang.', 'Sifat kimia, seperti mudah terbakar atau mudah berkarat, terlihat saat zat berubah menjadi zat lain.'], [['perubahan kimia', 'terbentuk zat baru']], 'Tanyakan: apakah terbentuk zat baru? Jika ya, itu perubahan kimia.'),
   ], [
-    Q('Contoh perubahan kimia adalah …', ['es mencair', 'besi berkarat', 'kertas dilipat', 'air menguap'], 1, 'Karat adalah zat baru (besi oksida). Pilihan lain hanya mengubah bentuk atau wujud.', 1),
-    Q('Contoh perubahan fisika adalah …', ['kayu terbakar', 'susu menjadi yoghurt', 'lilin meleleh', 'nasi menjadi basi'], 2, 'Lilin yang meleleh hanya berubah wujud; lilin cair tetap lilin.'),
+    Q('Di antara kertas dilipat, air menguap, es mencair, dan petasan meledak, yang termasuk perubahan kimia adalah …', ['kertas', 'petasan', 'air', 'es'], 1, 'Petasan yang meledak menghasilkan zat baru berupa gas dan abu. Pilihan lain hanya mengubah bentuk atau wujud.', 1),
+    Q('Di antara lilin meleleh, nasi menjadi basi, kayu terbakar, dan susu menjadi yoghurt, yang termasuk perubahan fisika adalah …', ['nasi', 'kayu', 'lilin', 'susu'], 2, 'Lilin yang meleleh hanya berubah wujud; lilin cair tetap lilin.'),
     Q('Sifat "mudah terbakar" merupakan …', ['sifat fisika', 'sifat kimia', 'perubahan fisika', 'campuran'], 1, 'Mudah terbakar adalah kemampuan suatu zat berubah menjadi zat baru, jadi termasuk sifat kimia.'),
   ], 4),
   'KIM.C26.D.MATERI:PEMISAHAN': K([
@@ -48,14 +48,14 @@ export const SMP_KIM: Record<string, Content> = {
   ], [
     Q('Zat adiktif yang terdapat dalam rokok adalah …', ['kafein', 'nikotin', 'aspartam', 'lesitin'], 1, 'Nikotin adalah zat adiktif utama dalam tembakau.', 1),
     Q('Ciri utama zat adiktif adalah …', ['memberi warna pada makanan', 'menimbulkan ketergantungan', 'mengawetkan makanan', 'menambah gizi'], 1, 'Zat adiktif membuat pemakainya ingin terus menggunakannya (kecanduan).', 1),
-    Q('Seorang teman menawarkan rokok elektrik kepadamu. Sikap yang paling tepat adalah …', ['mencoba sekali saja', 'menolak dengan tegas dan menjelaskan alasannya', 'menyimpannya untuk nanti', 'membelinya agar dianggap keren'], 1, 'Rokok elektrik juga mengandung nikotin yang adiktif. Menolak dengan tegas melindungi kesehatanmu.'),
+    Q('Seorang teman menawarkan rokok elektrik kepadamu. Di antara membeli, mencoba sekali, menolak, dan menyimpannya, sikap yang paling tepat adalah …', ['membeli', 'menolak', 'mencoba sekali', 'menyimpan'], 1, 'Rokok elektrik juga mengandung nikotin yang adiktif. Menolak dengan tegas melindungi kesehatanmu.'),
   ], 4),
   // ---------- Reaksi kimia dan asam–basa dasar ----------
   'KIM.C26.D.REAKSI:C1': K([
     S('Tanda reaksi kimia', ['Reaksi kimia menghasilkan zat baru.', 'Tanda-tandanya: perubahan warna, terbentuk gas (gelembung), terbentuk endapan, dan perubahan suhu (menjadi panas atau dingin).'], [['tanda reaksi', 'warna, gas, endapan, suhu']]),
     S('Contoh sehari-hari', ['Tablet vitamin C effervescent dimasukkan ke air → muncul gelembung gas. Apel yang dipotong menjadi cokelat → perubahan warna. Kayu dibakar → panas dan cahaya.'], [['effervescent', 'gelembung gas CO₂']], 'Satu tanda saja belum tentu reaksi kimia; es mencair juga menyerap panas. Pastikan ada zat baru.'),
   ], [
-    Q('Tanda terjadinya reaksi kimia adalah …', ['terbentuk gas atau endapan', 'benda berubah ukuran', 'zat berubah wujud saja', 'benda berpindah tempat'], 0, 'Gas atau endapan baru menunjukkan terbentuknya zat baru.', 1),
+    Q('Di antara es yang mencair, kertas yang digunting, apel yang menjadi cokelat setelah dibelah, dan gula yang larut, yang mengalami reaksi kimia adalah …', ['apel', 'es', 'kertas', 'gula'], 0, 'Warna cokelat pada apel menandakan terbentuknya zat baru. Es, kertas, dan gula hanya berubah wujud atau bentuk.', 1),
     Q('Cuka dicampur dengan soda kue lalu muncul banyak gelembung. Gelembung itu menunjukkan …', ['terbentuk gas baru', 'air mendidih', 'soda kue mencair', 'terjadi penguapan'], 0, 'Cuka (asam) bereaksi dengan soda kue menghasilkan gas karbon dioksida.', 1),
     Q('Dua larutan dicampur, lalu terbentuk padatan yang tidak larut di dasar tabung. Padatan itu disebut …', ['endapan', 'larutan', 'pelarut', 'katalis'], 0, 'Padatan tak larut yang terbentuk dari reaksi dua larutan disebut endapan.'),
   ], 4),

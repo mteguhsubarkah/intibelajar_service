@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Tindakan siswa di sekolah yang paling sesuai dengan prinsip pencegahan limbah adalah …
+  prompt: Di antara membawa botol isi ulang, membakar sampah plastik, membuang sisa larutan praktikum ke selokan, dan membeli air kemasan setiap hari, yang sesuai dengan prinsip pencegahan limbah adalah …
   options:
     - id: a
-      label: membawa botol minum isi ulang
+      label: botol isi ulang
     - id: b
-      label: membakar sampah plastik di halaman
+      label: membakar sampah plastik
     - id: c
-      label: membuang sisa larutan praktikum ke selokan
+      label: membuang sisa larutan
     - id: d
-      label: membeli air dalam botol plastik setiap hari
+      label: membeli air kemasan
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - membawa botol minum isi ulang
+    - botol isi ulang
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.E.HIJAU.KIMIA_HIJAU_DAN_PEMBANGUNAN_BERKELANJUTA
   feedback:
     correct: Botol isi ulang mencegah sampah plastik terbentuk sejak awal; membakar sampah dan membuang larutan ke selokan justru mencemari.
-    incorrect: Jawabannya membawa botol minum isi ulang. Botol isi ulang mencegah sampah plastik terbentuk sejak awal; membakar sampah dan membuang larutan ke selokan justru mencemari.
+    incorrect: Jawabannya botol isi ulang. Botol isi ulang mencegah sampah plastik terbentuk sejak awal; membakar sampah dan membuang larutan ke selokan justru mencemari.
 review:
   status: PROPOSED
   decision: D7

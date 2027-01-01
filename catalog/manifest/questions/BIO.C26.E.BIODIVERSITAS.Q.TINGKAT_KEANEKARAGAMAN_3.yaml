@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Contoh keanekaragaman tingkat ekosistem adalah …
+  prompt: Sebuah wilayah memiliki hutan hujan tropis, padang rumput, dan terumbu karang. Keanekaragaman hayati ini termasuk tingkat …
   options:
     - id: a
-      label: variasi warna kulit manusia
+      label: gen
     - id: b
-      label: mangga harum manis dan mangga golek
+      label: spesies
     - id: c
-      label: hutan hujan tropis, padang rumput, dan terumbu karang
+      label: ekosistem
     - id: d
-      label: kelapa gading dan kelapa hijau
+      label: populasi
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - hutan hujan tropis, padang rumput, dan terumbu karang
+    - ekosistem
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.E.BIODIVERSITAS.TINGKAT_KEANEKARAGAMAN
   feedback:
     correct: Yang dibandingkan adalah lingkungan utuh beserta makhluk hidupnya, yaitu ekosistem.
-    incorrect: Jawabannya hutan hujan tropis, padang rumput, dan terumbu karang. Yang dibandingkan adalah lingkungan utuh beserta makhluk hidupnya, yaitu ekosistem.
+    incorrect: Jawabannya ekosistem. Yang dibandingkan adalah lingkungan utuh beserta makhluk hidupnya, yaitu ekosistem.
 review:
   status: PROPOSED
   decision: D7

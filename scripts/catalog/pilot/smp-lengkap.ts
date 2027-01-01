@@ -17,7 +17,7 @@ export const SMP_LENGKAP: Record<string, Content> = {
   ], [
     Q('Bilangan bulat yang terletak di antara −3 dan 2 adalah …', ['−2, −1, 0, 1', '−3, −2, −1, 0, 1, 2', '−2, −1, 1', '−1, 0, 1'], 0, 'Di antara −3 dan 2 (tanpa −3 dan 2) ada −2, −1, 0, dan 1. Nol juga bilangan bulat.', 1),
     Q('Suhu kota A −6 °C, kota B −2 °C, kota C 3 °C, dan kota D −9 °C. Kota yang paling dingin adalah …', ['kota D', 'kota A', 'kota B', 'kota C'], 0, '−9 letaknya paling kiri di garis bilangan, jadi suhunya paling rendah.', 1),
-    Q('Pernyataan yang benar adalah …', ['−5 < −2', '−5 > −2', '−1 < −4', '0 < −3'], 0, '−5 ada di kiri −2, jadi −5 lebih kecil dari −2.'),
+    Q('Bilangan terkecil di antara −4, 1, −7, dan 2 adalah …', ['−7', '−4', '1', '2'], 0, 'Pada garis bilangan, −7 berada paling kiri, jadi −7 paling kecil.'),
     Q('Di garis bilangan, bilangan yang letaknya 4 langkah di kiri angka 1 adalah …', ['−3', '5', '−4', '3'], 0, 'Ke kiri berarti berkurang: 1 − 4 = −3.'),
   ], 4),
   'MAT.C26.D.BILANGAN:KALIBAGI': K([
@@ -107,7 +107,7 @@ export const SMP_LENGKAP: Record<string, Content> = {
     S('Membandingkan sebaran', ['Dua kelompok bisa punya rata-rata sama tetapi sebarannya berbeda. Kelompok dengan jangkauan lebih kecil nilainya lebih seragam.', 'Contoh: 70, 72, 75, 78, 80 dan 50, 60, 75, 90, 100 sama-sama berata-rata 75, tetapi jangkauannya 10 dan 50.'], [['data seragam', 'jangkauan kecil']], 'Urutkan data dulu supaya data terbesar dan terkecil tidak terlewat.'),
   ], [
     Q('Jangkauan dari data 7, 4, 9, 6, 10, 5 adalah …', ['6', '10', '4', '7'], 0, 'Data terbesar 10 dan terkecil 4, jadi jangkauannya 10 − 4 = 6.', 1),
-    Q('Nilai kelompok A: 70, 72, 75, 78, 80. Nilai kelompok B: 50, 60, 75, 90, 100. Pernyataan yang benar adalah …', ['Rata-rata keduanya sama, tetapi nilai kelompok B lebih menyebar.', 'Rata-rata kelompok B lebih besar karena ada nilai 100.', 'Nilai kelompok A lebih menyebar karena datanya rapat.', 'Kedua kelompok punya jangkauan yang sama.'], 0, 'Kedua rata-rata = 375 : 5 = 75. Jangkauan A = 10, jangkauan B = 50, jadi B lebih menyebar.'),
+    Q('Nilai kelompok A: 70, 72, 75, 78, 80. Nilai kelompok B: 50, 60, 75, 90, 100. Rata-rata keduanya sama. Yang nilainya lebih menyebar adalah kelompok …', ['B', 'A', 'keduanya sama'], 0, 'Kedua rata-rata = 375 : 5 = 75. Jangkauan A = 10, jangkauan B = 50, jadi B lebih menyebar.'),
     Q('Dalam seminggu, suhu tertinggi di sebuah kota 32 °C dan jangkauan suhunya 9 °C. Suhu terendahnya adalah …', ['23 °C', '41 °C', '9 °C', '27 °C'], 0, 'Jangkauan = tertinggi − terendah, jadi terendah = 32 − 9 = 23 °C.'),
   ], 4),
 
@@ -134,7 +134,7 @@ export const SMP_LENGKAP: Record<string, Content> = {
   ], [
     Q('Petani di lereng gunung membuat undakan-undakan tanah yang datar untuk menanam padi. Teknik ini disebut …', ['terasering', 'reboisasi', 'rotasi tanaman', 'irigasi'], 0, 'Undakan (sengkedan) memperlambat aliran air sehingga tanah tidak terkikis: terasering.', 1),
     Q('Penyebab utama erosi di lereng yang gundul adalah …', ['tidak ada akar tanaman yang mengikat tanah, sehingga air hujan mudah mengikis tanah', 'tanah di lereng terlalu banyak mengandung humus', 'cacing tanah membuat terlalu banyak lubang', 'air hujan di lereng lebih asam'], 0, 'Akar tanaman mengikat tanah dan daun menahan air hujan; tanpa keduanya, tanah mudah terbawa air.'),
-    Q('Tindakan yang paling menjaga kesuburan tanah dalam jangka panjang adalah …', ['menggilir jenis tanaman dan memberi kompos', 'memberi pupuk kimia sebanyak-banyaknya setiap musim', 'membakar sisa panen di lahan', 'menanam satu jenis tanaman terus-menerus'], 0, 'Rotasi tanaman dan kompos mengembalikan hara dan memperbaiki struktur tanah; pupuk kimia berlebihan dan pembakaran merusaknya.'),
+    Q('Di antara menggilir jenis tanaman, memberi pupuk kimia sebanyak-banyaknya, membakar sisa panen, dan menanam satu jenis tanaman terus-menerus, yang menjaga kesuburan tanah dalam jangka panjang adalah …', ['menggilir tanaman', 'pupuk kimia', 'membakar sisa panen', 'satu jenis tanaman'], 0, 'Menggilir tanaman menjaga hara dan struktur tanah; pupuk kimia berlebihan dan pembakaran merusaknya.'),
   ], 4),
 
   // ---------- IPA IX Bab 6: isu-isu lingkungan ----------
@@ -151,15 +151,15 @@ export const SMP_LENGKAP: Record<string, Content> = {
     S('Dampaknya', ['Suhu rata-rata naik, es di kutub mencair, dan **permukaan laut naik**.', 'Cuaca ekstrem (banjir, kemarau panjang) makin sering. **Cuaca** adalah keadaan udara harian; **iklim** adalah pola cuaca selama puluhan tahun.'], [['pemanasan global', 'gas rumah kaca ↑ → suhu ↑']], 'Hutan menyerap CO₂, jadi penebangan hutan ikut memperparah pemanasan global.'),
   ], [
     Q('Gas rumah kaca utama yang dihasilkan dari pembakaran bensin, solar, dan batu bara adalah …', ['karbon dioksida (CO₂)', 'oksigen (O₂)', 'nitrogen (N₂)', 'helium (He)'], 0, 'Bahan bakar fosil mengandung karbon; saat dibakar menghasilkan CO₂.', 1),
-    Q('Salah satu dampak pemanasan global adalah …', ['naiknya permukaan air laut', 'bertambahnya lapisan es di kutub', 'turunnya suhu rata-rata Bumi', 'hilangnya musim hujan di seluruh dunia'], 0, 'Suhu naik membuat es mencair dan air laut memuai, sehingga permukaan laut naik.'),
-    Q('Pernyataan yang benar tentang efek rumah kaca adalah …', ['gas tertentu di atmosfer menahan panas dari permukaan Bumi sehingga suhu Bumi naik', 'gas rumah kaca memantulkan semua sinar Matahari kembali ke angkasa', 'efek rumah kaca hanya terjadi di dalam rumah kaca tanaman', 'efek rumah kaca membuat lapisan ozon makin tebal'], 0, 'Gas rumah kaca menyerap dan menahan panas yang dipancarkan permukaan Bumi.'),
+    Q('Di antara turunnya suhu Bumi, hilangnya musim hujan di seluruh dunia, naiknya permukaan air laut, dan bertambahnya es di kutub, yang merupakan dampak pemanasan global adalah …', ['air laut', 'suhu Bumi', 'musim hujan', 'es di kutub'], 0, 'Suhu naik membuat es mencair dan air laut memuai, sehingga permukaan laut naik.'),
+    Q('Permukaan Bumi yang hangat memancarkan panas. Sebagian panas itu ditahan gas tertentu di atmosfer sehingga suhu Bumi naik. Peristiwa ini disebut …', ['efek rumah kaca', 'hujan asam', 'penipisan ozon', 'pelapukan'], 0, 'Gas rumah kaca menyerap dan menahan panas yang dipancarkan permukaan Bumi.'),
   ], 4),
   'BIO.C26.D.LINGKUNGAN:BERKELANJUTAN': K([
     S('Mengurangi sampah', ['Urutan terbaik: **reduce** (kurangi sejak awal), **reuse** (pakai ulang), lalu **recycle** (daur ulang).', 'Sampah organik seperti sisa makanan diolah menjadi **kompos**, bukan dibuang atau dibakar.'], [['urutan 3R', 'reduce → reuse → recycle']]),
     S('Jejak karbon', ['**Jejak karbon** adalah banyaknya CO₂ yang dihasilkan dari kegiatan kita.', 'Menguranginya: naik transportasi umum atau bersepeda, mematikan lampu yang tidak dipakai, dan tidak membuang-buang makanan.'], [['hidup berkelanjutan', 'memenuhi kebutuhan kini tanpa merusak masa depan']], 'Pilih tindakan yang mencegah sampah atau emisi muncul, bukan hanya membereskannya.'),
   ], [
-    Q('Contoh tindakan **reduce** adalah …', ['membawa botol minum sendiri agar tidak membeli air kemasan', 'mengubah botol bekas menjadi pot tanaman', 'menjual kardus bekas ke pengepul untuk didaur ulang', 'membakar sampah plastik di halaman'], 0, 'Reduce berarti mencegah sampah muncul. Pot dari botol adalah reuse, kardus ke pengepul adalah recycle.', 1),
+    Q('Membawa botol minum sendiri agar tidak membeli air kemasan mencegah sampah muncul sejak awal. Dalam prinsip 3R, tindakan ini disebut …', ['reduce', 'reuse', 'recycle', 'pengomposan'], 0, 'Reduce berarti mencegah sampah muncul. Memakai lagi barang bekas adalah reuse, mengolahnya menjadi bahan baru adalah recycle.', 1),
     Q('Cara paling tepat mengolah sampah sisa makanan di rumah adalah …', ['dijadikan kompos', 'dibakar bersama plastik', 'dibuang ke sungai', 'dicampur dengan sampah plastik'], 0, 'Sampah organik terurai menjadi kompos yang menyuburkan tanah.'),
-    Q('Kebiasaan yang paling mengurangi jejak karbon harian seorang siswa adalah …', ['naik sepeda atau angkutan umum ke sekolah', 'diantar mobil pribadi setiap hari', 'membiarkan lampu kamar menyala saat pergi', 'membeli makanan baru setiap kali bosan'], 0, 'Bersepeda dan angkutan umum menghasilkan CO₂ jauh lebih sedikit per orang.'),
+    Q('Di antara mobil pribadi, bus, sepeda, dan taksi, kendaraan ke sekolah dengan jejak karbon paling kecil adalah …', ['sepeda', 'mobil pribadi', 'bus', 'taksi'], 0, 'Sepeda tidak memakai bahan bakar, jadi hampir tidak menghasilkan CO₂.'),
   ], 4),
 };

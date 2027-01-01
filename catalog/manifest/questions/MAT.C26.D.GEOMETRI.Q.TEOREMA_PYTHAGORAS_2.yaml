@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Tiga bilangan berikut yang dapat menjadi panjang sisi segitiga siku-siku adalah …
+  prompt: Di antara (6, 8, 12), (9, 12, 15), (5, 11, 12), dan (4, 5, 6), yang dapat menjadi panjang sisi segitiga siku-siku adalah …
   options:
     - id: a
       label: 6, 8, 12

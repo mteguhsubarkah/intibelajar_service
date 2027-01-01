@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Titik manakah yang memenuhi sistem x + y ≤ 6, x − y ≥ 0, x ≥ 0, y ≥ 0?
+  prompt: Di antara titik (4, 1), (1, 4), (5, 3), dan (0, 7), yang memenuhi sistem x + y ≤ 6, x − y ≥ 0, x ≥ 0, y ≥ 0 adalah …
   options:
     - id: a
       label: (4, 1)

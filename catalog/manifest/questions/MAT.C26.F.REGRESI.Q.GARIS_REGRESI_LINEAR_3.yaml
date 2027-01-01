@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Garis regresi ŷ = 80 − 2,5x memodelkan sisa baterai (%) terhadap lama pemakaian (jam). Pernyataan yang benar adalah …
+  prompt: Garis regresi ŷ = 80 − 2,5x memodelkan sisa baterai (%) terhadap lama pemakaian (jam). Setiap jam pemakaian, sisa baterai turun rata-rata sebesar …
   options:
     - id: a
-      label: setiap jam, baterai bertambah 2,5%
+      label: 80%
     - id: b
-      label: baterai habis tepat setelah 80 jam
+      label: 25%
     - id: c
-      label: baterai mula-mula 2,5%
+      label: 77,5%
     - id: d
-      label: setiap jam pemakaian, sisa baterai turun rata-rata 2,5%
+      label: 2,5%
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: d
   acceptedForms:
-    - setiap jam pemakaian, sisa baterai turun rata-rata 2,5%
+    - 2,5%
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.F.REGRESI.GARIS_REGRESI_LINEAR
   feedback:
     correct: Gradien −2,5 berarti ŷ turun 2,5 untuk setiap kenaikan x sebesar 1 jam.
-    incorrect: Jawabannya setiap jam pemakaian, sisa baterai turun rata-rata 2,5%. Gradien −2,5 berarti ŷ turun 2,5 untuk setiap kenaikan x sebesar 1 jam.
+    incorrect: Jawabannya 2,5%. Gradien −2,5 berarti ŷ turun 2,5 untuk setiap kenaikan x sebesar 1 jam.
 review:
   status: PROPOSED
   decision: D7

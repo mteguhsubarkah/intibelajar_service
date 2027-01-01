@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Peristiwa berikut yang menunjukkan bahwa makhluk hidup bernapas adalah …
+  prompt: Di antara putri malu yang menutup saat disentuh, paus yang naik ke permukaan untuk mengambil udara, kacang hijau yang berkecambah, dan kucing yang melahirkan, yang menunjukkan ciri bernapas adalah …
   options:
     - id: a
-      label: daun putri malu menutup saat disentuh
+      label: putri malu
     - id: b
-      label: ikan paus muncul ke permukaan secara berkala untuk mengambil udara
+      label: paus
     - id: c
-      label: biji kacang hijau berkecambah
+      label: kacang hijau
     - id: d
-      label: kucing melahirkan anak
+      label: kucing
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - ikan paus muncul ke permukaan secara berkala untuk mengambil udara
+    - paus
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.D.KLASIFIKASI.CIRI_KEHIDUPAN
   feedback:
-    correct: Paus bernapas dengan paru-paru sehingga harus naik mengambil udara. Pilihan lain menunjukkan peka rangsang, tumbuh, dan berkembang biak.
-    incorrect: Jawabannya ikan paus muncul ke permukaan secara berkala untuk mengambil udara. Paus bernapas dengan paru-paru sehingga harus naik mengambil udara. Pilihan lain menunjukkan peka rangsang, tumbuh, dan berkembang biak.
+    correct: Paus bernapas dengan paru-paru sehingga harus naik mengambil udara. Yang lain menunjukkan peka rangsang, tumbuh, dan berkembang biak.
+    incorrect: Jawabannya paus. Paus bernapas dengan paru-paru sehingga harus naik mengambil udara. Yang lain menunjukkan peka rangsang, tumbuh, dan berkembang biak.
 review:
   status: PROPOSED
   decision: D7

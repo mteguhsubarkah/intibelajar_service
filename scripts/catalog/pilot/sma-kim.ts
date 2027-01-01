@@ -14,14 +14,14 @@ export const SMA_KIM: Record<string, Content> = {
     S('Yang tidak menghasilkan ion', ['Gula (C₁₂H₂₂O₁₁), urea, dan alkohol larut sebagai molekul utuh, sehingga tidak ada ion yang terbentuk.', 'Saat menulis reaksi ionisasi, hitung jumlah ionnya. Contoh: CaCl₂ → Ca²⁺ + 2Cl⁻ menghasilkan 3 ion.'], [['CaCl₂', 'Ca²⁺ + 2Cl⁻ (3 ion)']], 'Jumlah muatan positif dan negatif hasil ionisasi selalu seimbang.'),
   ], [
     Q('Reaksi ionisasi Al₂(SO₄)₃ yang benar adalah …', ['Al₂(SO₄)₃ → 2Al³⁺ + 3SO₄²⁻', 'Al₂(SO₄)₃ → Al³⁺ + SO₄²⁻', 'Al₂(SO₄)₃ → 2Al²⁺ + 3SO₄³⁻', 'Al₂(SO₄)₃ → 3Al³⁺ + 2SO₄²⁻'], 0, 'Dua ion Al³⁺ (muatan +6) diimbangi tiga ion SO₄²⁻ (muatan −6).'),
-    Q('Zat berikut yang larut dalam air tanpa menghasilkan ion adalah …', ['glukosa', 'NaOH', 'HCl', 'KCl'], 0, 'Glukosa adalah senyawa kovalen yang larut sebagai molekul utuh.', 1),
+    Q('Di antara glukosa, NaOH, HCl, dan KCl, zat yang larut dalam air tanpa menghasilkan ion adalah …', ['glukosa', 'NaOH', 'HCl', 'KCl'], 0, 'Glukosa adalah senyawa kovalen yang larut sebagai molekul utuh.', 1),
     Q('Banyak ion yang dihasilkan dari ionisasi sempurna satu satuan rumus Mg(NO₃)₂ adalah …', ['3', '2', '5', '9'], 0, 'Mg(NO₃)₂ → Mg²⁺ + 2NO₃⁻, jadi ada 1 + 2 = 3 ion.'),
   ], 4),
   'KIM.C26.F.ELEKTROLIT:C2': K([
     S('Derajat ionisasi', ['**Derajat ionisasi α** = banyak zat yang terionisasi dibagi banyak zat mula-mula.', 'Elektrolit **kuat**: α ≈ 1 (terionisasi sempurna). Elektrolit **lemah**: 0 < α < 1. **Nonelektrolit**: α = 0.'], [['derajat ionisasi', 'α = terionisasi / mula-mula']]),
     S('Contoh tiap kelompok', ['Kuat: asam kuat (HCl, H₂SO₄, HNO₃), basa kuat (NaOH, KOH), dan sebagian besar garam (NaCl).', 'Lemah: asam lemah (CH₃COOH, HF) dan basa lemah (NH₃ atau NH₄OH). Nonelektrolit: gula, urea, alkohol.'], [['kuat', 'HCl, NaOH, NaCl'], ['lemah', 'CH₃COOH, NH₄OH']], 'Kuat-lemahnya elektrolit ditentukan jenis zatnya, bukan seberapa pekat larutannya.'),
   ], [
-    Q('Kelompok zat berikut yang semuanya elektrolit kuat adalah …', ['HCl, NaOH, KNO₃', 'CH₃COOH, NaCl, urea', 'NH₄OH, HF, gula', 'HCl, alkohol, NaCl'], 0, 'HCl (asam kuat), NaOH (basa kuat), dan KNO₃ (garam) terionisasi sempurna dalam air.'),
+    Q('Di antara KNO₃, CH₃COOH, urea, dan gula, yang termasuk elektrolit kuat adalah …', ['KNO₃', 'CH₃COOH', 'urea', 'gula'], 0, 'KNO₃ adalah garam yang terionisasi sempurna dalam air. CH₃COOH elektrolit lemah, sedangkan urea dan gula nonelektrolit.'),
     Q('Dari 0,2 mol asam lemah HA, sebanyak 0,01 mol terionisasi. Derajat ionisasinya adalah …', ['0,05', '0,01', '0,2', '0,5'], 0, 'α = 0,01 / 0,2 = 0,05.', 1),
     Q('Larutan cuka (CH₃COOH) termasuk elektrolit lemah karena …', ['hanya sebagian molekulnya terionisasi', 'tidak menghasilkan ion sama sekali', 'terionisasi sempurna', 'merupakan senyawa ion'], 0, 'Asam asetat adalah asam lemah, sehingga hanya sebagian kecil molekulnya yang terionisasi (0 < α < 1).'),
   ], 4),
@@ -71,7 +71,7 @@ export const SMA_KIM: Record<string, Content> = {
     S('Rumus untuk larutan elektrolit', ['Semua rumus koligatif dikalikan i: **ΔTb = Kb · m · i**, **ΔTf = Kf · m · i**, dan **π = MRTi**.', 'Elektrolit kuat (α = 1): i = n. Contoh: NaCl → i = 2, CaCl₂ → i = 3. Nonelektrolit: i = 1.'], [['elektrolit kuat', 'i = n']], 'Untuk membandingkan larutan, hitung m × i, yaitu banyaknya partikel.'),
   ], [
     Q('Larutan NaCl 0,2 m (α = 1) dalam air (Kf = 1,86 °C/m) membeku pada suhu …', ['−0,744 °C', '−0,372 °C', '−0,186 °C', '−1,116 °C'], 0, 'Untuk NaCl, i = 2. ΔTf = 1,86 × 0,2 × 2 = 0,744 °C, jadi titik bekunya −0,744 °C.'),
-    Q('Larutan berikut yang memiliki titik didih paling tinggi adalah …', ['CaCl₂ 0,1 m', 'NaCl 0,1 m', 'glukosa 0,2 m', 'urea 0,1 m'], 0, 'Bandingkan m × i: CaCl₂ 0,1 × 3 = 0,3; NaCl 0,1 × 2 = 0,2; glukosa 0,2 × 1 = 0,2; urea 0,1. Yang terbesar CaCl₂.', 3),
+    Q('Di antara larutan NaCl 0,1 m, glukosa 0,2 m, urea 0,1 m, dan CaCl₂ 0,1 m, yang titik didihnya paling tinggi adalah larutan …', ['CaCl₂', 'NaCl', 'glukosa', 'urea'], 0, 'Bandingkan m × i: CaCl₂ 0,1 × 3 = 0,3; NaCl 0,1 × 2 = 0,2; glukosa 0,2 × 1 = 0,2; urea 0,1. Yang terbesar CaCl₂.', 3),
     Q('Elektrolit biner lemah dengan derajat ionisasi 0,4 memiliki faktor van \'t Hoff sebesar …', ['1,4', '2,4', '0,4', '0,8'], 0, 'i = 1 + (n − 1)α = 1 + (2 − 1) × 0,4 = 1,4.'),
   ]),
   // ---------- Redoks dan elektrokimia ----------
@@ -111,7 +111,7 @@ export const SMA_KIM: Record<string, Content> = {
     S('Perkaratan besi', ['Korosi adalah reaksi redoks logam dengan lingkungannya. Besi berkarat jika ada **oksigen dan air**; karat besi adalah Fe₂O₃ · xH₂O.', 'Pada permukaan besi, Fe teroksidasi menjadi Fe²⁺ (bagian anode), dan O₂ tereduksi dengan bantuan air (bagian katode). Garam dan asam mempercepat korosi.'], [['syarat korosi besi', 'O₂ + H₂O'], ['karat', 'Fe₂O₃ · xH₂O']]),
     S('Cara mencegah', ['**Pelapisan**: cat, oli, plastik, atau logam lain (timah pada kaleng, krom pada stang sepeda). **Galvanisasi**: melapisi besi dengan seng.', '**Perlindungan katodik**: menghubungkan besi dengan logam yang lebih mudah teroksidasi, misalnya Mg atau Zn, sebagai logam korban.'], [['logam korban', 'Mg, Zn (E° lebih kecil dari Fe)']], 'Lapisan timah melindungi selama utuh. Jika tergores, besi justru lebih cepat berkarat karena timah kurang aktif dibanding besi.'),
   ], [
-    Q('Paku yang paling cepat berkarat adalah paku yang diletakkan di …', ['air garam terbuka', 'minyak goreng', 'udara kering dalam wadah tertutup berisi kapur tohor', 'air yang sudah dididihkan dan ditutup minyak'], 0, 'Air garam menyediakan air, oksigen, dan ion yang mempercepat korosi.', 1),
+    Q('Empat paku disimpan dalam minyak goreng, udara kering, air matang yang ditutup minyak, dan air garam terbuka. Paku yang paling cepat berkarat ada di dalam …', ['air garam', 'minyak goreng', 'udara kering', 'air matang'], 0, 'Air garam menyediakan air, oksigen, dan ion yang mempercepat korosi.', 1),
     Q('Pipa besi di dalam tanah dihubungkan dengan batang magnesium untuk mencegah korosi. Cara ini disebut …', ['perlindungan katodik', 'pelapisan dengan cat', 'galvanisasi', 'elektrolisis'], 0, 'Mg lebih mudah teroksidasi daripada besi, sehingga Mg yang berkarat sebagai logam korban dan besi terlindungi.'),
     Q('Kaleng besi berlapis timah lebih cepat berkarat setelah tergores karena …', ['besi lebih mudah teroksidasi daripada timah, sehingga besi menjadi anode', 'timah bereaksi dengan oksigen lebih dulu', 'goresan mengubah timah menjadi besi', 'timah menarik air dari udara'], 0, 'E° besi lebih kecil daripada E° timah. Saat keduanya bersentuhan dan terbuka, besi yang teroksidasi.', 3),
   ]),

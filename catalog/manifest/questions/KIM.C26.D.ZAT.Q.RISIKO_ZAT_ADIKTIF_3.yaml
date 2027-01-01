@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Seorang teman menawarkan rokok elektrik kepadamu. Sikap yang paling tepat adalah …
+  prompt: Seorang teman menawarkan rokok elektrik kepadamu. Di antara membeli, mencoba sekali, menolak, dan menyimpannya, sikap yang paling tepat adalah …
   options:
     - id: a
-      label: membelinya agar dianggap keren
+      label: menyimpan
     - id: b
-      label: mencoba sekali saja
+      label: membeli
     - id: c
-      label: menolak dengan tegas dan menjelaskan alasannya
+      label: menolak
     - id: d
-      label: menyimpannya untuk nanti
+      label: mencoba sekali
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: c
   acceptedForms:
-    - menolak dengan tegas dan menjelaskan alasannya
+    - menolak
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.D.ZAT.RISIKO_ZAT_ADIKTIF
   feedback:
     correct: Rokok elektrik juga mengandung nikotin yang adiktif. Menolak dengan tegas melindungi kesehatanmu.
-    incorrect: Jawabannya menolak dengan tegas dan menjelaskan alasannya. Rokok elektrik juga mengandung nikotin yang adiktif. Menolak dengan tegas melindungi kesehatanmu.
+    incorrect: Jawabannya menolak. Rokok elektrik juga mengandung nikotin yang adiktif. Menolak dengan tegas melindungi kesehatanmu.
 review:
   status: PROPOSED
   decision: D7

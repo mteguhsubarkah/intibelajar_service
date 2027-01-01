@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Peristiwa berikut yang merupakan perpindahan kalor secara konveksi adalah …
+  prompt: Di antara angin laut, gagang sendok yang panas karena tercelup teh, badan yang hangat di dekat api unggun, dan setrika yang melicinkan baju, perpindahan kalor secara konveksi terjadi pada …
   options:
     - id: a
-      label: angin laut yang bertiup pada siang hari
+      label: angin laut
     - id: b
-      label: gagang sendok logam terasa panas saat dicelup ke teh panas
+      label: gagang sendok
     - id: c
-      label: badan terasa hangat di dekat api unggun
+      label: api unggun
     - id: d
-      label: setrika panas melicinkan baju
+      label: setrika
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: a
   acceptedForms:
-    - angin laut yang bertiup pada siang hari
+    - angin laut
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.D.SUHU.SUHU_DAN_PERPINDAHAN_KALOR
   feedback:
     correct: Konveksi adalah perpindahan kalor bersama aliran zat (udara/air). Angin laut terjadi karena udara di atas daratan yang lebih panas naik dan digantikan udara laut.
-    incorrect: Jawabannya angin laut yang bertiup pada siang hari. Konveksi adalah perpindahan kalor bersama aliran zat (udara/air). Angin laut terjadi karena udara di atas daratan yang lebih panas naik dan digantikan udara laut.
+    incorrect: Jawabannya angin laut. Konveksi adalah perpindahan kalor bersama aliran zat (udara/air). Angin laut terjadi karena udara di atas daratan yang lebih panas naik dan digantikan udara laut.
 review:
   status: PROPOSED
   decision: D7

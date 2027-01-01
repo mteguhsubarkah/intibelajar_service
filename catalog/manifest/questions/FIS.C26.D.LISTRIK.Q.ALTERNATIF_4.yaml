@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pembangkit listrik tenaga gelombang laut belum banyak dibangun. Salah satu kelemahannya adalah …
+  prompt: Di antara menghasilkan gas rumah kaca, daya listriknya tidak stabil, bahan bakarnya akan habis, dan menghasilkan limbah radioaktif, kelemahan pembangkit listrik tenaga gelombang laut adalah …
   options:
     - id: a
-      label: menghasilkan banyak gas rumah kaca
+      label: gas rumah kaca
     - id: b
-      label: daya yang dihasilkan bergantung pada gelombang yang tidak selalu stabil
+      label: tidak stabil
     - id: c
-      label: bahan bakarnya akan habis
+      label: bahan bakarnya habis
     - id: d
-      label: menghasilkan limbah radioaktif
+      label: limbah radioaktif
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - daya yang dihasilkan bergantung pada gelombang yang tidak selalu stabil
+    - tidak stabil
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.D.LISTRIK.SUMBER_ENERGI_ALTERNATIF
   feedback:
     correct: Gelombang laut adalah sumber terbarukan dan bersih, tetapi tinggi gelombang berubah-ubah sehingga daya listriknya tidak stabil.
-    incorrect: Jawabannya daya yang dihasilkan bergantung pada gelombang yang tidak selalu stabil. Gelombang laut adalah sumber terbarukan dan bersih, tetapi tinggi gelombang berubah-ubah sehingga daya listriknya tidak stabil.
+    incorrect: Jawabannya tidak stabil. Gelombang laut adalah sumber terbarukan dan bersih, tetapi tinggi gelombang berubah-ubah sehingga daya listriknya tidak stabil.
 review:
   status: PROPOSED
   decision: D7

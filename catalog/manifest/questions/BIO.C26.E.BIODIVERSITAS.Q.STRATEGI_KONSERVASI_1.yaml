@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Contoh konservasi in situ adalah …
+  prompt: Di antara Kebun Raya Bogor, Taman Nasional Gunung Leuser, Kebun Binatang Ragunan, dan bank biji, tempat konservasi in situ adalah …
   options:
     - id: a
       label: Kebun Raya Bogor
     - id: b
-      label: Taman Nasional Ujung Kulon untuk badak jawa
+      label: Gunung Leuser
     - id: c
-      label: Kebun Binatang Ragunan
+      label: Ragunan
     - id: d
-      label: bank biji tanaman pangan
+      label: bank biji
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - Taman Nasional Ujung Kulon untuk badak jawa
+    - Gunung Leuser
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - BIO.C26.E.BIODIVERSITAS.STRATEGI_KONSERVASI
   feedback:
-    correct: Taman nasional melindungi badak jawa di habitat aslinya, jadi in situ. Pilihan lain di luar habitat asli.
-    incorrect: Jawabannya Taman Nasional Ujung Kulon untuk badak jawa. Taman nasional melindungi badak jawa di habitat aslinya, jadi in situ. Pilihan lain di luar habitat asli.
+    correct: Taman Nasional Gunung Leuser melindungi orangutan sumatra di habitat aslinya, jadi in situ. Tempat lain berada di luar habitat asli.
+    incorrect: Jawabannya Gunung Leuser. Taman Nasional Gunung Leuser melindungi orangutan sumatra di habitat aslinya, jadi in situ. Tempat lain berada di luar habitat asli.
 review:
   status: PROPOSED
   decision: D7

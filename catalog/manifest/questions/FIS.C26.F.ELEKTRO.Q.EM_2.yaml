@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Urutan gelombang elektromagnetik dari frekuensi terkecil ke terbesar yang benar adalah …
+  prompt: "Urutkan gelombang elektromagnetik ini dari frekuensi terkecil ke terbesar: sinar-X, radio, ultraviolet, inframerah."
   options:
     - id: a
       label: radio, inframerah, ultraviolet, sinar-X
@@ -26,7 +26,7 @@ body:
     - id: c
       label: inframerah, radio, sinar-X, ultraviolet
     - id: d
-      label: radio, ultraviolet, inframerah, sinar gamma
+      label: radio, ultraviolet, inframerah, sinar-X
   hints: []
   answerFormat: OPTION
 rubric:

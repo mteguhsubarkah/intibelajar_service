@@ -17,7 +17,7 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Yang termasuk limbah organik adalah …
+  prompt: Di antara kaleng minuman, kantong plastik, kulit buah, dan botol kaca, yang termasuk limbah organik adalah …
   options:
     - id: a
       label: kaleng minuman

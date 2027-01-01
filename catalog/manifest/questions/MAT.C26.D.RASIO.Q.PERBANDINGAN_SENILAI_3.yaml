@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pasangan besaran berikut yang merupakan perbandingan senilai adalah …
+  prompt: Jika banyak barang yang dibeli menjadi 3 kali, total harganya juga menjadi 3 kali. Hubungan ini disebut perbandingan …
   options:
     - id: a
-      label: banyak siswa dan jatah kue per siswa dari kue yang sama
+      label: skala
     - id: b
-      label: banyak pekerja dan lama pekerjaan selesai
+      label: berbalik nilai
     - id: c
-      label: kecepatan dan waktu tempuh untuk jarak yang sama
+      label: bertingkat
     - id: d
-      label: banyak barang dan total harga
+      label: senilai
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: d
   acceptedForms:
-    - banyak barang dan total harga
+    - senilai
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.RASIO.PERBANDINGAN_SENILAI
   feedback:
-    correct: Makin banyak barang, makin besar total harganya dengan perbandingan tetap. Pasangan lain berbalik nilai.
-    incorrect: Jawabannya banyak barang dan total harga. Makin banyak barang, makin besar total harganya dengan perbandingan tetap. Pasangan lain berbalik nilai.
+    correct: Makin banyak barang, makin besar total harganya dengan perbandingan tetap, jadi senilai.
+    incorrect: Jawabannya senilai. Makin banyak barang, makin besar total harganya dengan perbandingan tetap, jadi senilai.
 review:
   status: PROPOSED
   decision: D7

@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Pernyataan yang benar adalah …
+  prompt: Bilangan terkecil di antara −4, 1, −7, dan 2 adalah …
   options:
     - id: a
-      label: 0 < −3
+      label: "2"
     - id: b
-      label: −5 < −2
+      label: −7
     - id: c
-      label: −5 > −2
+      label: −4
     - id: d
-      label: −1 < −4
+      label: "1"
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - −5 < −2
+    - −7
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - MAT.C26.D.BILANGAN.BILANGAN_BULAT_DAN_GARIS_BILANGAN
   feedback:
-    correct: −5 ada di kiri −2, jadi −5 lebih kecil dari −2.
-    incorrect: Jawabannya −5 < −2. −5 ada di kiri −2, jadi −5 lebih kecil dari −2.
+    correct: Pada garis bilangan, −7 berada paling kiri, jadi −7 paling kecil.
+    incorrect: Jawabannya −7. Pada garis bilangan, −7 berada paling kiri, jadi −7 paling kecil.
 review:
   status: PROPOSED
   decision: D7

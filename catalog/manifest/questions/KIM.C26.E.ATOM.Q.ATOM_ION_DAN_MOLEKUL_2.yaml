@@ -17,12 +17,12 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Zat berikut yang merupakan molekul senyawa adalah …
+  prompt: Di antara Cl₂, CH₄, N₂, dan Fe, yang merupakan molekul senyawa adalah …
   options:
     - id: a
-      label: O₂
+      label: Cl₂
     - id: b
-      label: H₂O
+      label: CH₄
     - id: c
       label: N₂
     - id: d
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - H₂O
+    - CH₄
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - KIM.C26.E.ATOM.ATOM_ION_DAN_MOLEKUL
   feedback:
-    correct: H₂O tersusun atas atom H dan O yang berbeda jenis. O₂ dan N₂ adalah molekul unsur, Fe adalah atom logam.
-    incorrect: Jawabannya H₂O. H₂O tersusun atas atom H dan O yang berbeda jenis. O₂ dan N₂ adalah molekul unsur, Fe adalah atom logam.
+    correct: CH₄ tersusun atas atom C dan H yang berbeda jenis. Cl₂ dan N₂ adalah molekul unsur, Fe adalah atom logam.
+    incorrect: Jawabannya CH₄. CH₄ tersusun atas atom C dan H yang berbeda jenis. Cl₂ dan N₂ adalah molekul unsur, Fe adalah atom logam.
 review:
   status: PROPOSED
   decision: D7

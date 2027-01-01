@@ -17,16 +17,16 @@ concepts:
     assessable: true
 body:
   schemaVersion: 1
-  prompt: Manfaat gunung api bagi manusia adalah …
+  prompt: Abu letusan gunung api mengandung banyak mineral. Dalam jangka panjang, tanah di sekitarnya menjadi …
   options:
     - id: a
-      label: menurunkan suhu Bumi
+      label: kedap air
     - id: b
-      label: tanah yang subur dan energi panas bumi
+      label: subur
     - id: c
-      label: menghentikan gempa
+      label: tandus
     - id: d
-      label: mencegah tsunami
+      label: asin
   hints: []
   answerFormat: OPTION
 rubric:
@@ -35,14 +35,14 @@ rubric:
   answer:
     optionId: b
   acceptedForms:
-    - tanah yang subur dan energi panas bumi
+    - subur
   solutionPaths: []
   misconceptionMap: []
   finalAnswerEvidence:
     - FIS.C26.D.KEBUMIAN.GEMPA_BUMI_DAN_GUNUNG_API
   feedback:
-    correct: Abu vulkanik menyuburkan tanah, dan panas dari magma dapat dimanfaatkan sebagai energi panas bumi.
-    incorrect: Jawabannya tanah yang subur dan energi panas bumi. Abu vulkanik menyuburkan tanah, dan panas dari magma dapat dimanfaatkan sebagai energi panas bumi.
+    correct: Mineral dari abu vulkanik menyuburkan tanah, sehingga banyak lahan pertanian berada di sekitar gunung api.
+    incorrect: Jawabannya subur. Mineral dari abu vulkanik menyuburkan tanah, sehingga banyak lahan pertanian berada di sekitar gunung api.
 review:
   status: PROPOSED
   decision: D7
